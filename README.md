@@ -13,7 +13,7 @@ Universe fantasi urban berbasis katalog 76 topeng Malangan. Lima perspektif, sat
  
 ## Jalankan
 Python 3.10+ (stdlib): `python scripts/validate.py`; `python scripts/seri.py next production/KLONO_EP01`.
-Template dan data budaya bersumber dari file pengguna; © masing-masing pemegang hak. Jangan menganggap dokumen referensi dan foto memiliki lisensi terbuka. Mohon tinjau izin sebelum distribusi lebih lanjut. Artefak baru belum tersedia untuk VO atau video. Tidak ada MP4 di repository.
+Template dan data budaya bersumber dari file pengguna; © masing-masing pemegang hak. Jangan menganggap dokumen referensi dan foto memiliki lisensi terbuka. Mohon tinjau izin sebelum distribusi lebih lanjut. Empat VO pilot sudah dirender sebagai draft parsial (lihat checkpoint terbaru); video belum tersedia. Tidak ada MP4 di repository.
 
 ## Dashboard produksi & dialog
 - [Dashboard offline](dashboard/index.html) — unduh HTML, buka di browser; snapshot tanpa server, filter dan ekspor dialog.
@@ -24,4 +24,12 @@ Template dan data budaya bersumber dari file pengguna; © masing-masing pemegang
 - [Gemini TTS expressive](production/KLONO_EP01/revision_27122026/035_KLONO_EP01_GeminiTTS_Expressive_27122026.md)
 - [Storyboard cinematic + prompt S01–S12](production/KLONO_EP01/revision_27122026/036_KLONO_EP01_StoryboardCinematic_27122026.md)
 - [Visual contact sheet](production/KLONO_EP01/revision_27122026/037_KLONO_EP01_StoryboardContactSheet_27122026.png)
-- [Input Gemini TTS JSON](production/KLONO_EP01/revision_27122026/gemini_tts_lines.json). Notasi angle bracket untuk arahan performa, bukan teks lisan. Audio belum direkam, frame individual belum dirender.
+- [Input Gemini TTS JSON](production/KLONO_EP01/revision_27122026/gemini_tts_lines.json). Notasi angle bracket untuk arahan performa, bukan teks lisan. Pada baseline ini audio belum direkam; status terbaru ada di checkpoint berikut. Frame individual belum dirender.
+
+### Checkpoint produksi audio dan monolog · 27 Desember 2026
+- [039 — Timeline Sound VO (4/13)](production/KLONO_EP01/revision_27122026/039_KLONO_EP01_SoundVoiceover_Timeline_27122026.md)
+- [040 — Monolog Arga alternatif (draft teks, 120 detik)](production/KLONO_EP01/revision_27122026/040_KLONO_EP01_ArgaMonologue_27122026_0606.md)
+- [041 — Checkpoint produksi & QC](production/KLONO_EP01/revision_27122026/041_KLONO_EP01_ProductionCheckpoint_27122026_0606.md)
+- [042 — Manifest checkpoint & SHA-256](production/KLONO_EP01/revision_27122026/042_KLONO_EP01_CheckpointManifest_27122026_0606.json)
+- [Paket audio WAV/MP3 + master 120 detik (ZIP)](production/KLONO_EP01/revision_27122026/voiceover/KLONO_EP01_VO_DRAFT_4of13_27122026.zip) · [Timeline JSON](production/KLONO_EP01/revision_27122026/voiceover/KLONO_EP01_TIMELINE_120s.json)
+- Status: 4/13 dialog canon dirender di Sound; 9 belum dirender, master parsial. Monolog Arga masih teks; Gemini API baru konsep, belum terintegrasi. Dashboard v1.1 merupakan snapshot baseline. Audio belum lulus pemeriksaan pendengaran; tidak ada video baru.
