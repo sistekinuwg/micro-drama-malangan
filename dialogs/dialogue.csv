@@ -1,0 +1,72 @@
+﻿episode,scene,start,end,id,speaker,voice_id,text,direction,cue,recorded_duration,status
+RUPA-01,2,10,20,RUPA-01-S02-L01,Jaya,CHAR-004,"Lho rèk, wis tutup batch kok sik polos ae sèh? Umak lali latihan po'o, Sam?","Arekan Malangan medhok; tenor, jahil","Tertawa kecil, mengejek; jeda pendek sebelum Umak.",,belum direkam
+RUPA-01,3,20,30,RUPA-01-S03-L01,Arga,CHAR-003,Tunjukkan apa yang layak kau ukir.,"Indonesia natural; bariton muda, intensitas terkendali","Bariton rendah, bisik tajam, tenang.",,belum direkam
+RUPA-01,4,30,40,RUPA-01-S04-L01,Raka,CHAR-001,Aku tidak butuh topeng untuk melindungimu!,"Indonesia natural; tenor hangat, tulus","Tenor tulus, tegas.",,belum direkam
+RUPA-01,6,50,60,RUPA-01-S06-L01,Sekartaji,CHAR-002,Ukiran itu... hanya muncul sekali dalam satu generasi.,Indonesia natural; alto lembut,Lembut dan kaget.,,belum direkam
+KLONO-01,1,0,10,KLONO-01-S01-L01,Nara,CHAR-006,"Mas, besok terakhir, ya?",Indonesia natural; remaja ringan,Worry → reassurance.,,belum direkam
+KLONO-01,2,10,20,KLONO-01-S02-L01,Ibu,CHAR-007,"Jangan lupa istirahat, Le.","Indonesia natural; matang, lembut",Tenderness → determination.,,belum direkam
+KLONO-01,2,10,20,KLONO-01-S02-L02,Arga,CHAR-003,"Enggak apa-apa, Bu.","Indonesia natural; bariton muda, intensitas terkendali",Tenderness → determination.,,belum direkam
+KLONO-01,3,20,30,KLONO-01-S03-L01,Nara,CHAR-006,Mas... kepinganku hilang.,Indonesia natural; remaja ringan,Quiet → alarm.,,belum direkam
+KLONO-01,4,30,40,KLONO-01-S04-L01,Arga,CHAR-003,Berhenti! Itu bukan milikmu!,"Indonesia natural; bariton muda, intensitas terkendali",Alarm → anger.,,belum direkam
+KLONO-01,5,40,50,KLONO-01-S05-L01,Pelaku,CHAR-014,"Aku nyerah, Mas. Maaf.","Indonesia natural; remaja, gugup",Relief → anger.,,belum direkam
+KLONO-01,6,50,60,KLONO-01-S06-L01,Arga,CHAR-003,Lihat! Ini orang yang mengambil hak adikku.,"Indonesia natural; bariton muda, intensitas terkendali",Vindication → discomfort.,,belum direkam
+KLONO-01,7,60,70,KLONO-01-S07-L01,Arga,CHAR-003,Kenapa dua warna?,"Indonesia natural; bariton muda, intensitas terkendali",Triumph → confusion.,,belum direkam
+KLONO-01,8,70,80,KLONO-01-S08-L01,Nara,CHAR-006,Mas... aku cuma ingin kepinganku kembali.,Indonesia natural; remaja ringan,Affection → guilt.,,belum direkam
+KLONO-01,9,80,90,KLONO-01-S09-L01,Pengawas,VOICE-EXTRA-PENGAWAS,Penutupan Batch dimulai.,"Indonesia natural; jelas, resmi",Anxiety → resolve.,,belum direkam
+KLONO-01,10,90,100,KLONO-01-S10-L01,Sistem,VOICE-SYSTEM,Klono Sewandono.,"Indonesia natural; netral, tidak emosional",Awe → isolation.,,belum direkam
+KLONO-01,11,100,110,KLONO-01-S11-L01,Arga,CHAR-003,Aku cuma ingin melindungi keluargaku.,"Indonesia natural; bariton muda, intensitas terkendali",Hurt → curiosity.,,belum direkam
+KLONO-01,12,110,120,KLONO-01-S12-L01,Mentor,CHAR-008,"Arga. Berani itu baik. Merasa selalu benar, tidak.","Indonesia natural; bariton berat, tenang",Curiosity → shock.,,belum direkam
+KLONO-02,1,0,10,KLONO-02-S01-L01,Mentor,CHAR-008,Duduk. Warisan bukan hadiah untuk kesombongan.,"Indonesia natural; bariton berat, tenang",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-02,2,10,20,KLONO-02-S02-L01,Arga,CHAR-003,Apa yang harus kulakukan?,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-02,3,20,30,KLONO-02-S03-L01,Mentor,CHAR-008,Berhenti ketika lawan menyerah.,"Indonesia natural; bariton berat, tenang",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-02,4,30,40,KLONO-02-S04-L01,Arga,CHAR-003,Aku bisa mengulang.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-02,5,40,50,KLONO-02-S05-L01,Mentor,CHAR-008,Ini alat belajar. Bukan izin menang.,"Indonesia natural; bariton berat, tenang",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-02,6,50,60,KLONO-02-S06-L01,Arga,CHAR-003,Kode ini... pernah kulihat.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-03,1,0,10,KLONO-03-S01-L01,Penjaga,VOICE-EXTRA-PENJAGA,Kami sudah tutup.,Indonesia natural; sesuaikan konteks naskah,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-03,2,10,20,KLONO-03-S02-L01,Arga,CHAR-003,Tadi masih buka.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-03,3,20,30,KLONO-03-S03-L01,Nara,CHAR-006,"Mas, ayo pulang.",Indonesia natural; remaja ringan,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-03,4,30,40,KLONO-03-S04-L01,Arga,CHAR-003,Aku enggak akan memaksa.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-03,5,40,50,KLONO-03-S05-L01,Nara,CHAR-006,Ada tanda kecil ini.,Indonesia natural; remaja ringan,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-03,6,50,60,KLONO-03-S06-L01,Arga,CHAR-003,Ini kode yang sama.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-04,1,0,10,KLONO-04-S01-L01,Arga,CHAR-003,"Kita cari bukti, bukan menebak.","Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-04,2,10,20,KLONO-04-S02-L01,Petugas,VOICE-EXTRA-PETUGAS,Kepingan ini pernah tercatat di sini.,Indonesia natural; sesuaikan konteks naskah,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-04,3,20,30,KLONO-04-S03-L01,Arga,CHAR-003,Kenapa nama ini hilang?,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-04,4,30,40,KLONO-04-S04-L01,Petugas,VOICE-EXTRA-PETUGAS,Aku hanya punya salinannya.,Indonesia natural; sesuaikan konteks naskah,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-04,5,40,50,KLONO-04-S05-L01,Arga,CHAR-003,Satu catatan bukan seluruh cerita.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-04,6,50,60,KLONO-04-S06-L01,Nara,CHAR-006,Siapa yang menghapusnya?,Indonesia natural; remaja ringan,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-05,1,0,10,KLONO-05-S01-L01,Sekutu,CHAR-009,Aku juga mencari ini.,Indonesia natural; bass lembut,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-05,2,10,20,KLONO-05-S02-L01,Arga,CHAR-003,Ikut denganku.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-05,3,20,30,KLONO-05-S03-L01,Sekutu,CHAR-009,Jangan sentuh warga yang tak bersalah.,Indonesia natural; bass lembut,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-05,4,30,40,KLONO-05-S04-L01,Arga,CHAR-003,Baik.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-05,5,40,50,KLONO-05-S05-L01,Sekutu,CHAR-009,Dia berhak menolak.,Indonesia natural; bass lembut,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-05,6,50,60,KLONO-05-S06-L01,Arga,CHAR-003,"Kau di pihakku, bukan?","Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-06,1,0,10,KLONO-06-S01-L01,Warga,VOICE-EXTRA-WARGA,Tolong!,Indonesia natural; sesuaikan konteks naskah,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-06,2,10,20,KLONO-06-S02-L01,Arga,CHAR-003,Mundur!,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-06,3,20,30,KLONO-06-S03-L01,Pedagang,VOICE-EXTRA-PEDAGANG,Terima kasih.,Indonesia natural; sesuaikan konteks naskah,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-06,4,30,40,KLONO-06-S04-L01,Arga,CHAR-003,Katakan lagi. Biar semua dengar.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-06,5,40,50,KLONO-06-S05-L01,Sekutu,CHAR-009,Mereka selamat. Itu cukup.,Indonesia natural; bass lembut,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-06,6,50,60,KLONO-06-S06-L01,Arga,CHAR-003,Tidak. Aku ingin mereka ingat.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-07,1,0,10,KLONO-07-S01-L01,Sekutu,CHAR-009,Jangan beli apa pun.,Indonesia natural; bass lembut,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-07,2,10,20,KLONO-07-S02-L01,Peserta,VOICE-EXTRA-PESERTA,Katanya bisa lulus dengan ini.,Indonesia natural; sesuaikan konteks naskah,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-07,3,20,30,KLONO-07-S03-L01,Arga,CHAR-003,Ini bukan kepingan sah.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-07,4,30,40,KLONO-07-S04-L01,Sekutu,CHAR-009,Simpan buktinya.,Indonesia natural; bass lembut,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-07,5,40,50,KLONO-07-S05-L01,Arga,CHAR-003,Balai?,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-07,6,50,60,KLONO-07-S06-L01,Sekutu,CHAR-009,Kita belum tahu siapa pemilik stempel.,Indonesia natural; bass lembut,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-08,1,0,10,KLONO-08-S01-L01,Arga,CHAR-003,Katakan siapa yang menyuruhmu.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-08,2,10,20,KLONO-08-S02-L01,Saksi,VOICE-EXTRA-SAKSI,Aku takut.,Indonesia natural; sesuaikan konteks naskah,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-08,3,20,30,KLONO-08-S03-L01,Sekutu,CHAR-009,Cukup.,Indonesia natural; bass lembut,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-08,4,30,40,KLONO-08-S04-L01,Arga,CHAR-003,Aku cuma ingin jawaban.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-08,5,40,50,KLONO-08-S05-L01,Mentor,CHAR-008,Kau membuat orang takut untuk bicara.,"Indonesia natural; bariton berat, tenang",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-08,6,50,60,KLONO-08-S06-L01,Mentor,CHAR-008,Pilih. Kendali atau belajar.,"Indonesia natural; bariton berat, tenang",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-09,1,0,10,KLONO-09-S01-L01,Arga,CHAR-003,Aku bukan murid yang harus tunduk.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-09,2,10,20,KLONO-09-S02-L01,Mentor,CHAR-008,"Kau bebas memilih, juga menanggung akibat.","Indonesia natural; bariton berat, tenang",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-09,3,20,30,KLONO-09-S03-L01,Sekutu,CHAR-009,Jangan libatkan warga.,Indonesia natural; bass lembut,Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-09,4,30,40,KLONO-09-S04-L01,Arga,CHAR-003,Aku akan membuktikannya.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-09,5,40,50,KLONO-09-S05-L01,Arga,CHAR-003,Di sini.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-09,6,50,60,KLONO-09-S06-L01,Arga,CHAR-003,Aku harus tahu kenapa.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-10,1,0,10,KLONO-10-S01-L01,Arga,CHAR-003,Tunjukkan apa yang layak kau ukir.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-10,2,10,20,KLONO-10-S02-L01,Arga,CHAR-003,Anak itu...,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-10,3,20,30,KLONO-10-S03-L01,Arga,CHAR-003,Dia belum bertopeng.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-10,4,30,40,KLONO-10-S04-L01,Arga,CHAR-003,Bagaimana mungkin?,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-10,5,40,50,KLONO-10-S05-L01,Arga,CHAR-003,Sinyal itu kembali.,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
+KLONO-10,6,50,60,KLONO-10-S06-L01,Arga,CHAR-003,Apa yang mereka sembunyikan?,"Indonesia natural; bariton muda, intensitas terkendali",Natural sesuai aksi; pertahankan intensitas adegan.,,belum direkam
