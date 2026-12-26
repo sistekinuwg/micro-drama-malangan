@@ -19,3 +19,9 @@ Template dan data budaya bersumber dari file pengguna; © masing-masing pemegang
 - [Dashboard offline](dashboard/index.html) — unduh HTML, buka di browser; snapshot tanpa server, filter dan ekspor dialog.
 - [Dialog VO 11 episode](dialogs/) — Markdown berseri, [JSON](dialogs/dialogue.json), [CSV](dialogs/dialogue.csv); teks bersumber dari screenplay, bukan rekaman.
 - Jalankan `python scripts/build_dashboard.py` setelah perubahan naskah / manifest, lalu buka `dashboard/index.html`. Tidak ada sinkronisasi runtime, tidak mengubah canon atau menandai media selesai.
+
+### Produksi aktif · KLONO EP01 (27 Desember 2026)
+- [Gemini TTS expressive](production/KLONO_EP01/revision_27122026/035_KLONO_EP01_GeminiTTS_Expressive_27122026.md)
+- [Storyboard cinematic + prompt S01–S12](production/KLONO_EP01/revision_27122026/036_KLONO_EP01_StoryboardCinematic_27122026.md)
+- [Visual contact sheet](production/KLONO_EP01/revision_27122026/037_KLONO_EP01_StoryboardContactSheet_27122026.png)
+- [Input Gemini TTS JSON](production/KLONO_EP01/revision_27122026/gemini_tts_lines.json). Notasi angle bracket untuk arahan performa, bukan teks lisan. Audio belum direkam, frame individual belum dirender.

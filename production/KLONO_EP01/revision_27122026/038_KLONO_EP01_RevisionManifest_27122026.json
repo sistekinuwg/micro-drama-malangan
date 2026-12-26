@@ -1,0 +1,42 @@
+{
+  "episode": "KLONO-01",
+  "date": "2026-12-27",
+  "duration_plan": 120,
+  "scenes": 12,
+  "dialogues": 13,
+  "contact_sheet": "concept_only",
+  "audio_status": "not_recorded",
+  "video_status": "not_generated",
+  "files": [
+    {
+      "file": "035_KLONO_EP01_GeminiTTS_Expressive_27122026.md",
+      "bytes": 5805,
+      "sha256": "104a7ad722f08359e3d62e693eb4a753068748475b77e23b7e6c6df77b4ca099"
+    },
+    {
+      "file": "036_KLONO_EP01_StoryboardCinematic_27122026.md",
+      "bytes": 48643,
+      "sha256": "5d551afa8bd56865485d0c96f14d69a7daeea54db9410870704548e6fb68b9c9"
+    },
+    {
+      "file": "037_KLONO_EP01_StoryboardContactSheet_27122026.png",
+      "bytes": 3034233,
+      "sha256": "3fc3e4023b90c96b5d6b873a91ade8ef1d3c39ed3d2a2149e00cdde964fd1a92"
+    },
+    {
+      "file": "gemini_tts_copy.txt",
+      "bytes": 2658,
+      "sha256": "ed31c877a74460c69ba53be0c5069f75d37a7280bee39fcaff46fdb3425cbe41"
+    },
+    {
+      "file": "gemini_tts_lines.csv",
+      "bytes": 4677,
+      "sha256": "188bc78d78fd481113e703b4cc72b6df3bc5d7e03bdd50a892fbe24a0d1ea06d"
+    },
+    {
+      "file": "gemini_tts_lines.json",
+      "bytes": 10212,
+      "sha256": "10cbbf7ccc63d037e8d7defdb71f5b49ec17e5250a34d19a4e7a9d92ee8d847e"
+    }
+  ]
+}
