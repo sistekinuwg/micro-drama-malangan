@@ -38,3 +38,5 @@ Template dan data budaya bersumber dari file pengguna; © masing-masing pemegang
 - [043 — Integrasi Gemini API KLONO EP01](production/KLONO_EP01/revision_27122026/043_KLONO_EP01_GeminiAPIIntegration_27122026.md)
 - [Panduan setup dan CLI](production/KLONO_EP01/revision_27122026/gemini_api/README.md) · [Voice registry](production/KLONO_EP01/revision_27122026/gemini_api/voice_registry.json)
 - Adapter dan uji offline tersedia; API live belum diuji. Rencana 13 slot, 4 eligible dan 9 held dari blok Sound sebelumnya. Tidak ada audio Gemini baru. Master assembly memerlukan review dan menolak audio yang melampaui slot.
+
+- [044 — Gemini live checkpoint](production/KLONO_EP01/revision_27122026/044_KLONO_EP01_GeminiLiveCheckpoint_27122026.md): model metadata HTTP 200; first eligible generation HTTP 403, zero Gemini audio, batch stopped without retry; no billing setup.

@@ -1,0 +1,10 @@
+{
+  "KLONO-01-S02-L01": {
+    "status": "stopped_http_error",
+    "speaker": "Ibu",
+    "voice": "Sulafat",
+    "model": "gemini-3.8-flash-tts",
+    "http_status": 403,
+    "provider_error_status": "unknown"
+  }
+}
