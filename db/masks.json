@@ -1,0 +1,2220 @@
+[
+  {
+    "id": "MASK-001",
+    "number": 1,
+    "name": "Patih Kollo Dinemprang",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kadal Melet"
+      ],
+      "Mulut": [
+        "Singo Barong"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Ksatria, pemberani",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 1,
+    "source_table_page": 50,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-002",
+    "number": 2,
+    "name": "Patih Ngaronggo Kusumo",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kadal Melet"
+      ],
+      "Mulut": [
+        "Dlimo Pecah"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Ksatria, pemberani, bijaksana",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 1,
+    "source_table_page": 51,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-003",
+    "number": 3,
+    "name": "Panji Asmoro Bangun Utama",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Mlethek"
+      ],
+      "Kumis": [
+        "Kucing Anjlok"
+      ]
+    },
+    "traits": "Ksatria, pemberani, suka menolong, bijaksana",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 1,
+    "source_table_page": 51,
+    "fictional_host_ids": [
+      "CHAR-001",
+      "CHAR-005"
+    ]
+  },
+  {
+    "id": "MASK-004",
+    "number": 4,
+    "name": "Panji Lembu Amijaya",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Mlethek"
+      ],
+      "Kumis": [
+        "Kucing Anjlok"
+      ]
+    },
+    "traits": "Ksatria, pemberani, bijaksana, berwibawa",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 1,
+    "source_table_page": 51,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-005",
+    "number": 5,
+    "name": "Panji Lembu Amiluhur",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Mlethek"
+      ],
+      "Kumis": [
+        "Kucing Anjlok"
+      ]
+    },
+    "traits": "Ksatria, pemberani, bijaksana, berwibawa",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 1,
+    "source_table_page": 51,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-006",
+    "number": 6,
+    "name": "Udapati Kartolo",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kuwel"
+      ],
+      "Mulut": [
+        "Jambe Sigar Setangkep"
+      ],
+      "Kumis": [
+        "Bundelan"
+      ]
+    },
+    "traits": "Ksatria, pemberani, tegas, bijaksana, berwibawa",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 1,
+    "source_table_page": 51,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-007",
+    "number": 7,
+    "name": "Panji Amiseno",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sinegar"
+      ],
+      "Mulut": [
+        "Dlimo Pecah"
+      ],
+      "Kumis": [
+        "Njlaprang"
+      ]
+    },
+    "traits": "Ksatria, pemberani, bijaksana, berwibawa",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 2,
+    "source_table_page": 51,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-008",
+    "number": 8,
+    "name": "Panji Amisani",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sinegar"
+      ],
+      "Mulut": [
+        "Dlimo Pecah"
+      ],
+      "Kumis": [
+        "Njlaprang"
+      ]
+    },
+    "traits": "Ksatria, pemberani, bijaksana, berwibawa",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 2,
+    "source_table_page": 52,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-009",
+    "number": 9,
+    "name": "Panji Pambelah",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Mlethek"
+      ],
+      "Kumis": [
+        "Ulo Nglangi"
+      ]
+    },
+    "traits": null,
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 2,
+    "source_table_page": 52,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-010",
+    "number": 10,
+    "name": "Panji Panggending",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Mlethek"
+      ],
+      "Kumis": [
+        "Ulo Nglangi"
+      ]
+    },
+    "traits": "Ksatria, pemberani, penurut",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 2,
+    "source_table_page": 52,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-011",
+    "number": 11,
+    "name": "Panji Pamecut",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Mlethek"
+      ],
+      "Kumis": [
+        "Kucing Anjlok"
+      ]
+    },
+    "traits": "Ksatria, pemberani, penurut",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 2,
+    "source_table_page": 52,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-012",
+    "number": 12,
+    "name": "Panji Anom",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Mlethek"
+      ],
+      "Kumis": [
+        "Ulo Nglangi"
+      ]
+    },
+    "traits": "Ksatria, pemberani, penurut",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 2,
+    "source_table_page": 52,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-013",
+    "number": 13,
+    "name": "Panji Amerdadu",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Mlethek"
+      ],
+      "Kumis": [
+        "Ulo Nglangi"
+      ]
+    },
+    "traits": "Ksatria, pemberani, penurut",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 2,
+    "source_table_page": 52,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-014",
+    "number": 14,
+    "name": "Panji Banyaksasi",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Mlethek"
+      ],
+      "Kumis": [
+        "Kucing Anjlok"
+      ]
+    },
+    "traits": "Ksatria, pemberani, penurut",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 2,
+    "source_table_page": 53,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-015",
+    "number": 15,
+    "name": "Panji Kudanawarsa",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Mlethek"
+      ],
+      "Kumis": [
+        "Kucing Anjlok"
+      ]
+    },
+    "traits": "Ksatria, pemberani, penurut, bijaksana",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 2,
+    "source_table_page": 53,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-016",
+    "number": 16,
+    "name": "Panji Laras",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Mlethek"
+      ],
+      "Kumis": [
+        "Kucing Anjlok"
+      ]
+    },
+    "traits": "Ksatria, pemberani, penurut",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 3,
+    "source_table_page": 53,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-017",
+    "number": 17,
+    "name": "Dewi Sekartaji Utama",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Liyepan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Nanggal Sepisan"
+      ],
+      "Mulut": [
+        "Jambe Sigar Setangkep"
+      ]
+    },
+    "traits": "Anggun, setia, suka menolong, teguh pendirian",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 3,
+    "source_table_page": 53,
+    "fictional_host_ids": [
+      "CHAR-002"
+    ]
+  },
+  {
+    "id": "MASK-018",
+    "number": 18,
+    "name": "Dewi Ragil Kuning Utama",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Liyepan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Nanggal Sepisan"
+      ],
+      "Mulut": [
+        "Jambe Sigar Setangkep"
+      ]
+    },
+    "traits": "Anggun, suka menolong, ceria, baik hati",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 3,
+    "source_table_page": 53,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-019",
+    "number": 19,
+    "name": "Dewi Kili Suci",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Liyepan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Nanggal Sepisan"
+      ],
+      "Mulut": [
+        "Jambe Sigar Setangkep"
+      ]
+    },
+    "traits": "Anggun, suka menolong, pemberi nasehat (pertapa), baik hati",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 3,
+    "source_table_page": 53,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-020",
+    "number": 20,
+    "name": "Dewi Tejaswara",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Liyepan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Nanggal Sepisan"
+      ],
+      "Mulut": [
+        "Jambe Sigar Setangkep"
+      ]
+    },
+    "traits": "Anggun, ceria, baik hati",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 3,
+    "source_table_page": 54,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-021",
+    "number": 21,
+    "name": "Dewi Walangwati",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Liyepan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Nanggal Sepisan"
+      ],
+      "Mulut": [
+        "Jambe Sigar Setangkep"
+      ]
+    },
+    "traits": "Ceria, suka menolong, baik hati",
+    "transition_to": "MASK-069",
+    "transition_from": null,
+    "pdf_page": 3,
+    "source_table_page": 54,
+    "fictional_host_ids": [
+      "CHAR-011"
+    ]
+  },
+  {
+    "id": "MASK-022",
+    "number": 22,
+    "name": "Panji Walang Semirang",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Mlethek"
+      ],
+      "Kumis": [
+        "Kucing Anjlok"
+      ]
+    },
+    "traits": "Ksatria, pemberani, suka menolong",
+    "transition_to": "MASK-033",
+    "transition_from": null,
+    "pdf_page": 3,
+    "source_table_page": 54,
+    "fictional_host_ids": [
+      "CHAR-010"
+    ]
+  },
+  {
+    "id": "MASK-023",
+    "number": 23,
+    "name": "Raden Gunungsari Utama",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Mlethek"
+      ],
+      "Kumis": [
+        "Kucing Anjlok"
+      ]
+    },
+    "traits": "Ksatria, pemberani, suka menolong",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 3,
+    "source_table_page": 54,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-024",
+    "number": 24,
+    "name": "Raden Kudana Warangsa",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Mlethek"
+      ],
+      "Kumis": [
+        "Kucing Anjlok"
+      ]
+    },
+    "traits": "Ksatria, pemberani, suka menolong",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 3,
+    "source_table_page": 54,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-025",
+    "number": 25,
+    "name": "Raden Tunjung Seto",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Mlethek"
+      ],
+      "Kumis": [
+        "Kucing Anjlok"
+      ]
+    },
+    "traits": "Ksatria, pemberani, suka menolong",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 4,
+    "source_table_page": 54,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-026",
+    "number": 26,
+    "name": "Raden Parang Tejo",
+    "alias": [],
+    "category": "Protagonis",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Mlethek"
+      ],
+      "Kumis": [
+        "Ulo Nglangi"
+      ]
+    },
+    "traits": "Ksatria, pemberani, suka menolong",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 4,
+    "source_table_page": 55,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-027",
+    "number": 27,
+    "name": "Klono Sewandono Utama",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sinegar"
+      ],
+      "Mulut": [
+        "Jambe Sigar Setangkep"
+      ],
+      "Kumis": [
+        "Njlaprang"
+      ]
+    },
+    "traits": "Pemberani, teguh pendirian, sombong",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 4,
+    "source_table_page": 55,
+    "fictional_host_ids": [
+      "CHAR-003",
+      "CHAR-008"
+    ]
+  },
+  {
+    "id": "MASK-028",
+    "number": 28,
+    "name": "Klana Garuda Lelana",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kuwel"
+      ],
+      "Mulut": [
+        "Jambe Sigar Setangkep"
+      ],
+      "Kumis": [
+        "Njlaprang"
+      ]
+    },
+    "traits": "Pemberani, teguh pendirian, sombong",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 4,
+    "source_table_page": 55,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-029",
+    "number": 29,
+    "name": "Bapang Jaya Sentika",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Bapangan"
+      ],
+      "Alis": [
+        "Blarak Sinegar"
+      ],
+      "Mulut": [
+        "Dlimo Pecah"
+      ],
+      "Kumis": [
+        "Bundelan"
+      ]
+    },
+    "traits": "Suka humor, ksatria, banyak bicara",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 4,
+    "source_table_page": 55,
+    "fictional_host_ids": [
+      "CHAR-004"
+    ]
+  },
+  {
+    "id": "MASK-030",
+    "number": 30,
+    "name": "Bapang Jaya Pangangun Angun",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Bapangan"
+      ],
+      "Alis": [
+        "Blarak Sinegar"
+      ],
+      "Mulut": [
+        "Dlimo Pecah"
+      ],
+      "Kumis": [
+        "Bundelan"
+      ]
+    },
+    "traits": "Suka humor, ksatria, banyak bicara",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 4,
+    "source_table_page": 55,
+    "fictional_host_ids": [
+      "CHAR-013"
+    ]
+  },
+  {
+    "id": "MASK-031",
+    "number": 31,
+    "name": "Klono Baron Sakeber",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kuwel"
+      ],
+      "Mulut": [
+        "Jambe Sigar Setangkep"
+      ],
+      "Kumis": [
+        "Njlaprang"
+      ]
+    },
+    "traits": "Pemberani, teguh pendirian, sombong",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 4,
+    "source_table_page": 56,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-032",
+    "number": 32,
+    "name": "Lembu Sura",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sinegar"
+      ],
+      "Mulut": [
+        "Jambe Sigar Setangkep"
+      ],
+      "Kumis": [
+        "Bundelan"
+      ]
+    },
+    "traits": "Ksatria, pemberani, penurut/setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 4,
+    "source_table_page": 56,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-033",
+    "number": 33,
+    "name": "Lembu Gumarang",
+    "alias": [],
+    "category": "Binatang",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Khusus": [
+        "Memiliki tanduk",
+        "Bentuk telinga lebar",
+        "Bentuk mulut terbuka"
+      ]
+    },
+    "traits": "Peralihan dari Panji Walang Semirang",
+    "transition_to": null,
+    "transition_from": "MASK-022",
+    "pdf_page": 5,
+    "source_table_page": 56,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-034",
+    "number": 34,
+    "name": "Patih Sura Dwipangga",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kadal Melet"
+      ],
+      "Mulut": [
+        "Jambe Sigar Setangkep"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Ksatria, berani, tegas, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 5,
+    "source_table_page": 56,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-035",
+    "number": 35,
+    "name": "Patih Dandang Mangkurat",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kadal Melet"
+      ],
+      "Mulut": [
+        "Dlimo Pecah"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Ksatria, berani, tegas, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 5,
+    "source_table_page": 56,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-036",
+    "number": 36,
+    "name": "Patih Gajah Meto",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kadal Melet"
+      ],
+      "Mulut": [
+        "Singo Barong"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Ksatria, berani, tegas, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 5,
+    "source_table_page": 57,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-037",
+    "number": 37,
+    "name": "Patih Gajah Suba",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kadal Melet"
+      ],
+      "Mulut": [
+        "Singo Barong"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Ksatria, berani, tegas, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 5,
+    "source_table_page": 57,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-038",
+    "number": 38,
+    "name": "Patih Lindu Sekti",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kadal Melet"
+      ],
+      "Mulut": [
+        "Jambe Sigar Setangkep"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Ksatria, berani, tegas, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 5,
+    "source_table_page": 57,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-039",
+    "number": 39,
+    "name": "Patih Carang Lampit",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kadal Melet"
+      ],
+      "Mulut": [
+        "Singo Barong Mangap"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Ksatria, berani, tegas, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 5,
+    "source_table_page": 57,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-040",
+    "number": 40,
+    "name": "Patih Kollo Memreng",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kadal Melet"
+      ],
+      "Mulut": [
+        "Singo Barong Mangap"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Ksatria, berani, tegas, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 5,
+    "source_table_page": 57,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-041",
+    "number": 41,
+    "name": "Patih Dandang Mangku Praja",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kadal Melet"
+      ],
+      "Mulut": [
+        "Dlimo Pecah"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Ksatria, berani, tegas, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 6,
+    "source_table_page": 58,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-042",
+    "number": 42,
+    "name": "Patih Kraeng Praja",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kadal Melet"
+      ],
+      "Mulut": [
+        "Singo Barong Mangap"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Ksatria, berani, tegas, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 6,
+    "source_table_page": 58,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-043",
+    "number": 43,
+    "name": "Panji Gurawangsa",
+    "alias": [
+      "Patih Gurawangsa"
+    ],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kadal Melet"
+      ],
+      "Mulut": [
+        "Singo Barong"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Ksatria, berani, tegas, setia",
+    "transition_to": "MASK-070",
+    "transition_from": null,
+    "pdf_page": 6,
+    "source_table_page": 58,
+    "fictional_host_ids": [
+      "CHAR-012"
+    ]
+  },
+  {
+    "id": "MASK-044",
+    "number": 44,
+    "name": "Patih Musing Jiwa",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kadal Melet"
+      ],
+      "Mulut": [
+        "Jambe Sigar Setangkep"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Ksatria, berani, tegas, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 6,
+    "source_table_page": 58,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-045",
+    "number": 45,
+    "name": "Brajanata",
+    "alias": [],
+    "category": "Baik",
+    "physical": {
+      "Mata": [
+        "Gabahan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kadal Melet"
+      ],
+      "Mulut": [
+        "Dlimo Pecah"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Ksatria, berani, tegas, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 6,
+    "source_table_page": 58,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-046",
+    "number": 46,
+    "name": "Patih Kollo Renggut Muka",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kadal Melet"
+      ],
+      "Mulut": [
+        "Singo Barong Mangap"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Ksatria, berani, tegas, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 6,
+    "source_table_page": 58,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-047",
+    "number": 47,
+    "name": "Patih Talang Segara",
+    "alias": [],
+    "category": "Antagonis",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kadal Melet"
+      ],
+      "Mulut": [
+        "Singo Barong"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Ksatria, berani, tegas, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 6,
+    "source_table_page": 59,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-048",
+    "number": 48,
+    "name": "Wadal Werdi",
+    "alias": [],
+    "category": "Buto",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Jambe Sigar Setangkep"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Buto perempuan; rakus, genit",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 6,
+    "source_table_page": 59,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-049",
+    "number": 49,
+    "name": "Totok Kerot",
+    "alias": [],
+    "category": "Buto",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sinegar"
+      ],
+      "Mulut": [
+        "Singo Barong Mangap"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Rakus, genit",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 7,
+    "source_table_page": 59,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-050",
+    "number": 50,
+    "name": "Buto Terong",
+    "alias": [],
+    "category": "Buto",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Terong"
+      ],
+      "Alis": [
+        "Blarak Sinegar"
+      ],
+      "Mulut": [
+        "Singo Barong Mangap"
+      ],
+      "Kumis": [
+        "Bundelan"
+      ]
+    },
+    "traits": "Berani, suka mengganggu, jahat",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 7,
+    "source_table_page": 59,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-051",
+    "number": 51,
+    "name": "Betara Kollo",
+    "alias": [],
+    "category": "Buto",
+    "physical": {
+      "Mata": [
+        "Dondongan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kuwel"
+      ],
+      "Mulut": [
+        "Singo Barong Mangap"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Berani, suka mengganggu, jahat",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 7,
+    "source_table_page": 59,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-052",
+    "number": 52,
+    "name": "Kollo Tekik Sologonjo",
+    "alias": [],
+    "category": "Buto",
+    "physical": {
+      "Mata": [
+        "Dondongan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kuwel"
+      ],
+      "Mulut": [
+        "Singo Barong Mangap"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Berani, suka mengganggu, jahat",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 7,
+    "source_table_page": 60,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-053",
+    "number": 53,
+    "name": "Kollo Marko Mamang",
+    "alias": [],
+    "category": "Buto",
+    "physical": {
+      "Mata": [
+        "Dondongan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kuwel"
+      ],
+      "Mulut": [
+        "Singo Barong Mangap"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Berani, suka mengganggu, jahat",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 7,
+    "source_table_page": 60,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-054",
+    "number": 54,
+    "name": "Mahesa Sura",
+    "alias": [],
+    "category": "Binatang",
+    "physical": {
+      "Mata": [
+        "Dondongan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kuwel"
+      ],
+      "Mulut": [
+        "Singo Barong"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Berani, suka mengganggu, jahat",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 7,
+    "source_table_page": 60,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-055",
+    "number": 55,
+    "name": "Begawan Walang Dewa",
+    "alias": [],
+    "category": "Baik",
+    "physical": {
+      "Mata": [
+        "Penanggaban"
+      ],
+      "Hidung": [
+        "Wani Miring"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Gejul"
+      ]
+    },
+    "traits": "Bijaksana, suka menolong",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 7,
+    "source_table_page": 60,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-056",
+    "number": 56,
+    "name": "Begawan Gajah Aboh",
+    "alias": [],
+    "category": "Jahat",
+    "physical": {
+      "Mata": [
+        "Penanggalan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Singo Barong"
+      ]
+    },
+    "traits": "Bijaksana, berani, jahat",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 7,
+    "source_table_page": 60,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-057",
+    "number": 57,
+    "name": "Narada",
+    "alias": [],
+    "category": "Baik",
+    "physical": {
+      "Mata": [
+        "Penanggalan"
+      ],
+      "Hidung": [
+        "Wani Miring"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Dlimo Pecah"
+      ]
+    },
+    "traits": "Bijaksana, suka menolong, penyampai wahyu",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 8,
+    "source_table_page": 61,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-058",
+    "number": 58,
+    "name": "Bilung",
+    "alias": [],
+    "category": "Jahat",
+    "physical": {
+      "Mata": [
+        "Telengan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Nyopet"
+      ]
+    },
+    "traits": "Ceria, loyal, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 8,
+    "source_table_page": 61,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-059",
+    "number": 59,
+    "name": "Raden Patrajaya",
+    "alias": [],
+    "category": "Baik",
+    "physical": {
+      "Mata": [
+        "Penanggalan"
+      ],
+      "Hidung": [
+        "Gandik'an"
+      ],
+      "Alis": [
+        "Kluwung"
+      ],
+      "Mulut": [
+        "Nyopet"
+      ]
+    },
+    "traits": "Ceria, loyal, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 8,
+    "source_table_page": 61,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-060",
+    "number": 60,
+    "name": "Demang Mones",
+    "alias": [],
+    "category": "Jahat",
+    "physical": {
+      "Mata": [
+        "Telengan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Nyopet"
+      ]
+    },
+    "traits": "Ceria, loyal, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 8,
+    "source_table_page": 61,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-061",
+    "number": 61,
+    "name": "Demang Mundu",
+    "alias": [],
+    "category": "Jahat",
+    "physical": {
+      "Mata": [
+        "Penanggalan"
+      ],
+      "Hidung": [
+        "Bundu"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Nyopet"
+      ]
+    },
+    "traits": "Ceria, loyal, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 8,
+    "source_table_page": 61,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-062",
+    "number": 62,
+    "name": "Demang Tirto Yudo",
+    "alias": [],
+    "category": "Jahat",
+    "physical": {
+      "Mata": [
+        "Telengan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Nyopet"
+      ],
+      "Kumis": [
+        "Bundelan"
+      ]
+    },
+    "traits": "Ceria, loyal, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 8,
+    "source_table_page": 62,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-063",
+    "number": 63,
+    "name": "Bambang Painem",
+    "alias": [],
+    "category": "Jahat",
+    "physical": {
+      "Mata": [
+        "Telengan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Nyopet"
+      ]
+    },
+    "traits": "Ceria, loyal, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 8,
+    "source_table_page": 62,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-064",
+    "number": 64,
+    "name": "Emban Dawolo",
+    "alias": [],
+    "category": "Baik",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Nyopet"
+      ]
+    },
+    "traits": "Ceria, loyal, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 8,
+    "source_table_page": 62,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-065",
+    "number": 65,
+    "name": "Emban Ono Ini",
+    "alias": [],
+    "category": "Baik",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Nyopet"
+      ]
+    },
+    "traits": "Ceria, loyal, setia",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 8,
+    "source_table_page": 62,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-066",
+    "number": 66,
+    "name": "Jarodeh",
+    "alias": [],
+    "category": "Baik",
+    "physical": {
+      "Mata": [
+        "Penanggalan"
+      ],
+      "Hidung": [
+        "Gantik'an"
+      ],
+      "Alis": [
+        "Kluwung"
+      ],
+      "Mulut": [
+        "Nyopet"
+      ]
+    },
+    "traits": "Ceria, loyal, setia, pemberi nasehat",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 8,
+    "source_table_page": 62,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-067",
+    "number": 67,
+    "name": "Prasonto",
+    "alias": [],
+    "category": "Baik",
+    "physical": {
+      "Mata": [
+        "Dondongan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kluwung"
+      ],
+      "Mulut": [
+        "Nyopet"
+      ]
+    },
+    "traits": "Ceria, loyal, setia, pemberi nasehat",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 8,
+    "source_table_page": 63,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-068",
+    "number": 68,
+    "name": "Celeng Srenggi",
+    "alias": [],
+    "category": "Binatang",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "seperti hewan babi"
+      ],
+      "Alis": [
+        "Blarak Sinegar"
+      ],
+      "Mulut": [
+        "Singo Barong"
+      ]
+    },
+    "traits": null,
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 9,
+    "source_table_page": 63,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-069",
+    "number": 69,
+    "name": "Laler Ijo",
+    "alias": [],
+    "category": "Binatang",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Blarak Sineret"
+      ],
+      "Mulut": [
+        "Singo Barong Mangap"
+      ]
+    },
+    "traits": "Peralihan dari Walangwati",
+    "transition_to": null,
+    "transition_from": "MASK-021",
+    "pdf_page": 9,
+    "source_table_page": 63,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-070",
+    "number": 70,
+    "name": "Nogo Tahun",
+    "alias": [],
+    "category": "Binatang",
+    "physical": {
+      "Mata": [
+        "Dondongan"
+      ],
+      "Mulut": [
+        "Singo Barong"
+      ],
+      "Khusus": [
+        "Ukiran kepala seperti sisik naga"
+      ]
+    },
+    "traits": "Peralihan dari Panji Gurawangsa",
+    "transition_to": null,
+    "transition_from": "MASK-043",
+    "pdf_page": 9,
+    "source_table_page": 63,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-071",
+    "number": 71,
+    "name": "Bader Bang",
+    "alias": [],
+    "category": "Binatang",
+    "physical": {
+      "Mata": [
+        "Dondongan"
+      ],
+      "Mulut": [
+        "Terbuka"
+      ],
+      "Khusus": [
+        "Ukiran kepala menyerupai sisik ikan"
+      ]
+    },
+    "traits": null,
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 9,
+    "source_table_page": 63,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-072",
+    "number": 72,
+    "name": "Bedes",
+    "alias": [],
+    "category": "Binatang",
+    "physical": {
+      "Mata": [
+        "Kedelen"
+      ],
+      "Alis": [
+        "Blarak Sinegar"
+      ],
+      "Mulut": [
+        "Singo Barong Mangap"
+      ]
+    },
+    "traits": null,
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 9,
+    "source_table_page": 64,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-073",
+    "number": 73,
+    "name": "Wahmuko",
+    "alias": [],
+    "category": "Buto",
+    "physical": {
+      "Mata": [
+        "Dondongan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kuwel"
+      ],
+      "Mulut": [
+        "Singo Barong Mangap"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Pemberani, tegas, jahat",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 9,
+    "source_table_page": 64,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-074",
+    "number": 74,
+    "name": "Rohmuko",
+    "alias": [],
+    "category": "Buto",
+    "physical": {
+      "Mata": [
+        "Dondongan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kuwel"
+      ],
+      "Mulut": [
+        "Singo Barong Mangap"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Pemberani, tegas, jahat",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 9,
+    "source_table_page": 64,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-075",
+    "number": 75,
+    "name": "Pinggir Muko",
+    "alias": [],
+    "category": "Buto",
+    "physical": {
+      "Mata": [
+        "Dondongan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kuwel"
+      ],
+      "Mulut": [
+        "Singo Barong Mangap"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Pemberani, tegas, jahat",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 9,
+    "source_table_page": 64,
+    "fictional_host_ids": []
+  },
+  {
+    "id": "MASK-076",
+    "number": 76,
+    "name": "Hermuko",
+    "alias": [],
+    "category": "Buto",
+    "physical": {
+      "Mata": [
+        "Dondongan"
+      ],
+      "Hidung": [
+        "Pangotan"
+      ],
+      "Alis": [
+        "Kuwel"
+      ],
+      "Mulut": [
+        "Singo Barong Mangap"
+      ],
+      "Kumis": [
+        "Nunggeng"
+      ]
+    },
+    "traits": "Pemberani, tegas, jahat",
+    "transition_to": null,
+    "transition_from": null,
+    "pdf_page": 10,
+    "source_table_page": 64,
+    "fictional_host_ids": []
+  }
+]

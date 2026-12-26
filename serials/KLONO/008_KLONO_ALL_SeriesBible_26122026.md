@@ -1,0 +1,22 @@
+# Klono — Harga Sebuah Keberanian — Season 1 bible
+**ID:** KLONO · **Tokoh:** Arga / #27
+
+**Tema dan arc:** Melindungi keluarga berubah menjadi keinginan mengendalikan.
+
+Format 16:9; episode 60 detik kecuali KLONO EP1 120 detik. Setiap episode dimulai dengan konflik yang dapat dipahami mandiri dan berakhir pada pilihan karakter.
+
+| EP | Judul | Event | Plot | Cliffhanger |
+|---|---|---|---|---|
+| 01 | Aku Bukan Orang Jahat | EVT-002/003 | Arga merebut kepingan adiknya; dominasi tercatat bersama keberanian; #27 terbentuk. | Mentor mengenal nama Arga sebelum pengumuman. |
+| 02 | Warisan Merah | EVT-004 | Arga memperoleh tawaran latihan; mentor meminta ia belajar berhenti ketika lawan menyerah. | Artefak menunjukkan catatan transaksi lama. |
+| 03 | Harga Sebuah Nama | EVT-005 | Arga ditolak oleh penjaga toko karena topengnya; ia menahan diri. | Adiknya menemukan tanda di kepingan. |
+| 04 | Kepingan Milik Adikku | EVT-005 | Arga menguji bukti dan mencari sumber penjualan. | Satu log pembeli sengaja dihapus. |
+| 05 | Kesetiaan Seorang Patih | EVT-006 | Pemilik #32 memilih membantu Arga, dengan syarat tidak menyerang orang tak bersalah. | Arga mulai meminta kesetiaan tanpa syarat. |
+| 06 | Pahlawan yang Dibenci | EVT-006 | Arga menyelamatkan warga yang sebelumnya menolaknya. | Ia menuntut pengakuan di depan umum. |
+| 07 | Pasar Tanpa Wajah | EVT-007 | Arga melihat peserta gagal diperalat oleh penjual salinan jejak. | Bukti mengarah ke jaringan Balai. |
+| 08 | Retakan Pertama | EVT-007 | Arga mengancam saksi lalu melihat retak; sekutunya menolak cara itu. | Mentor memberi ultimatum. |
+| 09 | Jangan Tunduk | EVT-008 | Arga menolak koreksi mentor dan memutuskan menguji sistem sendiri. | Muncul jadwal Batch Raka. |
+| 10 | Anak Bernama Raka | EVT-009 | Arga menguji tekanan pada ornamen; Raka menyelamatkan anak. | Panel Arga merespons anomali yang sama. |
+
+## Batas informasi dan crossover
+Arga 16 pada EP1, 20 pada EP10. Jangan sebut identitas mentor sampai disetujui; tindakan berbahaya pada T0 bukan pembenaran.

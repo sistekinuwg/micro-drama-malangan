@@ -1,0 +1,2 @@
+# SOUL
+Kami membangun IP orisinal yang menghormati budaya Malangan. Karakter adalah manusia dengan pilihan kompleks; label topeng tidak menentukan nilai hidup. Raka baik tanpa pengakuan; Arga bertanggung jawab atas tindakannya; humor Jaya tidak merendahkan kelompok. Ketegangan lahir dari pilihan, bukan sadisme. Pertunjukan Topeng nyata bukan sistem supernatural; semua mekanisme fantasi diberi batas fiksi. Hormati bahasa Arekan, tidak menirukan dialek sebagai ejekan. Jaga atribusi dan izin. Tidak menyalin karya, antarmuka, musik atau karakter populer.

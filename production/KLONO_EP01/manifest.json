@@ -1,0 +1,843 @@
+{
+  "title": "Klono — Aku Bukan Orang Jahat",
+  "stamp": "26122026_2319",
+  "timezone": "WIB",
+  "nodes": {
+    "001": {
+      "name": "konsep",
+      "file": "001_konsep_26122026_2319.md",
+      "deps": [],
+      "job": "Tentukan tujuan cerita dan batas pekerjaan.",
+      "status": "done"
+    },
+    "002": {
+      "name": "brief",
+      "file": "002_brief_26122026_2319.md",
+      "deps": [
+        "001"
+      ],
+      "job": "Catat sasaran, pesan, batas durasi, keluaran dan bahasa.",
+      "status": "done"
+    },
+    "003": {
+      "name": "lima_ide",
+      "file": "003_lima_ide_26122026_2319.md",
+      "deps": [
+        "002"
+      ],
+      "job": "Bandingkan lima premis, konflik dan akhir.",
+      "status": "done"
+    },
+    "004": {
+      "name": "pilihan",
+      "file": "004_pilihan_26122026_2319.md",
+      "deps": [
+        "003"
+      ],
+      "job": "Catat ide terpilih dan alasan yang diketahui.",
+      "status": "done"
+    },
+    "005": {
+      "name": "alur_global",
+      "file": "005_alur_global_26122026_2319.md",
+      "deps": [
+        "004"
+      ],
+      "job": "Rangkai pembuka, masalah, perubahan dan akhir.",
+      "status": "done"
+    },
+    "006": {
+      "name": "visual",
+      "file": "006_visual_26122026_2319.md",
+      "deps": [
+        "005"
+      ],
+      "job": "Tentukan gaya, warna, format dan kesinambungan.",
+      "status": "done"
+    },
+    "007": {
+      "name": "tokoh",
+      "file": "007_tokoh_26122026_2319.md",
+      "deps": [
+        "006"
+      ],
+      "job": "Tentukan daftar tokoh dan hubungan.",
+      "status": "done"
+    },
+    "008": {
+      "name": "latar",
+      "file": "008_latar_26122026_2319.md",
+      "deps": [
+        "006"
+      ],
+      "job": "Kunci lokasi, properti dan arah cahaya.",
+      "status": "done"
+    },
+    "009": {
+      "name": "audio",
+      "file": "009_audio_26122026_2319.md",
+      "deps": [
+        "005"
+      ],
+      "job": "Tetapkan penutur, aksen dan dinamika suara.",
+      "status": "done"
+    },
+    "010": {
+      "name": "naskah_vo",
+      "file": "010_naskah_vo_26122026_2319.md",
+      "deps": [
+        "009"
+      ],
+      "job": "Susun teks utuh sesuai urutan adegan.",
+      "status": "done"
+    },
+    "011": {
+      "name": "elevenlabs",
+      "file": "011_elevenlabs_26122026_2319.md",
+      "deps": [
+        "010"
+      ],
+      "job": "Tambahkan tag ekspresi untuk ElevenLabs.",
+      "status": "done"
+    },
+    "012": {
+      "name": "gemini",
+      "file": "012_gemini_26122026_2319.md",
+      "deps": [
+        "010"
+      ],
+      "job": "Pisahkan gaya dan tag vokal Gemini.",
+      "status": "done"
+    },
+    "013": {
+      "name": "rekaman",
+      "file": "013_rekaman_26122026_2319.md",
+      "deps": [
+        "010"
+      ],
+      "job": "Periksa audio nyata, ukur durasi dan batas kalimat.",
+      "status": "ready"
+    },
+    "014": {
+      "name": "storyboard",
+      "file": "014_storyboard_26122026_2319.md",
+      "deps": [
+        "007",
+        "008",
+        "010"
+      ],
+      "job": "Petakan dialog ke nomor adegan dan waktu.",
+      "status": "done"
+    },
+    "015": {
+      "name": "master_video",
+      "file": "015_master_video_26122026_2319.md",
+      "deps": [
+        "014"
+      ],
+      "job": "Rumuskan aturan gambar, gerak dan larangan visual.",
+      "status": "done"
+    },
+    "016": {
+      "name": "referensi_tokoh",
+      "file": "016_referensi_tokoh_26122026_2319.md",
+      "deps": [
+        "007"
+      ],
+      "job": "Buat dan cek lembar referensi setiap tokoh.",
+      "status": "ready"
+    },
+    "017": {
+      "name": "referensi_latar",
+      "file": "017_referensi_latar_26122026_2319.md",
+      "deps": [
+        "008"
+      ],
+      "job": "Buat dan cek referensi lokasi.",
+      "status": "ready"
+    },
+    "018": {
+      "name": "adegan_01",
+      "file": "018_adegan_01_26122026_2319.md",
+      "deps": [
+        "014"
+      ],
+      "job": "Tentukan waktu, emosi dan kalimat VO.",
+      "status": "done"
+    },
+    "019": {
+      "name": "adegan_01_visual",
+      "file": "019_adegan_01_visual_26122026_2319.md",
+      "deps": [
+        "018"
+      ],
+      "job": "Tentukan pose, lokasi dan komposisi bingkai.",
+      "status": "done"
+    },
+    "020": {
+      "name": "adegan_01_gerak",
+      "file": "020_adegan_01_gerak_26122026_2319.md",
+      "deps": [
+        "019",
+        "015"
+      ],
+      "job": "Tulis prompt gerak dan sambungan gambar.",
+      "status": "done"
+    },
+    "021": {
+      "name": "adegan_01_klip",
+      "file": "021_adegan_01_klip_26122026_2319.md",
+      "deps": [
+        "020",
+        "016",
+        "017"
+      ],
+      "job": "Hasilkan video, catat berkas dan durasi aktual.",
+      "status": "waiting"
+    },
+    "022": {
+      "name": "adegan_01_uji",
+      "file": "022_adegan_01_uji_26122026_2319.md",
+      "deps": [
+        "021",
+        "013"
+      ],
+      "job": "Periksa sinkronisasi VO, identitas dan transisi.",
+      "status": "waiting"
+    },
+    "023": {
+      "name": "adegan_02",
+      "file": "023_adegan_02_26122026_2319.md",
+      "deps": [
+        "014"
+      ],
+      "job": "Tentukan waktu, emosi dan kalimat VO.",
+      "status": "done"
+    },
+    "024": {
+      "name": "adegan_02_visual",
+      "file": "024_adegan_02_visual_26122026_2319.md",
+      "deps": [
+        "023"
+      ],
+      "job": "Tentukan pose, lokasi dan komposisi bingkai.",
+      "status": "done"
+    },
+    "025": {
+      "name": "adegan_02_gerak",
+      "file": "025_adegan_02_gerak_26122026_2319.md",
+      "deps": [
+        "024",
+        "015"
+      ],
+      "job": "Tulis prompt gerak dan sambungan gambar.",
+      "status": "done"
+    },
+    "026": {
+      "name": "adegan_02_klip",
+      "file": "026_adegan_02_klip_26122026_2319.md",
+      "deps": [
+        "025",
+        "016",
+        "017"
+      ],
+      "job": "Hasilkan video, catat berkas dan durasi aktual.",
+      "status": "waiting"
+    },
+    "027": {
+      "name": "adegan_02_uji",
+      "file": "027_adegan_02_uji_26122026_2319.md",
+      "deps": [
+        "026",
+        "013"
+      ],
+      "job": "Periksa sinkronisasi VO, identitas dan transisi.",
+      "status": "waiting"
+    },
+    "028": {
+      "name": "adegan_03",
+      "file": "028_adegan_03_26122026_2319.md",
+      "deps": [
+        "014"
+      ],
+      "job": "Tentukan waktu, emosi dan kalimat VO.",
+      "status": "done"
+    },
+    "029": {
+      "name": "adegan_03_visual",
+      "file": "029_adegan_03_visual_26122026_2319.md",
+      "deps": [
+        "028"
+      ],
+      "job": "Tentukan pose, lokasi dan komposisi bingkai.",
+      "status": "done"
+    },
+    "030": {
+      "name": "adegan_03_gerak",
+      "file": "030_adegan_03_gerak_26122026_2319.md",
+      "deps": [
+        "029",
+        "015"
+      ],
+      "job": "Tulis prompt gerak dan sambungan gambar.",
+      "status": "done"
+    },
+    "031": {
+      "name": "adegan_03_klip",
+      "file": "031_adegan_03_klip_26122026_2319.md",
+      "deps": [
+        "030",
+        "016",
+        "017"
+      ],
+      "job": "Hasilkan video, catat berkas dan durasi aktual.",
+      "status": "waiting"
+    },
+    "032": {
+      "name": "adegan_03_uji",
+      "file": "032_adegan_03_uji_26122026_2319.md",
+      "deps": [
+        "031",
+        "013"
+      ],
+      "job": "Periksa sinkronisasi VO, identitas dan transisi.",
+      "status": "waiting"
+    },
+    "033": {
+      "name": "adegan_04",
+      "file": "033_adegan_04_26122026_2319.md",
+      "deps": [
+        "014"
+      ],
+      "job": "Tentukan waktu, emosi dan kalimat VO.",
+      "status": "done"
+    },
+    "034": {
+      "name": "adegan_04_visual",
+      "file": "034_adegan_04_visual_26122026_2319.md",
+      "deps": [
+        "033"
+      ],
+      "job": "Tentukan pose, lokasi dan komposisi bingkai.",
+      "status": "done"
+    },
+    "035": {
+      "name": "adegan_04_gerak",
+      "file": "035_adegan_04_gerak_26122026_2319.md",
+      "deps": [
+        "034",
+        "015"
+      ],
+      "job": "Tulis prompt gerak dan sambungan gambar.",
+      "status": "done"
+    },
+    "036": {
+      "name": "adegan_04_klip",
+      "file": "036_adegan_04_klip_26122026_2319.md",
+      "deps": [
+        "035",
+        "016",
+        "017"
+      ],
+      "job": "Hasilkan video, catat berkas dan durasi aktual.",
+      "status": "waiting"
+    },
+    "037": {
+      "name": "adegan_04_uji",
+      "file": "037_adegan_04_uji_26122026_2319.md",
+      "deps": [
+        "036",
+        "013"
+      ],
+      "job": "Periksa sinkronisasi VO, identitas dan transisi.",
+      "status": "waiting"
+    },
+    "038": {
+      "name": "adegan_05",
+      "file": "038_adegan_05_26122026_2319.md",
+      "deps": [
+        "014"
+      ],
+      "job": "Tentukan waktu, emosi dan kalimat VO.",
+      "status": "done"
+    },
+    "039": {
+      "name": "adegan_05_visual",
+      "file": "039_adegan_05_visual_26122026_2319.md",
+      "deps": [
+        "038"
+      ],
+      "job": "Tentukan pose, lokasi dan komposisi bingkai.",
+      "status": "done"
+    },
+    "040": {
+      "name": "adegan_05_gerak",
+      "file": "040_adegan_05_gerak_26122026_2319.md",
+      "deps": [
+        "039",
+        "015"
+      ],
+      "job": "Tulis prompt gerak dan sambungan gambar.",
+      "status": "done"
+    },
+    "041": {
+      "name": "adegan_05_klip",
+      "file": "041_adegan_05_klip_26122026_2319.md",
+      "deps": [
+        "040",
+        "016",
+        "017"
+      ],
+      "job": "Hasilkan video, catat berkas dan durasi aktual.",
+      "status": "waiting"
+    },
+    "042": {
+      "name": "adegan_05_uji",
+      "file": "042_adegan_05_uji_26122026_2319.md",
+      "deps": [
+        "041",
+        "013"
+      ],
+      "job": "Periksa sinkronisasi VO, identitas dan transisi.",
+      "status": "waiting"
+    },
+    "043": {
+      "name": "adegan_06",
+      "file": "043_adegan_06_26122026_2319.md",
+      "deps": [
+        "014"
+      ],
+      "job": "Tentukan waktu, emosi dan kalimat VO.",
+      "status": "done"
+    },
+    "044": {
+      "name": "adegan_06_visual",
+      "file": "044_adegan_06_visual_26122026_2319.md",
+      "deps": [
+        "043"
+      ],
+      "job": "Tentukan pose, lokasi dan komposisi bingkai.",
+      "status": "done"
+    },
+    "045": {
+      "name": "adegan_06_gerak",
+      "file": "045_adegan_06_gerak_26122026_2319.md",
+      "deps": [
+        "044",
+        "015"
+      ],
+      "job": "Tulis prompt gerak dan sambungan gambar.",
+      "status": "done"
+    },
+    "046": {
+      "name": "adegan_06_klip",
+      "file": "046_adegan_06_klip_26122026_2319.md",
+      "deps": [
+        "045",
+        "016",
+        "017"
+      ],
+      "job": "Hasilkan video, catat berkas dan durasi aktual.",
+      "status": "waiting"
+    },
+    "047": {
+      "name": "adegan_06_uji",
+      "file": "047_adegan_06_uji_26122026_2319.md",
+      "deps": [
+        "046",
+        "013"
+      ],
+      "job": "Periksa sinkronisasi VO, identitas dan transisi.",
+      "status": "waiting"
+    },
+    "048": {
+      "name": "adegan_07",
+      "file": "048_adegan_07_26122026_2319.md",
+      "deps": [
+        "014"
+      ],
+      "job": "Tentukan waktu, emosi dan kalimat VO.",
+      "status": "done"
+    },
+    "049": {
+      "name": "adegan_07_visual",
+      "file": "049_adegan_07_visual_26122026_2319.md",
+      "deps": [
+        "048"
+      ],
+      "job": "Tentukan pose, lokasi dan komposisi bingkai.",
+      "status": "done"
+    },
+    "050": {
+      "name": "adegan_07_gerak",
+      "file": "050_adegan_07_gerak_26122026_2319.md",
+      "deps": [
+        "049",
+        "015"
+      ],
+      "job": "Tulis prompt gerak dan sambungan gambar.",
+      "status": "done"
+    },
+    "051": {
+      "name": "adegan_07_klip",
+      "file": "051_adegan_07_klip_26122026_2319.md",
+      "deps": [
+        "050",
+        "016",
+        "017"
+      ],
+      "job": "Hasilkan video, catat berkas dan durasi aktual.",
+      "status": "waiting"
+    },
+    "052": {
+      "name": "adegan_07_uji",
+      "file": "052_adegan_07_uji_26122026_2319.md",
+      "deps": [
+        "051",
+        "013"
+      ],
+      "job": "Periksa sinkronisasi VO, identitas dan transisi.",
+      "status": "waiting"
+    },
+    "053": {
+      "name": "adegan_08",
+      "file": "053_adegan_08_26122026_2319.md",
+      "deps": [
+        "014"
+      ],
+      "job": "Tentukan waktu, emosi dan kalimat VO.",
+      "status": "done"
+    },
+    "054": {
+      "name": "adegan_08_visual",
+      "file": "054_adegan_08_visual_26122026_2319.md",
+      "deps": [
+        "053"
+      ],
+      "job": "Tentukan pose, lokasi dan komposisi bingkai.",
+      "status": "done"
+    },
+    "055": {
+      "name": "adegan_08_gerak",
+      "file": "055_adegan_08_gerak_26122026_2319.md",
+      "deps": [
+        "054",
+        "015"
+      ],
+      "job": "Tulis prompt gerak dan sambungan gambar.",
+      "status": "done"
+    },
+    "056": {
+      "name": "adegan_08_klip",
+      "file": "056_adegan_08_klip_26122026_2319.md",
+      "deps": [
+        "055",
+        "016",
+        "017"
+      ],
+      "job": "Hasilkan video, catat berkas dan durasi aktual.",
+      "status": "waiting"
+    },
+    "057": {
+      "name": "adegan_08_uji",
+      "file": "057_adegan_08_uji_26122026_2319.md",
+      "deps": [
+        "056",
+        "013"
+      ],
+      "job": "Periksa sinkronisasi VO, identitas dan transisi.",
+      "status": "waiting"
+    },
+    "058": {
+      "name": "adegan_09",
+      "file": "058_adegan_09_26122026_2319.md",
+      "deps": [
+        "014"
+      ],
+      "job": "Tentukan waktu, emosi dan kalimat VO.",
+      "status": "done"
+    },
+    "059": {
+      "name": "adegan_09_visual",
+      "file": "059_adegan_09_visual_26122026_2319.md",
+      "deps": [
+        "058"
+      ],
+      "job": "Tentukan pose, lokasi dan komposisi bingkai.",
+      "status": "done"
+    },
+    "060": {
+      "name": "adegan_09_gerak",
+      "file": "060_adegan_09_gerak_26122026_2319.md",
+      "deps": [
+        "059",
+        "015"
+      ],
+      "job": "Tulis prompt gerak dan sambungan gambar.",
+      "status": "done"
+    },
+    "061": {
+      "name": "adegan_09_klip",
+      "file": "061_adegan_09_klip_26122026_2319.md",
+      "deps": [
+        "060",
+        "016",
+        "017"
+      ],
+      "job": "Hasilkan video, catat berkas dan durasi aktual.",
+      "status": "waiting"
+    },
+    "062": {
+      "name": "adegan_09_uji",
+      "file": "062_adegan_09_uji_26122026_2319.md",
+      "deps": [
+        "061",
+        "013"
+      ],
+      "job": "Periksa sinkronisasi VO, identitas dan transisi.",
+      "status": "waiting"
+    },
+    "063": {
+      "name": "adegan_10",
+      "file": "063_adegan_10_26122026_2319.md",
+      "deps": [
+        "014"
+      ],
+      "job": "Tentukan waktu, emosi dan kalimat VO.",
+      "status": "done"
+    },
+    "064": {
+      "name": "adegan_10_visual",
+      "file": "064_adegan_10_visual_26122026_2319.md",
+      "deps": [
+        "063"
+      ],
+      "job": "Tentukan pose, lokasi dan komposisi bingkai.",
+      "status": "done"
+    },
+    "065": {
+      "name": "adegan_10_gerak",
+      "file": "065_adegan_10_gerak_26122026_2319.md",
+      "deps": [
+        "064",
+        "015"
+      ],
+      "job": "Tulis prompt gerak dan sambungan gambar.",
+      "status": "done"
+    },
+    "066": {
+      "name": "adegan_10_klip",
+      "file": "066_adegan_10_klip_26122026_2319.md",
+      "deps": [
+        "065",
+        "016",
+        "017"
+      ],
+      "job": "Hasilkan video, catat berkas dan durasi aktual.",
+      "status": "waiting"
+    },
+    "067": {
+      "name": "adegan_10_uji",
+      "file": "067_adegan_10_uji_26122026_2319.md",
+      "deps": [
+        "066",
+        "013"
+      ],
+      "job": "Periksa sinkronisasi VO, identitas dan transisi.",
+      "status": "waiting"
+    },
+    "068": {
+      "name": "adegan_11",
+      "file": "068_adegan_11_26122026_2319.md",
+      "deps": [
+        "014"
+      ],
+      "job": "Tentukan waktu, emosi dan kalimat VO.",
+      "status": "done"
+    },
+    "069": {
+      "name": "adegan_11_visual",
+      "file": "069_adegan_11_visual_26122026_2319.md",
+      "deps": [
+        "068"
+      ],
+      "job": "Tentukan pose, lokasi dan komposisi bingkai.",
+      "status": "done"
+    },
+    "070": {
+      "name": "adegan_11_gerak",
+      "file": "070_adegan_11_gerak_26122026_2319.md",
+      "deps": [
+        "069",
+        "015"
+      ],
+      "job": "Tulis prompt gerak dan sambungan gambar.",
+      "status": "done"
+    },
+    "071": {
+      "name": "adegan_11_klip",
+      "file": "071_adegan_11_klip_26122026_2319.md",
+      "deps": [
+        "070",
+        "016",
+        "017"
+      ],
+      "job": "Hasilkan video, catat berkas dan durasi aktual.",
+      "status": "waiting"
+    },
+    "072": {
+      "name": "adegan_11_uji",
+      "file": "072_adegan_11_uji_26122026_2319.md",
+      "deps": [
+        "071",
+        "013"
+      ],
+      "job": "Periksa sinkronisasi VO, identitas dan transisi.",
+      "status": "waiting"
+    },
+    "073": {
+      "name": "adegan_12",
+      "file": "073_adegan_12_26122026_2319.md",
+      "deps": [
+        "014"
+      ],
+      "job": "Tentukan waktu, emosi dan kalimat VO.",
+      "status": "done"
+    },
+    "074": {
+      "name": "adegan_12_visual",
+      "file": "074_adegan_12_visual_26122026_2319.md",
+      "deps": [
+        "073"
+      ],
+      "job": "Tentukan pose, lokasi dan komposisi bingkai.",
+      "status": "done"
+    },
+    "075": {
+      "name": "adegan_12_gerak",
+      "file": "075_adegan_12_gerak_26122026_2319.md",
+      "deps": [
+        "074",
+        "015"
+      ],
+      "job": "Tulis prompt gerak dan sambungan gambar.",
+      "status": "done"
+    },
+    "076": {
+      "name": "adegan_12_klip",
+      "file": "076_adegan_12_klip_26122026_2319.md",
+      "deps": [
+        "075",
+        "016",
+        "017"
+      ],
+      "job": "Hasilkan video, catat berkas dan durasi aktual.",
+      "status": "waiting"
+    },
+    "077": {
+      "name": "adegan_12_uji",
+      "file": "077_adegan_12_uji_26122026_2319.md",
+      "deps": [
+        "076",
+        "013"
+      ],
+      "job": "Periksa sinkronisasi VO, identitas dan transisi.",
+      "status": "waiting"
+    },
+    "078": {
+      "name": "pascaproduksi",
+      "file": "078_pascaproduksi_26122026_2319.md",
+      "deps": [
+        "022",
+        "027",
+        "032",
+        "037",
+        "042",
+        "047",
+        "052",
+        "057",
+        "062",
+        "067",
+        "072",
+        "077"
+      ],
+      "job": "Rakit klip sesuai rekaman.",
+      "status": "waiting"
+    },
+    "079": {
+      "name": "musik_efek",
+      "file": "079_musik_efek_26122026_2319.md",
+      "deps": [
+        "078"
+      ],
+      "job": "Atur musik dan efek agar dialog jelas.",
+      "status": "waiting"
+    },
+    "080": {
+      "name": "subtitel",
+      "file": "080_subtitel_26122026_2319.md",
+      "deps": [
+        "078"
+      ],
+      "job": "Susun SRT sesuai audio dan cek ejaan.",
+      "status": "waiting"
+    },
+    "081": {
+      "name": "render",
+      "file": "081_render_26122026_2319.md",
+      "deps": [
+        "079",
+        "080"
+      ],
+      "job": "Ekspor video dan periksa gambar serta audio.",
+      "status": "waiting"
+    },
+    "082": {
+      "name": "uji_final",
+      "file": "082_uji_final_26122026_2319.md",
+      "deps": [
+        "081"
+      ],
+      "job": "Tinjau video utuh, hak aset dan fakta sebelum rilis.",
+      "status": "waiting"
+    },
+    "083": {
+      "name": "dokumentasi",
+      "file": "083_dokumentasi_26122026_2319.md",
+      "deps": [
+        "020",
+        "025",
+        "030",
+        "035",
+        "040",
+        "045",
+        "050",
+        "055",
+        "060",
+        "065",
+        "070",
+        "075"
+      ],
+      "job": "Kumpulkan panduan dan storyboard.",
+      "status": "done"
+    },
+    "084": {
+      "name": "html",
+      "file": "084_html_26122026_2319.md",
+      "deps": [
+        "083"
+      ],
+      "job": "Cek tombol salin dan gambar pada HTML.",
+      "status": "ready"
+    },
+    "085": {
+      "name": "pdf",
+      "file": "085_pdf_26122026_2319.md",
+      "deps": [
+        "083"
+      ],
+      "job": "Cek jumlah halaman dan keterbacaan PDF.",
+      "status": "ready"
+    }
+  }
+}

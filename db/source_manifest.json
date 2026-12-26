@@ -1,0 +1,182 @@
+[
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/.agent.md",
+    "bytes": 3348,
+    "sha256": "e796d8256e78192baa7e643ac590bbc36f9255671f5c7a37174f65cd21d54fe5"
+  },
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/.memory.md",
+    "bytes": 4133,
+    "sha256": "4abb5470029674da32062c3a0188819d1ffddda78ca0b6a6f0b44bf93455c4e7"
+  },
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/.soul.md",
+    "bytes": 2148,
+    "sha256": "df5764be4849b3e44d5a6055c7a43cc39feebc503dc66b2b3917c01a7bca7ea7"
+  },
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/001_RUPA_TANPA_NAMA_ALL_StoryBible_26122026.md",
+    "bytes": 9694,
+    "sha256": "d44cfc0d9f00dc554b7f296cf84c7494997e7aeef8aae56dde5eaebcd7000738"
+  },
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/002_RUPA_TANPA_NAMA_ALL_Katalog76Topeng_26122026.md",
+    "bytes": 14960,
+    "sha256": "0dd3a8003cfbaf34f791855fa8e9bde5b527005779dbef379b8cb842a1b14f07"
+  },
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/003_RUPA_TANPA_NAMA_EP01_CharacterLock_26122026.md",
+    "bytes": 6380,
+    "sha256": "20a8e1cfd484ddc1331635735fcd4119fd30f9f15c3464ba66a21c0dce5d23b0"
+  },
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/004_RUPA_TANPA_NAMA_EP01_CharacterPrompts_26122026.md",
+    "bytes": 7916,
+    "sha256": "2c3864f10fafeb969002680d34a5b4c334a103bdcfe353d065c8e2f8d705ac3e"
+  },
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/005_RUPA_TANPA_NAMA_EP01_LocationsProps_26122026.md",
+    "bytes": 4359,
+    "sha256": "4a8f382b369cbc0ff0a6480bfee4ff0b3ae8e96530616b15bbfe9f91c80fd58c"
+  },
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/006_RUPA_TANPA_NAMA_EP01_Screenplay_26122026.md",
+    "bytes": 6834,
+    "sha256": "98d3e6196f5d80bd8fc1d1f99c861c90b71a88e1a419f738ff542f929c032cc6"
+  },
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/007_RUPA_TANPA_NAMA_ALL_CheatsheetDesain_26122026.md",
+    "bytes": 6115,
+    "sha256": "511bb33f93c05d2145da2d1024ca41cb52e894ee1fcad7cb50e7b56dceeb445f"
+  },
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/README.md",
+    "bytes": 2842,
+    "sha256": "17fa69cd01555ddca44fa9a9496567c15f5b8da8fa14db757887956312a654cd"
+  },
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/assets/CHAR-001_Raka_4Fase.jpg",
+    "bytes": 563928,
+    "sha256": "0e2eeda1a0ae7df2bf2619441b377f22624e97bc0e7af1f5556b4ccacc3e510f"
+  },
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/assets/CHAR-002_DewiSekartaji.jpg",
+    "bytes": 513187,
+    "sha256": "09abb3d2a287bf0fbcce47e106a61aadb2f3888ee62d1e6383e6c77645eaaea2"
+  },
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/assets/CHAR-003_KlonoSewandono.jpg",
+    "bytes": 543261,
+    "sha256": "f3f4e4f9cf48ffd9c34d8db912745bf311293091914113aa091c689e6f7df897"
+  },
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/assets/CHAR-004_BapangJayaSentika.jpg",
+    "bytes": 557775,
+    "sha256": "8a1d2758634fe7c1278e3b6a0b93cc2a06110be9b956b0ff905bd6837964d954"
+  },
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/assets/CHAR-005_PanjiAsmoroBangunSenior.jpg",
+    "bytes": 717264,
+    "sha256": "3558740f2895761ba29b2a6d967bd6e255d72cb0195db0aad567b2a37a18524d"
+  },
+  {
+    "path": "archive/rupa-tanpa-nama-topeng-malang-repo/references/katalog76karaktertopengmalangan.pdf",
+    "bytes": 1430249,
+    "sha256": "f74a5b0bdec66faf96230113bd3d797488f19207867364566f3d361c44b462e5"
+  },
+  {
+    "path": "archive/topeng_malangan_universe_26122026/.agent.md",
+    "bytes": 834,
+    "sha256": "d544ec4e8b4e628af37f15076ed3e7440bac3d919cee5fb99523cb676e4085cb"
+  },
+  {
+    "path": "archive/topeng_malangan_universe_26122026/.memory.md",
+    "bytes": 864,
+    "sha256": "cb67c5474186f9350c5d126c28b5a35fb55e9a6eb93b9fe62b13bdf51f91d645"
+  },
+  {
+    "path": "archive/topeng_malangan_universe_26122026/.soul.md",
+    "bytes": 575,
+    "sha256": "2b05830ba674c24f9edc0a4ca7f4a8ccd6350d8cf856f94587a78f8a93a23643"
+  },
+  {
+    "path": "archive/topeng_malangan_universe_26122026/README.md",
+    "bytes": 1218,
+    "sha256": "598ed604e936cef99498d03649a51294159c54b227de37dcb8acf56cc6cc0545"
+  },
+  {
+    "path": "archive/topeng_malangan_universe_26122026/docs/topeng-malangan/001_UNIVERSE_BIBLE_TopengMalangan_26122026.md",
+    "bytes": 611,
+    "sha256": "f3e3bdae29a888509ab568d67fe734be8cd7b4055383580e96db651c756c0cdc"
+  },
+  {
+    "path": "archive/topeng_malangan_universe_26122026/docs/topeng-malangan/002_KATALOG_76_TOPENG_TopengMalangan_26122026.md",
+    "bytes": 586,
+    "sha256": "0b531587a7be4a2a22393580e6a2901e58ffc18349411e25c7c35734a076093f"
+  },
+  {
+    "path": "archive/topeng_malangan_universe_26122026/docs/topeng-malangan/003_MEKANIK_EVOLUSI_TopengMalangan_26122026.md",
+    "bytes": 423,
+    "sha256": "66f3a123139b4002c2cf398bba4a26682539fa9e50c183f2398ad940573379d4"
+  },
+  {
+    "path": "archive/topeng_malangan_universe_26122026/docs/topeng-malangan/004_CHEATSHEET_DESAIN_TopengMalangan_26122026.md",
+    "bytes": 381,
+    "sha256": "5f58f3e12c26295822b6aae826f854afb8b624f5d516189a9daaa1d3a3b655aa"
+  },
+  {
+    "path": "assets/original/CHAR-001_Raka_4Fase.jpg",
+    "bytes": 563928,
+    "sha256": "0e2eeda1a0ae7df2bf2619441b377f22624e97bc0e7af1f5556b4ccacc3e510f"
+  },
+  {
+    "path": "assets/original/CHAR-002_DewiSekartaji.jpg",
+    "bytes": 513187,
+    "sha256": "09abb3d2a287bf0fbcce47e106a61aadb2f3888ee62d1e6383e6c77645eaaea2"
+  },
+  {
+    "path": "assets/original/CHAR-003_KlonoSewandono.jpg",
+    "bytes": 543261,
+    "sha256": "f3f4e4f9cf48ffd9c34d8db912745bf311293091914113aa091c689e6f7df897"
+  },
+  {
+    "path": "assets/original/CHAR-004_BapangJayaSentika.jpg",
+    "bytes": 557775,
+    "sha256": "8a1d2758634fe7c1278e3b6a0b93cc2a06110be9b956b0ff905bd6837964d954"
+  },
+  {
+    "path": "assets/original/CHAR-005_PanjiAsmoroBangunSenior.jpg",
+    "bytes": 717264,
+    "sha256": "3558740f2895761ba29b2a6d967bd6e255d72cb0195db0aad567b2a37a18524d"
+  },
+  {
+    "path": "references/additional/420396689-Topeng-Malangan.docx",
+    "bytes": 8197173,
+    "sha256": "27e31508815fb9d4a9f047245fea2410017469886369fe128b366de23ab27c0f"
+  },
+  {
+    "path": "references/additional/440667620-Pembelajaran-Seni-Topeng-Malang-EBOOK-pdf.pdf",
+    "bytes": 4263339,
+    "sha256": "32956a594ee81f0a1e82d9f881e99bdc0791530731fe8c424585c76db05fcb92"
+  },
+  {
+    "path": "references/additional/528029795-TOPENG-MALANG.docx",
+    "bytes": 252865,
+    "sha256": "65a1406e2464bf080d8b1c63c1b4ded724c771d0038e7e696128e58fce526963"
+  },
+  {
+    "path": "references/additional/597209589-TOPENG-MALANGAN.pdf",
+    "bytes": 1445483,
+    "sha256": "ab3a6464aa390cdd2a6164285bd4ec2b1ea670a56ab07259cdf37db543ed5b45"
+  },
+  {
+    "path": "references/additional/676231613-Topeng-Malangan.pdf",
+    "bytes": 647420,
+    "sha256": "32cad22791e1dc68f7ce2041ae59741a0c5dc045f96b1299696c0bd55705278e"
+  },
+  {
+    "path": "references/katalog76karaktertopengmalangan.pdf",
+    "bytes": 1430249,
+    "sha256": "f74a5b0bdec66faf96230113bd3d797488f19207867364566f3d361c44b462e5"
+  }
+]

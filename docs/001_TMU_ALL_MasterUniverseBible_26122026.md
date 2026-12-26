@@ -1,0 +1,25 @@
+# TOPENG MALANGAN UNIVERSE — Master bible v1.0
+**Production brand:** WEALTH SPRING AI · Malang masa depan alternatif · 16:9, 1920×1080 · cinematic storybook anime · 60–180 detik per episode.
+**Status:** sumber lama terkunci di archive; ekspansi ini baseline usulan produksi, tidak mengklaim persetujuan final atas tambahan lore.
+
+## Premis dan tema
+Setiap anak lahir berwajah sosial putih polos tanpa fitur. Menjelang remaja, institusi Balai Penempaan merekam tindakan dan latihan melalui Sang Penilai. Akhir Batch mempertemukan jejak tindakan dengan 76 template topeng. Orang dewasa bertemplate sama dapat mewariskan ilmu atau artefak. Raka yang dianggap gagal tiba-tiba menjadi Panji #03 setelah menyelamatkan anak; anomali jalur #22/#33 mengungkap keterbatasan sistem, bukan perubahan langsung dari #03 ke #33. Arga, pemilik Klono #27, pernah menolong keluarga tetapi membiarkan amarahnya mengendalikan keputusan.
+**Pertanyaan dramatis:** Apakah tindakan yang dapat diukur selalu menandakan kualitas moral? Tidak. Status sosial bukan nilai manusia.
+
+## Dunia dan institusi fiksi
+- Balai Kedungmonggo: upacara Batch, ruang arsip, jalur banding; bukan representasi institusi nyata.
+- Sang Penilai: jaringan sensor/relik, membaca bukti tindakan, bukan pikiran; prediksi bisa salah. Dewan Balai merawat aturan, sebagian menutup kesalahan lama.
+- Pasar Kepingan: distribusi ilegal salinan jejak. Jejak tak dapat membeli watak; pemalsuan menghasilkan retak.
+- Rumah Warisan: ruang komunitas pemilik template sejenis; hadiah sukarela dari mentor, bukan keturunan otomatis.
+- Lorong Resonansi: fasilitas arsip lama di bawah balai; tiga rute peralihan merupakan adaptasi fiksi, bukan ritual budaya nyata.
+- Warga polos/parsial tetap memiliki hak, pekerjaan, relasi, serta akses banding; diskriminasi masyarakat adalah konflik, bukan legitimasi.
+
+## Lima benang cerita
+RUPA (Raka) → menguji legitimasi hasil Batch. KLONO (Arga) → pilihan antara melindungi dan menguasai. SEKARTAJI → verifikasi ingatan warisan. BAPANG → penyelidikan pasar kepingan lewat humor. PERALIHAN → tiga jalur langka dan hak menentukan diri.
+Satu sejarah global, tidak ada multiverse, tidak terkait Alya/Laras/Bayu. Semua serial memiliki motif, taruhan, klimaks sendiri; crossover menambah makna bukan prasyarat mengerti cerita.
+
+## Struktur musim dan aturan pengungkapan
+Episode pilot RUPA tetap 60 detik, 6×10 detik. KLONO pilot 120 detik, episode lain 60 detik dalam draft ini. Titik bersama T0 = Batch Raka. Arga adalah CHAR-003 ketika dewasa muda, bukan pemilik lain. Saksi di atap T0 melihat resonansi anomali; motivasi tidak membenarkan bahayanya pada anak. Identitas mentor Klono dan pelaku penghapusan arsip ditahan sampai akhir musim. Tidak ada pengungkapan identitas sekunder Raka yang definitif pada musim 1.
+ 
+## Sumber budaya vs fiksi
+Katalog PDF mengikat nomor, anatomi, golongan, makna warna, dan tiga relasi peralihan. Hologram, sistem evaluasi, penempaan, warisan supernatural, rute perjalanan, dialog dan alur adalah fiksi. Warna merah adalah pemberani, hitam/biru bijaksana, putih/emas suci, kuning ceria, hijau damai/subur, merah muda berani/setia. Tidak mengasosiasikan bentuk wajah, dialek, golongan atau warna dengan moral mutlak. Review praktisi budaya sebelum publikasi.

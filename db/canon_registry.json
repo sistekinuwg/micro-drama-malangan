@@ -1,0 +1,70 @@
+{
+  "version": "1.0-draft",
+  "source_precedence": [
+    "references/katalog76karaktertopengmalangan.pdf",
+    "docs/002_TMU_ALL_SourceAudit_26122026.md",
+    "docs/001_TMU_ALL_MasterUniverseBible_26122026.md",
+    "docs/004_TMU_ALL_GlobalTimeline_26122026.md",
+    "db/masks.json",
+    "serials",
+    "archive"
+  ],
+  "transitions": [
+    {
+      "id": "TR-01",
+      "from": "MASK-022",
+      "to": "MASK-033"
+    },
+    {
+      "id": "TR-02",
+      "from": "MASK-021",
+      "to": "MASK-069"
+    },
+    {
+      "id": "TR-03",
+      "from": "MASK-043",
+      "to": "MASK-070"
+    }
+  ],
+  "rules": [
+    {
+      "id": "CAN-001",
+      "rule": "Raka tetap MASK-003; alarm TR-01 bukan transformasi."
+    },
+    {
+      "id": "CAN-002",
+      "rule": "Arga adalah CHAR-003."
+    },
+    {
+      "id": "CAN-003",
+      "rule": "Satu timeline, T0 Batch Raka."
+    },
+    {
+      "id": "CAN-004",
+      "rule": "Wajah polos tanpa fitur; gaya storybook anime."
+    },
+    {
+      "id": "CAN-005",
+      "rule": "Golongan/warna budaya bukan ukuran moral."
+    },
+    {
+      "id": "CAN-006",
+      "rule": "Arsip dan aset asli immutable."
+    }
+  ],
+  "open_questions": [
+    "Nama personal Sekartaji",
+    "Nama mentor Klono",
+    "Identitas sekunder Raka",
+    "Tanggal kalender dunia",
+    "Perizinan distribusi referensi dan aset",
+    "Konfirmasi character sheets baru"
+  ],
+  "serial_ids": [
+    "RUPA",
+    "KLONO",
+    "SEK",
+    "BAP",
+    "PER"
+  ]
+}

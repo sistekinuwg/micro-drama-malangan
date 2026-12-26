@@ -1,0 +1,7 @@
+# MEMORY · checkpoint 26 Desember 2026
+- Sumber dua ZIP, katalog dan lima referensi tambahan diarsipkan; aset CHAR-001–005 asli.
+- Baseline: 76 template, 6 golongan, 3 jalur TR-01/02/03. Raka #03; Arga adalah Klono CHAR-003, usia 16 pilot / 20 T0.
+- Universe independen; 5 serial, 34 episode rencana (6+10+6+6+6); 10 screenplay Klono, pilot detail 12×10, sisanya 6×10 draft.
+- Status: teks dokumentasi tersedia. Media baru = belum dibuat. Wajah polos versi source sheet mungkin berbeda; referensi aktif harus diperiksa. Nama mentor, identitas sekunder Raka, tanggal dunia belum disahkan.
+- Berikut: review budaya/hak publikasi, approve canon, lock asset baru CHAR-006–014 dan lokasi KLONO, rekam VO; ukur; render reference frames/klip; QC.
+- Tidak ada unggahan MP4; jangan mengubah JPG lama, jangan commit credential.
