@@ -14,3 +14,8 @@ Universe fantasi urban berbasis katalog 76 topeng Malangan. Lima perspektif, sat
 ## Jalankan
 Python 3.10+ (stdlib): `python scripts/validate.py`; `python scripts/seri.py next production/KLONO_EP01`.
 Template dan data budaya bersumber dari file pengguna; © masing-masing pemegang hak. Jangan menganggap dokumen referensi dan foto memiliki lisensi terbuka. Mohon tinjau izin sebelum distribusi lebih lanjut. Artefak baru belum tersedia untuk VO atau video. Tidak ada MP4 di repository.
+
+## Dashboard produksi & dialog
+- [Dashboard offline](dashboard/index.html) — unduh HTML, buka di browser; snapshot tanpa server, filter dan ekspor dialog.
+- [Dialog VO 11 episode](dialogs/) — Markdown berseri, [JSON](dialogs/dialogue.json), [CSV](dialogs/dialogue.csv); teks bersumber dari screenplay, bukan rekaman.
+- Jalankan `python scripts/build_dashboard.py` setelah perubahan naskah / manifest, lalu buka `dashboard/index.html`. Tidak ada sinkronisasi runtime, tidak mengubah canon atau menandai media selesai.

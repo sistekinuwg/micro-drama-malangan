@@ -1,0 +1,2438 @@
+{
+  "episodes": [
+    {
+      "id": "RUPA-01",
+      "serial": "RUPA",
+      "title": "Batch yang Terlambat",
+      "event": "EVT-009",
+      "plot": "Raka menyelamatkan anak dan memperoleh #03; alarm TR-01 muncul.",
+      "hook": "Sinyal warisan pada Panji Senior.",
+      "duration_seconds": 60,
+      "status": "dialog tersedia",
+      "source": "archive/rupa-tanpa-nama-topeng-malang-repo/006_RUPA_TANPA_NAMA_EP01_Screenplay_26122026.md",
+      "continuity": "serials/RUPA/022_RUPA_EP01_ScreenplayContinuity_26122026.md",
+      "scenes": [
+        {
+          "scene": 1,
+          "start": 0,
+          "end": 10,
+          "action": "Kamera meluncur menembus kabut malam ke kerumunan remaja yang topengnya mulai bersinar. Berhenti mendadak di `CHAR-001` Raka yang masih berwajah polos tanpa fitur wajah. Panel hologram di depannya berkedip redup (`0%`).",
+          "lines": []
+        },
+        {
+          "scene": 2,
+          "start": 10,
+          "end": 20,
+          "action": "`CHAR-004` menunjuk panel hologram miliknya yang bersinar kuning-merah lalu mencondongkan tubuh ke arah Raka sambil terkekeh. Potong cepat ke `LOC-002`: `CHAR-005` menatap tenang ke bawah tanpa berkata.",
+          "lines": [
+            {
+              "id": "RUPA-01-S02-L01",
+              "speaker": "Jaya",
+              "voice_id": "CHAR-004",
+              "text": "Lho rèk, wis tutup batch kok sik polos ae sèh? Umak lali latihan po'o, Sam?",
+              "direction": "Arekan Malangan medhok; tenor, jahil",
+              "cue": "Tertawa kecil, mengejek; jeda pendek sebelum Umak.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 3,
+          "start": 20,
+          "end": 30,
+          "action": "Di atap berkabut, `PROP-002` bergetar merah tua di samping wajah bertopeng `CHAR-003`. Gelombang angin merah tipis melesat menghantam `PROP-003` di atas gerbang utama. Balok kayu berukir retak keras dan mulai jatuh tepat ke arah anak kecil polos di bawahnya.",
+          "lines": [
+            {
+              "id": "RUPA-01-S03-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Tunjukkan apa yang layak kau ukir.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Bariton rendah, bisik tajam, tenang.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 4,
+          "start": 30,
+          "end": 40,
+          "action": "Raka berlari tanpa perlindungan topeng dan memeluk anak kecil menjauh dari titik jatuh. Debu menghantam. Di tengah cahaya panel `PROP-001` yang berdenting cepat, wajah Raka berpendar **biru elektrik (Fase 2)** dengan retakan cahaya halus.",
+          "lines": [
+            {
+              "id": "RUPA-01-S04-L01",
+              "speaker": "Raka",
+              "voice_id": "CHAR-001",
+              "text": "Aku tidak butuh topeng untuk melindungimu!",
+              "direction": "Indonesia natural; tenor hangat, tulus",
+              "cue": "Tenor tulus, tegas.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 5,
+          "start": 40,
+          "end": 50,
+          "action": "Partikel cahaya putih-emas berputar mengukir topeng kayu **Panji Asmoro Bangun (`#3`)** lengkap dengan retakan emas tipis dan *sumping* tumbuhan yang baru mekar. Tepat sepersekian detik, panel `PROP-002` merah berkedip di belakangnya membentuk siluet samar tanduk **Lembu Gumarang (`#33`)** lalu lenyap.",
+          "lines": []
+        },
+        {
+          "scene": 6,
+          "start": 50,
+          "end": 60,
+          "action": "Di balkon, panel `PROP-001` muncul serentak di atas `CHAR-005` yang menatap takjub. `CHAR-002` menoleh cepat, tangannya menyentuh selendang sage dengan terkejut. *Cut* cepat ke atap gelap: `CHAR-003` menatap tajam panel merahnya yang ikut bergetar.",
+          "lines": [
+            {
+              "id": "RUPA-01-S06-L01",
+              "speaker": "Sekartaji",
+              "voice_id": "CHAR-002",
+              "text": "Ukiran itu... hanya muncul sekali dalam satu generasi.",
+              "direction": "Indonesia natural; alto lembut",
+              "cue": "Lembut dan kaget.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KLONO-01",
+      "serial": "KLONO",
+      "title": "Aku Bukan Orang Jahat",
+      "event": "EVT-002/003",
+      "plot": "Arga merebut kepingan adiknya; dominasi tercatat bersama keberanian; #27 terbentuk.",
+      "hook": "Mentor mengenal nama Arga sebelum pengumuman.",
+      "duration_seconds": 120,
+      "status": "dialog tersedia",
+      "source": "serials/KLONO/012_KLONO_EP01_Screenplay_26122026.md",
+      "continuity": null,
+      "scenes": [
+        {
+          "scene": 1,
+          "start": 0,
+          "end": 10,
+          "action": "WS rain hits narrow alley; then track Arga shielding Nara with a cloth bag.",
+          "lines": [
+            {
+              "id": "KLONO-01-S01-L01",
+              "speaker": "Nara",
+              "voice_id": "CHAR-006",
+              "text": "Mas, besok terakhir, ya?",
+              "direction": "Indonesia natural; remaja ringan",
+              "cue": "Worry → reassurance.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 2,
+          "start": 10,
+          "end": 20,
+          "action": "MS kitchen; Arga sets down rice and a glass beside his mother.",
+          "lines": [
+            {
+              "id": "KLONO-01-S02-L01",
+              "speaker": "Ibu",
+              "voice_id": "CHAR-007",
+              "text": "Jangan lupa istirahat, Le.",
+              "direction": "Indonesia natural; matang, lembut",
+              "cue": "Tenderness → determination.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            },
+            {
+              "id": "KLONO-01-S02-L02",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Enggak apa-apa, Bu.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Tenderness → determination.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 3,
+          "start": 20,
+          "end": 30,
+          "action": "CU Nara reaches for pouch on bench; it is open; a gray-hinted fragment is missing.",
+          "lines": [
+            {
+              "id": "KLONO-01-S03-L01",
+              "speaker": "Nara",
+              "voice_id": "CHAR-006",
+              "text": "Mas... kepinganku hilang.",
+              "direction": "Indonesia natural; remaja ringan",
+              "cue": "Quiet → alarm.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 4,
+          "start": 30,
+          "end": 40,
+          "action": "Tracking MS; Arga pursues gray hoodie through market arcade; never shows violent technique.",
+          "lines": [
+            {
+              "id": "KLONO-01-S04-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Berhenti! Itu bukan milikmu!",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Alarm → anger.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 5,
+          "start": 40,
+          "end": 50,
+          "action": "Low CU hands; Arga retrieves fragment, figure lowers empty hands.",
+          "lines": [
+            {
+              "id": "KLONO-01-S05-L01",
+              "speaker": "Pelaku",
+              "voice_id": "CHAR-014",
+              "text": "Aku nyerah, Mas. Maaf.",
+              "direction": "Indonesia natural; remaja, gugup",
+              "cue": "Relief → anger.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 6,
+          "start": 50,
+          "end": 60,
+          "action": "MS circle of passersby; Arga gestures to crowd, humiliating figure verbally; no contact.",
+          "lines": [
+            {
+              "id": "KLONO-01-S06-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Lihat! Ini orang yang mengambil hak adikku.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Vindication → discomfort.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 7,
+          "start": 60,
+          "end": 70,
+          "action": "CU Arga blank matte face; blue-gold and maroon abstract rings flare, no words baked in.",
+          "lines": [
+            {
+              "id": "KLONO-01-S07-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Kenapa dua warna?",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Triumph → confusion.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 8,
+          "start": 70,
+          "end": 80,
+          "action": "MS night; Arga hands fragment to Nara; she hesitates, then accepts.",
+          "lines": [
+            {
+              "id": "KLONO-01-S08-L01",
+              "speaker": "Nara",
+              "voice_id": "CHAR-006",
+              "text": "Mas... aku cuma ingin kepinganku kembali.",
+              "direction": "Indonesia natural; remaja ringan",
+              "cue": "Affection → guilt.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 9,
+          "start": 80,
+          "end": 90,
+          "action": "WS morning Batch courtyard; participants step forward; camera approaches Arga.",
+          "lines": [
+            {
+              "id": "KLONO-01-S09-L01",
+              "speaker": "Pengawas",
+              "voice_id": "VOICE-EXTRA-PENGAWAS",
+              "text": "Penutupan Batch dimulai.",
+              "direction": "Indonesia natural; jelas, resmi",
+              "cue": "Anxiety → resolve.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 10,
+          "start": 90,
+          "end": 100,
+          "action": "CU red light engraves MASK-027: kedelen, pangotan, blarak sinegar, jambe sigar setangkep, njlaprang; animal sumping.",
+          "lines": [
+            {
+              "id": "KLONO-01-S10-L01",
+              "speaker": "Sistem",
+              "voice_id": "VOICE-SYSTEM",
+              "text": "Klono Sewandono.",
+              "direction": "Indonesia natural; netral, tidak emosional",
+              "cue": "Awe → isolation.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 11,
+          "start": 100,
+          "end": 110,
+          "action": "MS Arga watches retreating crowd; tilt to balcony, mentor masked crimson.",
+          "lines": [
+            {
+              "id": "KLONO-01-S11-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Aku cuma ingin melindungi keluargaku.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Hurt → curiosity.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 12,
+          "start": 110,
+          "end": 120,
+          "action": "Over shoulder mentor descends near Arga; paired rings fade as mentor stops outside reach.",
+          "lines": [
+            {
+              "id": "KLONO-01-S12-L01",
+              "speaker": "Mentor",
+              "voice_id": "CHAR-008",
+              "text": "Arga. Berani itu baik. Merasa selalu benar, tidak.",
+              "direction": "Indonesia natural; bariton berat, tenang",
+              "cue": "Curiosity → shock.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KLONO-02",
+      "serial": "KLONO",
+      "title": "Warisan Merah",
+      "event": "EVT-004",
+      "plot": "Arga memperoleh tawaran latihan; mentor meminta ia belajar berhenti ketika lawan menyerah.",
+      "hook": "Artefak menunjukkan catatan transaksi lama.",
+      "duration_seconds": 60,
+      "status": "dialog tersedia",
+      "source": "serials/KLONO/013_KLONO_EP02_Screenplay_26122026.md",
+      "continuity": null,
+      "scenes": [
+        {
+          "scene": 1,
+          "start": 0,
+          "end": 10,
+          "action": "Mentor menunggu di ruang warisan; Arga masuk.",
+          "lines": [
+            {
+              "id": "KLONO-02-S01-L01",
+              "speaker": "Mentor",
+              "voice_id": "CHAR-008",
+              "text": "Duduk. Warisan bukan hadiah untuk kesombongan.",
+              "direction": "Indonesia natural; bariton berat, tenang",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 2,
+          "start": 10,
+          "end": 20,
+          "action": "Arga ingin memperoleh senjata; mentor menunjukkan peti tertutup.",
+          "lines": [
+            {
+              "id": "KLONO-02-S02-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Apa yang harus kulakukan?",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 3,
+          "start": 20,
+          "end": 30,
+          "action": "Mentor meminta Arga menghentikan latihan saat aba.",
+          "lines": [
+            {
+              "id": "KLONO-02-S03-L01",
+              "speaker": "Mentor",
+              "voice_id": "CHAR-008",
+              "text": "Berhenti ketika lawan menyerah.",
+              "direction": "Indonesia natural; bariton berat, tenang",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 4,
+          "start": 30,
+          "end": 40,
+          "action": "Arga terlambat menahan langkah, lalu mundur.",
+          "lines": [
+            {
+              "id": "KLONO-02-S04-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Aku bisa mengulang.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 5,
+          "start": 40,
+          "end": 50,
+          "action": "Mentor menyerahkan cincin resonansi, bukan armor.",
+          "lines": [
+            {
+              "id": "KLONO-02-S05-L01",
+              "speaker": "Mentor",
+              "voice_id": "CHAR-008",
+              "text": "Ini alat belajar. Bukan izin menang.",
+              "direction": "Indonesia natural; bariton berat, tenang",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 6,
+          "start": 50,
+          "end": 60,
+          "action": "Cincin memantulkan kode transaksi yang tidak dikenali.",
+          "lines": [
+            {
+              "id": "KLONO-02-S06-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Kode ini... pernah kulihat.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KLONO-03",
+      "serial": "KLONO",
+      "title": "Harga Sebuah Nama",
+      "event": "EVT-005",
+      "plot": "Arga ditolak oleh penjaga toko karena topengnya; ia menahan diri.",
+      "hook": "Adiknya menemukan tanda di kepingan.",
+      "duration_seconds": 60,
+      "status": "dialog tersedia",
+      "source": "serials/KLONO/014_KLONO_EP03_Screenplay_26122026.md",
+      "continuity": null,
+      "scenes": [
+        {
+          "scene": 1,
+          "start": 0,
+          "end": 10,
+          "action": "Arga berbelanja; penjaga menutup pintu.",
+          "lines": [
+            {
+              "id": "KLONO-03-S01-L01",
+              "speaker": "Penjaga",
+              "voice_id": "VOICE-EXTRA-PENJAGA",
+              "text": "Kami sudah tutup.",
+              "direction": "Indonesia natural; sesuaikan konteks naskah",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 2,
+          "start": 10,
+          "end": 20,
+          "action": "Arga melihat pelanggan lain diundang masuk.",
+          "lines": [
+            {
+              "id": "KLONO-03-S02-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Tadi masih buka.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 3,
+          "start": 20,
+          "end": 30,
+          "action": "Nara memegang lengan Arga.",
+          "lines": [
+            {
+              "id": "KLONO-03-S03-L01",
+              "speaker": "Nara",
+              "voice_id": "CHAR-006",
+              "text": "Mas, ayo pulang.",
+              "direction": "Indonesia natural; remaja ringan",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 4,
+          "start": 30,
+          "end": 40,
+          "action": "Arga menahan langkah, membayar barang di tempat lain.",
+          "lines": [
+            {
+              "id": "KLONO-03-S04-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Aku enggak akan memaksa.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 5,
+          "start": 40,
+          "end": 50,
+          "action": "Nara menunjukkan goresan di wadah fragmen.",
+          "lines": [
+            {
+              "id": "KLONO-03-S05-L01",
+              "speaker": "Nara",
+              "voice_id": "CHAR-006",
+              "text": "Ada tanda kecil ini.",
+              "direction": "Indonesia natural; remaja ringan",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 6,
+          "start": 50,
+          "end": 60,
+          "action": "Arga mengenali tanda pada cincin.",
+          "lines": [
+            {
+              "id": "KLONO-03-S06-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Ini kode yang sama.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KLONO-04",
+      "serial": "KLONO",
+      "title": "Kepingan Milik Adikku",
+      "event": "EVT-005",
+      "plot": "Arga menguji bukti dan mencari sumber penjualan.",
+      "hook": "Satu log pembeli sengaja dihapus.",
+      "duration_seconds": 60,
+      "status": "dialog tersedia",
+      "source": "serials/KLONO/015_KLONO_EP04_Screenplay_26122026.md",
+      "continuity": null,
+      "scenes": [
+        {
+          "scene": 1,
+          "start": 0,
+          "end": 10,
+          "action": "Arga membandingkan tanda; Nara memotret wadah.",
+          "lines": [
+            {
+              "id": "KLONO-04-S01-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Kita cari bukti, bukan menebak.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 2,
+          "start": 10,
+          "end": 20,
+          "action": "Petugas membawa log penerimaan jejak.",
+          "lines": [
+            {
+              "id": "KLONO-04-S02-L01",
+              "speaker": "Petugas",
+              "voice_id": "VOICE-EXTRA-PETUGAS",
+              "text": "Kepingan ini pernah tercatat di sini.",
+              "direction": "Indonesia natural; sesuaikan konteks naskah",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 3,
+          "start": 20,
+          "end": 30,
+          "action": "Arga menunjuk baris pembeli kosong.",
+          "lines": [
+            {
+              "id": "KLONO-04-S03-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Kenapa nama ini hilang?",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 4,
+          "start": 30,
+          "end": 40,
+          "action": "Petugas menggeleng dan menutup buku.",
+          "lines": [
+            {
+              "id": "KLONO-04-S04-L01",
+              "speaker": "Petugas",
+              "voice_id": "VOICE-EXTRA-PETUGAS",
+              "text": "Aku hanya punya salinannya.",
+              "direction": "Indonesia natural; sesuaikan konteks naskah",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 5,
+          "start": 40,
+          "end": 50,
+          "action": "Arga mencatat nomor transaksi.",
+          "lines": [
+            {
+              "id": "KLONO-04-S05-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Satu catatan bukan seluruh cerita.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 6,
+          "start": 50,
+          "end": 60,
+          "action": "Di halaman terakhir terlihat bekas segel rusak.",
+          "lines": [
+            {
+              "id": "KLONO-04-S06-L01",
+              "speaker": "Nara",
+              "voice_id": "CHAR-006",
+              "text": "Siapa yang menghapusnya?",
+              "direction": "Indonesia natural; remaja ringan",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KLONO-05",
+      "serial": "KLONO",
+      "title": "Kesetiaan Seorang Patih",
+      "event": "EVT-006",
+      "plot": "Pemilik #32 memilih membantu Arga, dengan syarat tidak menyerang orang tak bersalah.",
+      "hook": "Arga mulai meminta kesetiaan tanpa syarat.",
+      "duration_seconds": 60,
+      "status": "dialog tersedia",
+      "source": "serials/KLONO/016_KLONO_EP05_Screenplay_26122026.md",
+      "continuity": null,
+      "scenes": [
+        {
+          "scene": 1,
+          "start": 0,
+          "end": 10,
+          "action": "Sekutu #32 mendekati Arga; membawa salinan log.",
+          "lines": [
+            {
+              "id": "KLONO-05-S01-L01",
+              "speaker": "Sekutu",
+              "voice_id": "CHAR-009",
+              "text": "Aku juga mencari ini.",
+              "direction": "Indonesia natural; bass lembut",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 2,
+          "start": 10,
+          "end": 20,
+          "action": "Arga menawarkan kerja sama.",
+          "lines": [
+            {
+              "id": "KLONO-05-S02-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Ikut denganku.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 3,
+          "start": 20,
+          "end": 30,
+          "action": "Sekutu menetapkan syarat.",
+          "lines": [
+            {
+              "id": "KLONO-05-S03-L01",
+              "speaker": "Sekutu",
+              "voice_id": "CHAR-009",
+              "text": "Jangan sentuh warga yang tak bersalah.",
+              "direction": "Indonesia natural; bass lembut",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 4,
+          "start": 30,
+          "end": 40,
+          "action": "Arga mengangguk; mereka menyelidiki kios.",
+          "lines": [
+            {
+              "id": "KLONO-05-S04-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Baik.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 5,
+          "start": 40,
+          "end": 50,
+          "action": "Ketika saksi enggan bicara, sekutu menahan Arga.",
+          "lines": [
+            {
+              "id": "KLONO-05-S05-L01",
+              "speaker": "Sekutu",
+              "voice_id": "CHAR-009",
+              "text": "Dia berhak menolak.",
+              "direction": "Indonesia natural; bass lembut",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 6,
+          "start": 50,
+          "end": 60,
+          "action": "Arga menatapnya tajam.",
+          "lines": [
+            {
+              "id": "KLONO-05-S06-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Kau di pihakku, bukan?",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KLONO-06",
+      "serial": "KLONO",
+      "title": "Pahlawan yang Dibenci",
+      "event": "EVT-006",
+      "plot": "Arga menyelamatkan warga yang sebelumnya menolaknya.",
+      "hook": "Ia menuntut pengakuan di depan umum.",
+      "duration_seconds": 60,
+      "status": "dialog tersedia",
+      "source": "serials/KLONO/017_KLONO_EP06_Screenplay_26122026.md",
+      "continuity": null,
+      "scenes": [
+        {
+          "scene": 1,
+          "start": 0,
+          "end": 10,
+          "action": "Atap kios nyaris ambruk; warga panik.",
+          "lines": [
+            {
+              "id": "KLONO-06-S01-L01",
+              "speaker": "Warga",
+              "voice_id": "VOICE-EXTRA-WARGA",
+              "text": "Tolong!",
+              "direction": "Indonesia natural; sesuaikan konteks naskah",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 2,
+          "start": 10,
+          "end": 20,
+          "action": "Arga menghalau orang dari reruntuhan bersama sekutu.",
+          "lines": [
+            {
+              "id": "KLONO-06-S02-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Mundur!",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 3,
+          "start": 20,
+          "end": 30,
+          "action": "Pedagang yang pernah menolak Arga selamat.",
+          "lines": [
+            {
+              "id": "KLONO-06-S03-L01",
+              "speaker": "Pedagang",
+              "voice_id": "VOICE-EXTRA-PEDAGANG",
+              "text": "Terima kasih.",
+              "direction": "Indonesia natural; sesuaikan konteks naskah",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 4,
+          "start": 30,
+          "end": 40,
+          "action": "Arga meminta orang lain mendengar.",
+          "lines": [
+            {
+              "id": "KLONO-06-S04-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Katakan lagi. Biar semua dengar.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 5,
+          "start": 40,
+          "end": 50,
+          "action": "Sekutu memandangnya kecewa.",
+          "lines": [
+            {
+              "id": "KLONO-06-S05-L01",
+              "speaker": "Sekutu",
+              "voice_id": "CHAR-009",
+              "text": "Mereka selamat. Itu cukup.",
+              "direction": "Indonesia natural; bass lembut",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 6,
+          "start": 50,
+          "end": 60,
+          "action": "Arga menatap kerumunan yang diam.",
+          "lines": [
+            {
+              "id": "KLONO-06-S06-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Tidak. Aku ingin mereka ingat.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KLONO-07",
+      "serial": "KLONO",
+      "title": "Pasar Tanpa Wajah",
+      "event": "EVT-007",
+      "plot": "Arga melihat peserta gagal diperalat oleh penjual salinan jejak.",
+      "hook": "Bukti mengarah ke jaringan Balai.",
+      "duration_seconds": 60,
+      "status": "dialog tersedia",
+      "source": "serials/KLONO/018_KLONO_EP07_Screenplay_26122026.md",
+      "continuity": null,
+      "scenes": [
+        {
+          "scene": 1,
+          "start": 0,
+          "end": 10,
+          "action": "Arga dan sekutu mengamati kios di lorong.",
+          "lines": [
+            {
+              "id": "KLONO-07-S01-L01",
+              "speaker": "Sekutu",
+              "voice_id": "CHAR-009",
+              "text": "Jangan beli apa pun.",
+              "direction": "Indonesia natural; bass lembut",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 2,
+          "start": 10,
+          "end": 20,
+          "action": "Peserta parsial memegang wadah kosong.",
+          "lines": [
+            {
+              "id": "KLONO-07-S02-L01",
+              "speaker": "Peserta",
+              "voice_id": "VOICE-EXTRA-PESERTA",
+              "text": "Katanya bisa lulus dengan ini.",
+              "direction": "Indonesia natural; sesuaikan konteks naskah",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 3,
+          "start": 20,
+          "end": 30,
+          "action": "Arga melihat jejak salinan tidak menyatu.",
+          "lines": [
+            {
+              "id": "KLONO-07-S03-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Ini bukan kepingan sah.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 4,
+          "start": 30,
+          "end": 40,
+          "action": "Mereka membantu peserta mengambil kembali wadah.",
+          "lines": [
+            {
+              "id": "KLONO-07-S04-L01",
+              "speaker": "Sekutu",
+              "voice_id": "CHAR-009",
+              "text": "Simpan buktinya.",
+              "direction": "Indonesia natural; bass lembut",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 5,
+          "start": 40,
+          "end": 50,
+          "action": "Sebuah log menunjukkan stempel generik Balai.",
+          "lines": [
+            {
+              "id": "KLONO-07-S05-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Balai?",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 6,
+          "start": 50,
+          "end": 60,
+          "action": "Sekutu menutup log agar aman.",
+          "lines": [
+            {
+              "id": "KLONO-07-S06-L01",
+              "speaker": "Sekutu",
+              "voice_id": "CHAR-009",
+              "text": "Kita belum tahu siapa pemilik stempel.",
+              "direction": "Indonesia natural; bass lembut",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KLONO-08",
+      "serial": "KLONO",
+      "title": "Retakan Pertama",
+      "event": "EVT-007",
+      "plot": "Arga mengancam saksi lalu melihat retak; sekutunya menolak cara itu.",
+      "hook": "Mentor memberi ultimatum.",
+      "duration_seconds": 60,
+      "status": "dialog tersedia",
+      "source": "serials/KLONO/019_KLONO_EP08_Screenplay_26122026.md",
+      "continuity": null,
+      "scenes": [
+        {
+          "scene": 1,
+          "start": 0,
+          "end": 10,
+          "action": "Arga menemui saksi yang ragu.",
+          "lines": [
+            {
+              "id": "KLONO-08-S01-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Katakan siapa yang menyuruhmu.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 2,
+          "start": 10,
+          "end": 20,
+          "action": "Saksi mundur; Arga menaikkan suara.",
+          "lines": [
+            {
+              "id": "KLONO-08-S02-L01",
+              "speaker": "Saksi",
+              "voice_id": "VOICE-EXTRA-SAKSI",
+              "text": "Aku takut.",
+              "direction": "Indonesia natural; sesuaikan konteks naskah",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 3,
+          "start": 20,
+          "end": 30,
+          "action": "Sekutu berdiri di tengah, tanpa kontak.",
+          "lines": [
+            {
+              "id": "KLONO-08-S03-L01",
+              "speaker": "Sekutu",
+              "voice_id": "CHAR-009",
+              "text": "Cukup.",
+              "direction": "Indonesia natural; bass lembut",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 4,
+          "start": 30,
+          "end": 40,
+          "action": "Retak gelap muncul pada pinggir topeng Arga.",
+          "lines": [
+            {
+              "id": "KLONO-08-S04-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Aku cuma ingin jawaban.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 5,
+          "start": 40,
+          "end": 50,
+          "action": "Mentor datang setelah dipanggil sekutu.",
+          "lines": [
+            {
+              "id": "KLONO-08-S05-L01",
+              "speaker": "Mentor",
+              "voice_id": "CHAR-008",
+              "text": "Kau membuat orang takut untuk bicara.",
+              "direction": "Indonesia natural; bariton berat, tenang",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 6,
+          "start": 50,
+          "end": 60,
+          "action": "Mentor menawarkan pengembalian cincin sementara.",
+          "lines": [
+            {
+              "id": "KLONO-08-S06-L01",
+              "speaker": "Mentor",
+              "voice_id": "CHAR-008",
+              "text": "Pilih. Kendali atau belajar.",
+              "direction": "Indonesia natural; bariton berat, tenang",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KLONO-09",
+      "serial": "KLONO",
+      "title": "Jangan Tunduk",
+      "event": "EVT-008",
+      "plot": "Arga menolak koreksi mentor dan memutuskan menguji sistem sendiri.",
+      "hook": "Muncul jadwal Batch Raka.",
+      "duration_seconds": 60,
+      "status": "dialog tersedia",
+      "source": "serials/KLONO/020_KLONO_EP09_Screenplay_26122026.md",
+      "continuity": null,
+      "scenes": [
+        {
+          "scene": 1,
+          "start": 0,
+          "end": 10,
+          "action": "Arga meletakkan cincin di meja lalu menariknya kembali.",
+          "lines": [
+            {
+              "id": "KLONO-09-S01-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Aku bukan murid yang harus tunduk.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 2,
+          "start": 10,
+          "end": 20,
+          "action": "Mentor tidak melawan.",
+          "lines": [
+            {
+              "id": "KLONO-09-S02-L01",
+              "speaker": "Mentor",
+              "voice_id": "CHAR-008",
+              "text": "Kau bebas memilih, juga menanggung akibat.",
+              "direction": "Indonesia natural; bariton berat, tenang",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 3,
+          "start": 20,
+          "end": 30,
+          "action": "Sekutu meminta Arga menunda uji sistem.",
+          "lines": [
+            {
+              "id": "KLONO-09-S03-L01",
+              "speaker": "Sekutu",
+              "voice_id": "CHAR-009",
+              "text": "Jangan libatkan warga.",
+              "direction": "Indonesia natural; bass lembut",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 4,
+          "start": 30,
+          "end": 40,
+          "action": "Arga meninggalkan ruang latihan sendiri.",
+          "lines": [
+            {
+              "id": "KLONO-09-S04-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Aku akan membuktikannya.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 5,
+          "start": 40,
+          "end": 50,
+          "action": "Ia membuka jadwal Batch umum.",
+          "lines": [
+            {
+              "id": "KLONO-09-S05-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Di sini.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 6,
+          "start": 50,
+          "end": 60,
+          "action": "Balai tampak dari kejauhan; alarm lama berdenyut.",
+          "lines": [
+            {
+              "id": "KLONO-09-S06-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Aku harus tahu kenapa.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KLONO-10",
+      "serial": "KLONO",
+      "title": "Anak Bernama Raka",
+      "event": "EVT-009",
+      "plot": "Arga menguji tekanan pada ornamen; Raka menyelamatkan anak.",
+      "hook": "Panel Arga merespons anomali yang sama.",
+      "duration_seconds": 60,
+      "status": "dialog tersedia",
+      "source": "serials/KLONO/021_KLONO_EP10_Screenplay_26122026.md",
+      "continuity": null,
+      "scenes": [
+        {
+          "scene": 1,
+          "start": 0,
+          "end": 10,
+          "action": "Arga dewasa muda berdiri di atap, memandang Batch.",
+          "lines": [
+            {
+              "id": "KLONO-10-S01-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Tunjukkan apa yang layak kau ukir.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 2,
+          "start": 10,
+          "end": 20,
+          "action": "Ornamen retak ketika tekanan fiktif muncul; ia terkejut melihat anak di bawah.",
+          "lines": [
+            {
+              "id": "KLONO-10-S02-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Anak itu...",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 3,
+          "start": 20,
+          "end": 30,
+          "action": "Dari kejauhan Raka bergerak menolong anak.",
+          "lines": [
+            {
+              "id": "KLONO-10-S03-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Dia belum bertopeng.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 4,
+          "start": 30,
+          "end": 40,
+          "action": "Cahaya #03 menyala di halaman.",
+          "lines": [
+            {
+              "id": "KLONO-10-S04-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Bagaimana mungkin?",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 5,
+          "start": 40,
+          "end": 50,
+          "action": "Panel Arga berkedip bersamaan dengan sinyal #22/#33.",
+          "lines": [
+            {
+              "id": "KLONO-10-S05-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Sinyal itu kembali.",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        },
+        {
+          "scene": 6,
+          "start": 50,
+          "end": 60,
+          "action": "Arga mundur dari tepi atap; catatan tetap belum lengkap.",
+          "lines": [
+            {
+              "id": "KLONO-10-S06-L01",
+              "speaker": "Arga",
+              "voice_id": "CHAR-003",
+              "text": "Apa yang mereka sembunyikan?",
+              "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+              "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+              "recorded_duration": null,
+              "status": "belum direkam"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "episode": "RUPA-01",
+      "scene": 2,
+      "start": 10,
+      "end": 20,
+      "id": "RUPA-01-S02-L01",
+      "speaker": "Jaya",
+      "voice_id": "CHAR-004",
+      "text": "Lho rèk, wis tutup batch kok sik polos ae sèh? Umak lali latihan po'o, Sam?",
+      "direction": "Arekan Malangan medhok; tenor, jahil",
+      "cue": "Tertawa kecil, mengejek; jeda pendek sebelum Umak.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "RUPA-01",
+      "scene": 3,
+      "start": 20,
+      "end": 30,
+      "id": "RUPA-01-S03-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Tunjukkan apa yang layak kau ukir.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Bariton rendah, bisik tajam, tenang.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "RUPA-01",
+      "scene": 4,
+      "start": 30,
+      "end": 40,
+      "id": "RUPA-01-S04-L01",
+      "speaker": "Raka",
+      "voice_id": "CHAR-001",
+      "text": "Aku tidak butuh topeng untuk melindungimu!",
+      "direction": "Indonesia natural; tenor hangat, tulus",
+      "cue": "Tenor tulus, tegas.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "RUPA-01",
+      "scene": 6,
+      "start": 50,
+      "end": 60,
+      "id": "RUPA-01-S06-L01",
+      "speaker": "Sekartaji",
+      "voice_id": "CHAR-002",
+      "text": "Ukiran itu... hanya muncul sekali dalam satu generasi.",
+      "direction": "Indonesia natural; alto lembut",
+      "cue": "Lembut dan kaget.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-01",
+      "scene": 1,
+      "start": 0,
+      "end": 10,
+      "id": "KLONO-01-S01-L01",
+      "speaker": "Nara",
+      "voice_id": "CHAR-006",
+      "text": "Mas, besok terakhir, ya?",
+      "direction": "Indonesia natural; remaja ringan",
+      "cue": "Worry → reassurance.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-01",
+      "scene": 2,
+      "start": 10,
+      "end": 20,
+      "id": "KLONO-01-S02-L01",
+      "speaker": "Ibu",
+      "voice_id": "CHAR-007",
+      "text": "Jangan lupa istirahat, Le.",
+      "direction": "Indonesia natural; matang, lembut",
+      "cue": "Tenderness → determination.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-01",
+      "scene": 2,
+      "start": 10,
+      "end": 20,
+      "id": "KLONO-01-S02-L02",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Enggak apa-apa, Bu.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Tenderness → determination.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-01",
+      "scene": 3,
+      "start": 20,
+      "end": 30,
+      "id": "KLONO-01-S03-L01",
+      "speaker": "Nara",
+      "voice_id": "CHAR-006",
+      "text": "Mas... kepinganku hilang.",
+      "direction": "Indonesia natural; remaja ringan",
+      "cue": "Quiet → alarm.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-01",
+      "scene": 4,
+      "start": 30,
+      "end": 40,
+      "id": "KLONO-01-S04-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Berhenti! Itu bukan milikmu!",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Alarm → anger.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-01",
+      "scene": 5,
+      "start": 40,
+      "end": 50,
+      "id": "KLONO-01-S05-L01",
+      "speaker": "Pelaku",
+      "voice_id": "CHAR-014",
+      "text": "Aku nyerah, Mas. Maaf.",
+      "direction": "Indonesia natural; remaja, gugup",
+      "cue": "Relief → anger.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-01",
+      "scene": 6,
+      "start": 50,
+      "end": 60,
+      "id": "KLONO-01-S06-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Lihat! Ini orang yang mengambil hak adikku.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Vindication → discomfort.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-01",
+      "scene": 7,
+      "start": 60,
+      "end": 70,
+      "id": "KLONO-01-S07-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Kenapa dua warna?",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Triumph → confusion.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-01",
+      "scene": 8,
+      "start": 70,
+      "end": 80,
+      "id": "KLONO-01-S08-L01",
+      "speaker": "Nara",
+      "voice_id": "CHAR-006",
+      "text": "Mas... aku cuma ingin kepinganku kembali.",
+      "direction": "Indonesia natural; remaja ringan",
+      "cue": "Affection → guilt.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-01",
+      "scene": 9,
+      "start": 80,
+      "end": 90,
+      "id": "KLONO-01-S09-L01",
+      "speaker": "Pengawas",
+      "voice_id": "VOICE-EXTRA-PENGAWAS",
+      "text": "Penutupan Batch dimulai.",
+      "direction": "Indonesia natural; jelas, resmi",
+      "cue": "Anxiety → resolve.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-01",
+      "scene": 10,
+      "start": 90,
+      "end": 100,
+      "id": "KLONO-01-S10-L01",
+      "speaker": "Sistem",
+      "voice_id": "VOICE-SYSTEM",
+      "text": "Klono Sewandono.",
+      "direction": "Indonesia natural; netral, tidak emosional",
+      "cue": "Awe → isolation.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-01",
+      "scene": 11,
+      "start": 100,
+      "end": 110,
+      "id": "KLONO-01-S11-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Aku cuma ingin melindungi keluargaku.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Hurt → curiosity.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-01",
+      "scene": 12,
+      "start": 110,
+      "end": 120,
+      "id": "KLONO-01-S12-L01",
+      "speaker": "Mentor",
+      "voice_id": "CHAR-008",
+      "text": "Arga. Berani itu baik. Merasa selalu benar, tidak.",
+      "direction": "Indonesia natural; bariton berat, tenang",
+      "cue": "Curiosity → shock.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-02",
+      "scene": 1,
+      "start": 0,
+      "end": 10,
+      "id": "KLONO-02-S01-L01",
+      "speaker": "Mentor",
+      "voice_id": "CHAR-008",
+      "text": "Duduk. Warisan bukan hadiah untuk kesombongan.",
+      "direction": "Indonesia natural; bariton berat, tenang",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-02",
+      "scene": 2,
+      "start": 10,
+      "end": 20,
+      "id": "KLONO-02-S02-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Apa yang harus kulakukan?",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-02",
+      "scene": 3,
+      "start": 20,
+      "end": 30,
+      "id": "KLONO-02-S03-L01",
+      "speaker": "Mentor",
+      "voice_id": "CHAR-008",
+      "text": "Berhenti ketika lawan menyerah.",
+      "direction": "Indonesia natural; bariton berat, tenang",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-02",
+      "scene": 4,
+      "start": 30,
+      "end": 40,
+      "id": "KLONO-02-S04-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Aku bisa mengulang.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-02",
+      "scene": 5,
+      "start": 40,
+      "end": 50,
+      "id": "KLONO-02-S05-L01",
+      "speaker": "Mentor",
+      "voice_id": "CHAR-008",
+      "text": "Ini alat belajar. Bukan izin menang.",
+      "direction": "Indonesia natural; bariton berat, tenang",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-02",
+      "scene": 6,
+      "start": 50,
+      "end": 60,
+      "id": "KLONO-02-S06-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Kode ini... pernah kulihat.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-03",
+      "scene": 1,
+      "start": 0,
+      "end": 10,
+      "id": "KLONO-03-S01-L01",
+      "speaker": "Penjaga",
+      "voice_id": "VOICE-EXTRA-PENJAGA",
+      "text": "Kami sudah tutup.",
+      "direction": "Indonesia natural; sesuaikan konteks naskah",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-03",
+      "scene": 2,
+      "start": 10,
+      "end": 20,
+      "id": "KLONO-03-S02-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Tadi masih buka.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-03",
+      "scene": 3,
+      "start": 20,
+      "end": 30,
+      "id": "KLONO-03-S03-L01",
+      "speaker": "Nara",
+      "voice_id": "CHAR-006",
+      "text": "Mas, ayo pulang.",
+      "direction": "Indonesia natural; remaja ringan",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-03",
+      "scene": 4,
+      "start": 30,
+      "end": 40,
+      "id": "KLONO-03-S04-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Aku enggak akan memaksa.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-03",
+      "scene": 5,
+      "start": 40,
+      "end": 50,
+      "id": "KLONO-03-S05-L01",
+      "speaker": "Nara",
+      "voice_id": "CHAR-006",
+      "text": "Ada tanda kecil ini.",
+      "direction": "Indonesia natural; remaja ringan",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-03",
+      "scene": 6,
+      "start": 50,
+      "end": 60,
+      "id": "KLONO-03-S06-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Ini kode yang sama.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-04",
+      "scene": 1,
+      "start": 0,
+      "end": 10,
+      "id": "KLONO-04-S01-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Kita cari bukti, bukan menebak.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-04",
+      "scene": 2,
+      "start": 10,
+      "end": 20,
+      "id": "KLONO-04-S02-L01",
+      "speaker": "Petugas",
+      "voice_id": "VOICE-EXTRA-PETUGAS",
+      "text": "Kepingan ini pernah tercatat di sini.",
+      "direction": "Indonesia natural; sesuaikan konteks naskah",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-04",
+      "scene": 3,
+      "start": 20,
+      "end": 30,
+      "id": "KLONO-04-S03-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Kenapa nama ini hilang?",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-04",
+      "scene": 4,
+      "start": 30,
+      "end": 40,
+      "id": "KLONO-04-S04-L01",
+      "speaker": "Petugas",
+      "voice_id": "VOICE-EXTRA-PETUGAS",
+      "text": "Aku hanya punya salinannya.",
+      "direction": "Indonesia natural; sesuaikan konteks naskah",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-04",
+      "scene": 5,
+      "start": 40,
+      "end": 50,
+      "id": "KLONO-04-S05-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Satu catatan bukan seluruh cerita.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-04",
+      "scene": 6,
+      "start": 50,
+      "end": 60,
+      "id": "KLONO-04-S06-L01",
+      "speaker": "Nara",
+      "voice_id": "CHAR-006",
+      "text": "Siapa yang menghapusnya?",
+      "direction": "Indonesia natural; remaja ringan",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-05",
+      "scene": 1,
+      "start": 0,
+      "end": 10,
+      "id": "KLONO-05-S01-L01",
+      "speaker": "Sekutu",
+      "voice_id": "CHAR-009",
+      "text": "Aku juga mencari ini.",
+      "direction": "Indonesia natural; bass lembut",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-05",
+      "scene": 2,
+      "start": 10,
+      "end": 20,
+      "id": "KLONO-05-S02-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Ikut denganku.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-05",
+      "scene": 3,
+      "start": 20,
+      "end": 30,
+      "id": "KLONO-05-S03-L01",
+      "speaker": "Sekutu",
+      "voice_id": "CHAR-009",
+      "text": "Jangan sentuh warga yang tak bersalah.",
+      "direction": "Indonesia natural; bass lembut",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-05",
+      "scene": 4,
+      "start": 30,
+      "end": 40,
+      "id": "KLONO-05-S04-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Baik.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-05",
+      "scene": 5,
+      "start": 40,
+      "end": 50,
+      "id": "KLONO-05-S05-L01",
+      "speaker": "Sekutu",
+      "voice_id": "CHAR-009",
+      "text": "Dia berhak menolak.",
+      "direction": "Indonesia natural; bass lembut",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-05",
+      "scene": 6,
+      "start": 50,
+      "end": 60,
+      "id": "KLONO-05-S06-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Kau di pihakku, bukan?",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-06",
+      "scene": 1,
+      "start": 0,
+      "end": 10,
+      "id": "KLONO-06-S01-L01",
+      "speaker": "Warga",
+      "voice_id": "VOICE-EXTRA-WARGA",
+      "text": "Tolong!",
+      "direction": "Indonesia natural; sesuaikan konteks naskah",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-06",
+      "scene": 2,
+      "start": 10,
+      "end": 20,
+      "id": "KLONO-06-S02-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Mundur!",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-06",
+      "scene": 3,
+      "start": 20,
+      "end": 30,
+      "id": "KLONO-06-S03-L01",
+      "speaker": "Pedagang",
+      "voice_id": "VOICE-EXTRA-PEDAGANG",
+      "text": "Terima kasih.",
+      "direction": "Indonesia natural; sesuaikan konteks naskah",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-06",
+      "scene": 4,
+      "start": 30,
+      "end": 40,
+      "id": "KLONO-06-S04-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Katakan lagi. Biar semua dengar.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-06",
+      "scene": 5,
+      "start": 40,
+      "end": 50,
+      "id": "KLONO-06-S05-L01",
+      "speaker": "Sekutu",
+      "voice_id": "CHAR-009",
+      "text": "Mereka selamat. Itu cukup.",
+      "direction": "Indonesia natural; bass lembut",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-06",
+      "scene": 6,
+      "start": 50,
+      "end": 60,
+      "id": "KLONO-06-S06-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Tidak. Aku ingin mereka ingat.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-07",
+      "scene": 1,
+      "start": 0,
+      "end": 10,
+      "id": "KLONO-07-S01-L01",
+      "speaker": "Sekutu",
+      "voice_id": "CHAR-009",
+      "text": "Jangan beli apa pun.",
+      "direction": "Indonesia natural; bass lembut",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-07",
+      "scene": 2,
+      "start": 10,
+      "end": 20,
+      "id": "KLONO-07-S02-L01",
+      "speaker": "Peserta",
+      "voice_id": "VOICE-EXTRA-PESERTA",
+      "text": "Katanya bisa lulus dengan ini.",
+      "direction": "Indonesia natural; sesuaikan konteks naskah",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-07",
+      "scene": 3,
+      "start": 20,
+      "end": 30,
+      "id": "KLONO-07-S03-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Ini bukan kepingan sah.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-07",
+      "scene": 4,
+      "start": 30,
+      "end": 40,
+      "id": "KLONO-07-S04-L01",
+      "speaker": "Sekutu",
+      "voice_id": "CHAR-009",
+      "text": "Simpan buktinya.",
+      "direction": "Indonesia natural; bass lembut",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-07",
+      "scene": 5,
+      "start": 40,
+      "end": 50,
+      "id": "KLONO-07-S05-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Balai?",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-07",
+      "scene": 6,
+      "start": 50,
+      "end": 60,
+      "id": "KLONO-07-S06-L01",
+      "speaker": "Sekutu",
+      "voice_id": "CHAR-009",
+      "text": "Kita belum tahu siapa pemilik stempel.",
+      "direction": "Indonesia natural; bass lembut",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-08",
+      "scene": 1,
+      "start": 0,
+      "end": 10,
+      "id": "KLONO-08-S01-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Katakan siapa yang menyuruhmu.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-08",
+      "scene": 2,
+      "start": 10,
+      "end": 20,
+      "id": "KLONO-08-S02-L01",
+      "speaker": "Saksi",
+      "voice_id": "VOICE-EXTRA-SAKSI",
+      "text": "Aku takut.",
+      "direction": "Indonesia natural; sesuaikan konteks naskah",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-08",
+      "scene": 3,
+      "start": 20,
+      "end": 30,
+      "id": "KLONO-08-S03-L01",
+      "speaker": "Sekutu",
+      "voice_id": "CHAR-009",
+      "text": "Cukup.",
+      "direction": "Indonesia natural; bass lembut",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-08",
+      "scene": 4,
+      "start": 30,
+      "end": 40,
+      "id": "KLONO-08-S04-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Aku cuma ingin jawaban.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-08",
+      "scene": 5,
+      "start": 40,
+      "end": 50,
+      "id": "KLONO-08-S05-L01",
+      "speaker": "Mentor",
+      "voice_id": "CHAR-008",
+      "text": "Kau membuat orang takut untuk bicara.",
+      "direction": "Indonesia natural; bariton berat, tenang",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-08",
+      "scene": 6,
+      "start": 50,
+      "end": 60,
+      "id": "KLONO-08-S06-L01",
+      "speaker": "Mentor",
+      "voice_id": "CHAR-008",
+      "text": "Pilih. Kendali atau belajar.",
+      "direction": "Indonesia natural; bariton berat, tenang",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-09",
+      "scene": 1,
+      "start": 0,
+      "end": 10,
+      "id": "KLONO-09-S01-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Aku bukan murid yang harus tunduk.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-09",
+      "scene": 2,
+      "start": 10,
+      "end": 20,
+      "id": "KLONO-09-S02-L01",
+      "speaker": "Mentor",
+      "voice_id": "CHAR-008",
+      "text": "Kau bebas memilih, juga menanggung akibat.",
+      "direction": "Indonesia natural; bariton berat, tenang",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-09",
+      "scene": 3,
+      "start": 20,
+      "end": 30,
+      "id": "KLONO-09-S03-L01",
+      "speaker": "Sekutu",
+      "voice_id": "CHAR-009",
+      "text": "Jangan libatkan warga.",
+      "direction": "Indonesia natural; bass lembut",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-09",
+      "scene": 4,
+      "start": 30,
+      "end": 40,
+      "id": "KLONO-09-S04-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Aku akan membuktikannya.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-09",
+      "scene": 5,
+      "start": 40,
+      "end": 50,
+      "id": "KLONO-09-S05-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Di sini.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-09",
+      "scene": 6,
+      "start": 50,
+      "end": 60,
+      "id": "KLONO-09-S06-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Aku harus tahu kenapa.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-10",
+      "scene": 1,
+      "start": 0,
+      "end": 10,
+      "id": "KLONO-10-S01-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Tunjukkan apa yang layak kau ukir.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-10",
+      "scene": 2,
+      "start": 10,
+      "end": 20,
+      "id": "KLONO-10-S02-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Anak itu...",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-10",
+      "scene": 3,
+      "start": 20,
+      "end": 30,
+      "id": "KLONO-10-S03-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Dia belum bertopeng.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-10",
+      "scene": 4,
+      "start": 30,
+      "end": 40,
+      "id": "KLONO-10-S04-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Bagaimana mungkin?",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-10",
+      "scene": 5,
+      "start": 40,
+      "end": 50,
+      "id": "KLONO-10-S05-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Sinyal itu kembali.",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    },
+    {
+      "episode": "KLONO-10",
+      "scene": 6,
+      "start": 50,
+      "end": 60,
+      "id": "KLONO-10-S06-L01",
+      "speaker": "Arga",
+      "voice_id": "CHAR-003",
+      "text": "Apa yang mereka sembunyikan?",
+      "direction": "Indonesia natural; bariton muda, intensitas terkendali",
+      "cue": "Natural sesuai aksi; pertahankan intensitas adegan.",
+      "recorded_duration": null,
+      "status": "belum direkam"
+    }
+  ]
+}

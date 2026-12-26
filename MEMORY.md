@@ -5,3 +5,5 @@
 - Status: teks dokumentasi tersedia. Media baru = belum dibuat. Wajah polos versi source sheet mungkin berbeda; referensi aktif harus diperiksa. Nama mentor, identitas sekunder Raka, tanggal dunia belum disahkan.
 - Berikut: review budaya/hak publikasi, approve canon, lock asset baru CHAR-006–014 dan lokasi KLONO, rekam VO; ukur; render reference frames/klip; QC.
 - Tidak ada unggahan MP4; jangan mengubah JPG lama, jangan commit credential.
+
+- Dashboard produksi snapshot v1.1: 34 episode, 11 sumber screenplay (10 Klono + 1 Rupa), 71 baris dialog, 72 adegan, 85 tugas; belum ada rekaman. Lihat dashboard/index.html dan dialogs/; regenerasi via scripts/build_dashboard.py.
