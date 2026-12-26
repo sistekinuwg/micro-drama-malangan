@@ -1,0 +1,14 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "api_version": "v1beta",
+  "casting_status": "provisional_not_auditioned",
+  "voices": {
+    "Ibu": {"voice": "Sulafat", "status": "eligible"},
+    "Pengawas": {"voice": "Alnilam", "status": "eligible"},
+    "Sistem": {"voice": "Schedar", "status": "eligible"},
+    "Mentor": {"voice": "Gacrux", "status": "eligible"},
+    "Arga": {"voice": null, "status": "held_previous_block"},
+    "Nara": {"voice": null, "status": "held_previous_block"},
+    "Pelaku": {"voice": null, "status": "held_previous_block"}
+  }
+}

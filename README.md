@@ -33,3 +33,8 @@ Template dan data budaya bersumber dari file pengguna; © masing-masing pemegang
 - [042 — Manifest checkpoint & SHA-256](production/KLONO_EP01/revision_27122026/042_KLONO_EP01_CheckpointManifest_27122026_0606.json)
 - [Paket audio WAV/MP3 + master 120 detik (ZIP)](production/KLONO_EP01/revision_27122026/voiceover/KLONO_EP01_VO_DRAFT_4of13_27122026.zip) · [Timeline JSON](production/KLONO_EP01/revision_27122026/voiceover/KLONO_EP01_TIMELINE_120s.json)
 - Status: 4/13 dialog canon dirender di Sound; 9 belum dirender, master parsial. Monolog Arga masih teks; Gemini API baru konsep, belum terintegrasi. Dashboard v1.1 merupakan snapshot baseline. Audio belum lulus pemeriksaan pendengaran; tidak ada video baru.
+
+### Gemini API integration · 27 Desember 2026
+- [043 — Integrasi Gemini API KLONO EP01](production/KLONO_EP01/revision_27122026/043_KLONO_EP01_GeminiAPIIntegration_27122026.md)
+- [Panduan setup dan CLI](production/KLONO_EP01/revision_27122026/gemini_api/README.md) · [Voice registry](production/KLONO_EP01/revision_27122026/gemini_api/voice_registry.json)
+- Adapter dan uji offline tersedia; API live belum diuji. Rencana 13 slot, 4 eligible dan 9 held dari blok Sound sebelumnya. Tidak ada audio Gemini baru. Master assembly memerlukan review dan menolak audio yang melampaui slot.
