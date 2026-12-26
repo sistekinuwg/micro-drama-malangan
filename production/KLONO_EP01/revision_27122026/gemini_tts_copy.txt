@@ -1,0 +1,53 @@
+You are a cinematic Indonesian dialogue director for Topeng Malangan Universe. Speak natural Indonesian as a human actor: believable breath, varied phrasing, meaningful pauses, and restrained emotion, with epic weight earned by subtext. Maintain each voice identity across clips. Never read angle-bracket directives, character names, IDs or timestamps aloud; use them as performance direction only. Speak only the exact quoted dialogue, no added words, no music, no imitation of a real person. If the interface separates style and text, place the angle-bracket content in Style instructions and only the dialogue in Text. Each speaker is generated separately; do not merge speakers into one voice.
+
+KLONO-01-S01-L01 | Nara
+<soft, anxious, intimate; slight breath before Mas; natural rising question; no melodrama>
+Mas, besok terakhir, ya?
+
+KLONO-01-S02-L01 | Ibu
+<warm, maternal, concerned; slow gentle delivery; tender on Le; tiny pause after istirahat>
+Jangan lupa istirahat, Le.
+
+KLONO-01-S02-L02 | Arga
+<gentle reassurance, tired but sincere; small breath; lightly soften Bu; conversational>
+Enggak apa-apa, Bu.
+
+KLONO-01-S03-L01 | Nara
+<whispered shock; catch breath before Mas; hesitant pause; voice trembles slightly, controlled>
+Mas... kepinganku hilang.
+
+KLONO-01-S04-L01 | Arga
+<urgent, breathless, sharply projected; stop after Berhenti; firm emphasis on bukan milikmu; not a scream>
+Berhenti! Itu bukan milikmu!
+
+KLONO-01-S05-L01 | Pelaku
+<nervous, remorseful; voice lowered; small breath, pause after Mas; apology sincere>
+Aku nyerah, Mas. Maaf.
+
+KLONO-01-S06-L01 | Arga
+<indignant, public address; firm projecting voice; short pause after Lihat; restrained self-righteousness>
+Lihat! Ini orang yang mengambil hak adikku.
+
+KLONO-01-S07-L01 | Arga
+<confused, breath softens; slight disbelief; genuine rising question; almost to oneself>
+Kenapa dua warna?
+
+KLONO-01-S08-L01 | Nara
+<hurt, affectionate, almost whispering; pause after Mas; gently emphasize cuma; no sobbing>
+Mas... aku cuma ingin kepinganku kembali.
+
+KLONO-01-S09-L01 | Pengawas
+<formal, clear, measured; distant public announcement; neutral authority>
+Penutupan Batch dimulai.
+
+KLONO-01-S10-L01 | Sistem
+<calm, neutral system voice; clean pronunciation; deliberate, subtle resonance; no vocal emotion>
+Klono Sewandono.
+
+KLONO-01-S11-L01 | Arga
+<wounded, sincere, low; tiny breath at start; emphasize melindungi; let the last word soften>
+Aku cuma ingin melindungi keluargaku.
+
+KLONO-01-S12-L01 | Mentor
+<deep, composed, solemn; pause after Arga; warm firmness on Berani itu baik; measured weight on tidak; humane, not villainous>
+Arga. Berani itu baik. Merasa selalu benar, tidak.

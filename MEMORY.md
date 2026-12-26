@@ -7,3 +7,4 @@
 - Tidak ada unggahan MP4; jangan mengubah JPG lama, jangan commit credential.
 
 - Dashboard produksi snapshot v1.1: 34 episode, 11 sumber screenplay (10 Klono + 1 Rupa), 71 baris dialog, 72 adegan, 85 tugas; belum ada rekaman. Lihat dashboard/index.html dan dialogs/; regenerasi via scripts/build_dashboard.py.
+- 27 Desember 2026: KLONO EP01 expressive Gemini TTS (13 dialog canon), storyboard sinematik 12 klip, dan visual contact sheet 12 panel tersedia di production/KLONO_EP01/revision_27122026. Ini adalah konsep/arah produksi; audio, frame individual, dan video tetap belum dibuat. Gunakan file 035 sebagai arahan performa aktif; screenplay tetap satu sumber dialog.
