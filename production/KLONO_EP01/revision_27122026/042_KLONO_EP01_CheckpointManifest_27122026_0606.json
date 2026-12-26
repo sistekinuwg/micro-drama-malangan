@@ -1,0 +1,36 @@
+{
+  "episode": "KLONO-01",
+  "date": "2026-12-27",
+  "kind": "checkpoint",
+  "canon_audio_status": "partial_4_of_13",
+  "monologue_status": "draft_text_only",
+  "gemini_api_status": "concept_only",
+  "video_status": "not_generated",
+  "files": [
+    {
+      "path": "039_KLONO_EP01_SoundVoiceover_Timeline_27122026.md",
+      "bytes": 2712,
+      "sha256": "1cd1c5d84425ee61cb76bff68858d53a6c469c063ddf441c4719ac67af928497"
+    },
+    {
+      "path": "040_KLONO_EP01_ArgaMonologue_27122026_0606.md",
+      "bytes": 4051,
+      "sha256": "fa2cc1721fee945bf071b276e2e58d5c6efc1b5a57e9d06266322e2b7ffdd043"
+    },
+    {
+      "path": "041_KLONO_EP01_ProductionCheckpoint_27122026_0606.md",
+      "bytes": 1724,
+      "sha256": "ceb67da8b16cbb35bbf1f681a901a9e62676fe8bf8c601f96d503450f71e80bd"
+    },
+    {
+      "path": "voiceover/KLONO_EP01_TIMELINE_120s.json",
+      "bytes": 7995,
+      "sha256": "af60ccfd8100c6a5675e22643c1b84b716260de03fdf50f7833ae83cd09e536c"
+    },
+    {
+      "path": "voiceover/KLONO_EP01_VO_DRAFT_4of13_27122026.zip",
+      "bytes": 2169350,
+      "sha256": "ccfb6652c34ca784a5cdc7f74dcfc8591a3c640fa9a79288e5b02635cfd0f4c0"
+    }
+  ]
+}
