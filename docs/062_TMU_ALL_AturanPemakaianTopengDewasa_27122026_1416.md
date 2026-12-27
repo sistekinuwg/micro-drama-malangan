@@ -18,7 +18,7 @@ Ketentuan pemicu bersifat alternatif (OR), bukan wajib memenuhi semua sekaligus.
 | Konteks/jenis acara belum dipastikan | HOLD / TBD | Jangan memutuskan secara sepihak |
 
 ## 3. Batas dan pertanyaan terbuka
-- Jangan menafsirkan "wajib" sebagai keharusan fisik tidak bisa melepas, hukuman otomatis, sistem pemeriksaan, izin akses, atau sanksi; semua itu belum ditentukan penulis.
+- Jangan menafsirkan "wajib" sebagai keharusan fisik tidak bisa melepas, hukuman otomatis, sistem pemeriksaan, izin akses, atau sanksi di luar sanksi ringan yang ditentukan kemudian pada [063](063_TMU_ALL_SanksiTandaWajah_27122026_1424.md); rincian mekanisme tetap belum ditentukan.
 - Jenis acara resmi satu per satu, definisi batas wilayah secara administratif/magis, cara durasi dihitung (rencana/aktual, jeda), lokasi/waktu persis memakai/melepas, toleransi dan kondisi darurat belum dirinci. Bila perjalanan >8 jam sudah ditetapkan dalam cerita, rancang perjalanan sebagai mode topeng; tidak mengarang clock trigger tepat jam ke-8. Kasus ambigu HOLD.
 - Aturan ini tidak menetapkan cara topeng dimanifestasikan, disimpan, dipasang, atau kembali menjadi wajah utuh; juga tidak menentukan pengecualian dewasa gagal/parsial/tanpa template.
 - Remaja pre-mask tetap minimal stickman; penutupan Batch/binding dan P3 armor tetap mekanisme berbeda. Arga EP01/EP02 masih remaja dan topengnya terikat paksa; aturan dewasa tidak menyelesaikan binding, tidak mengubah akhir V05 atau timeline.
@@ -29,3 +29,6 @@ CHAR-007 adalah host MASK-019 Dewi Kili Suci (061). Di rumah dan aktivitas lokal
 
 ## 5. Kontrak agentic AI
 Setiap scene dewasa catat: host ID, template ID, konteks acara, status mengembara/perjalanan lama, durasi perjalanan yang diketahui, masuk wilayah baru/kota lain/wilayah lain, mode visual (human_face / mask / hold), alasan pemicu dan sumber keputusan. Jangan jadikan checklist ini sebagai mekanisme System baru. Jika scene bertentangan dengan 062, tandai revisi continuity, jangan overwrite storyboard, VO, aset, atau timeline lama. Sebelum membuat prompt I2V, pastikan bentuk mask sesuai katalog, mask rigid jika fisik dikenakan, dan jangan memberi fitur wajah manusia/lip-sync fleksibel pada mask rigid. Lakukan QC lintas panel dan perubahan mode hanya jika adegan mendasarinya.
+
+## Pembaruan 063
+Sanksi paling ringan atas pelanggaran kewajiban topeng dewasa: tanda khusus menyerupai tato pada wajah, berciri motif khas template topeng masing-masing; semakin banyak pelanggaran, semakin penuh tanda wajah. Jumlah/tahap, lokasi/warna, permanensi, penghapusan, mekanisme pendeteksian, sanksi lebih berat dan pengecualian belum ditetapkan. Tidak otomatis menjadi ukuran moral atau berlaku pada remaja binding. [063](063_TMU_ALL_SanksiTandaWajah_27122026_1424.md).

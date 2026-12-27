@@ -15,5 +15,9 @@ def validate():
     assert not required(8) and required(8.01) and required(1,territory=True) and required(1,wander=True) and required(event=True)
     assert d['unknown_mode']=='hold' and 'forced adolescent binding' in d['does_not_modify']
     c=json.loads((P/'db/canon_registry.json').read_text());assert any(x['id']=='CAN-011' and x['source']==d['source'] for x in c['rules'])
-    print('PASS: adult mask use, >8h boundary, independent territorial/event triggers, canon source.')
+    s=d['lightest_sanction'];assert s['canon_id']=='CAN-012' and (P/s['source']).is_file()
+    assert s['type']=='tattoo_like_facial_mark' and s['motif']=='host_own_mask_template' and s['progression']=='more_violations_more_complete_facial_markings'
+    assert all(s[x] is None for x in ('amount_or_stage','permanence','removal','higher_sanctions'))
+    assert any(x['id']=='CAN-012' and x['source']==s['source'] for x in c['rules'])
+    print('PASS: adult mask rules and lightest tattoo-like sanction; open details remain TBD.')
 if __name__=='__main__':validate()
