@@ -29,7 +29,9 @@ Lihat db/canon_registry.json untuk ingest agent. Jangan memperlakukan proposal s
 ## Ketetapan kreator 058
 - **CAN-007** — System otoritas penentu hasil akhir usaha dan rapalan pengharapan. Manusia bukan pencipta dirinya sendiri.
 - **CAN-008** — Wajah dewasa hasil pembentukan karakter topeng dan perjuangan memahami/memperbaiki diri, dengan hasil akhir ditentukan System.
-- **CAN-009** — Ibu Arga CHAR-007 adalah arketipe Dewi; nomor spesifik belum dikunci. MASK-019 rekomendasi saja.
+- **CAN-009** — Ibu Arga CHAR-007 memiliki template Dewi Kili Suci MASK-019 (dikunci kreator 061).
 Lihat [058](docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md) dan [059](serials/KLONO/characters/059_KLONO_ALL_CharacterSheetRevisi_27122026_1337.md). Identitas System, mekanisme rapalan, transisi wajah, dan teks rapalan aktual tidak dikunci.
 
 - **CAN-010** — Di dalam universe, para pemuka dan ahli juga menyebut System sebagai “Sing Kuwoso” atau “Maha Kuasa”. Sebutan ini adalah istilah in-world yang ditetapkan kreator; bukan konfirmasi identitas, hakikat, asal-usul System, atau klaim teologis tentang dunia nyata.
+
+Keputusan host 061: [CHAR-007 / MASK-019](serials/KLONO/characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md). Nama personal, sejarah remaja, dan rapalan aktual tetap TBD.

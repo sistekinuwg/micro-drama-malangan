@@ -34,4 +34,4 @@ Lihat [055](../../docs/055_TMU_KLONO_CulturalGroundTruth_27122026.md). Arga buka
 System menentukan hasil akhir usaha dan rapalan pengharapan; manusia bukan pencipta dirinya sendiri. Wajah utuh dewasa hasil perkembangan yang ditetapkan System, bukan hadiah topeng semata. Anak/remaja pre-mask mata dan mulut stickman; karakter dewasa normal fitur wajah utuh yang dipengaruhi template. Arah kreator 058 mengungguli versi lama yang konflik. Jangan mengarang mekanisme, rapalan, atau keputusan System. [058](../../docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md) · [059](characters/059_KLONO_ALL_CharacterSheetRevisi_27122026_1337.md).
 
 ## Dewi Kili Suci (060; riset)
-[Ground truth, lakon dan konsep visual](../../docs/060_TMU_MASK019_DewiKiliSuciGroundTruth_27122026_1352.md). Ibu CHAR-007 arketipe Dewi; MASK-019 direkomendasikan tetapi belum dikunci.
+[Ground truth, lakon dan konsep visual](../../docs/060_TMU_MASK019_DewiKiliSuciGroundTruth_27122026_1352.md). Ibu CHAR-007 arketipe Dewi; MASK-019 resmi dikunci melalui [061](characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md).

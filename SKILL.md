@@ -17,4 +17,7 @@ System menentukan hasil akhir usaha dan rapalan pengharapan; manusia bukan penci
 Di dalam universe, para pemuka dan ahli juga menyebut System sebagai “Sing Kuwoso” atau “Maha Kuasa”. Sebutan ini adalah istilah in-world yang ditetapkan kreator; bukan konfirmasi identitas, hakikat, asal-usul System, atau klaim teologis tentang dunia nyata.
 
 ## MASK-019 research routing
-Gunakan `docs/060_TMU_MASK019_DewiKiliSuciGroundTruth_27122026_1352.md` dan `db/dewi_kili_suci_ground_truth.json`; validasi fakta sejarah vs tradisi, desain konseptual vs foto sumber, jangan menetapkan host tanpa kreator.
+Gunakan `docs/060_TMU_MASK019_DewiKiliSuciGroundTruth_27122026_1352.md` dan `db/dewi_kili_suci_ground_truth.json`; validasi fakta sejarah vs tradisi, desain konseptual vs foto sumber, host CHAR-007 / MASK-019 telah disetujui melalui 061; jangan mengubah host tanpa kreator.
+
+## 061 — Canon lock Ibu Arga
+CHAR-007 = MASK-019 Dewi Kili Suci, keputusan kreator 27 Desember 2026. Wajah dewasa normal utuh, bukan topeng fisik. Sumber keputusan: `serials/KLONO/characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md`. Tidak mengunci nama pribadi/masa lalu/rapalan/kemampuan baru.

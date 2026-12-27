@@ -30,4 +30,7 @@ System menentukan hasil akhir usaha dan rapalan pengharapan; manusia bukan penci
 
 Di dalam universe, para pemuka dan ahli juga menyebut System sebagai “Sing Kuwoso” atau “Maha Kuasa”. Sebutan ini adalah istilah in-world yang ditetapkan kreator; bukan konfirmasi identitas, hakikat, asal-usul System, atau klaim teologis tentang dunia nyata.
 
-- 27 Desember 2026 — 060: ground truth Dewi Kili Suci (MASK-019), nilai nastiti, nyagah katyun, tumemen ing sedya dalam lakon Adege Kadiri. Foto asli katalog dan sheet konsep terdaftar; host Ibu masih rekomendasi, bukan keputusan. Baca `docs/060_TMU_MASK019_DewiKiliSuciGroundTruth_27122026_1352.md`.
+- 27 Desember 2026 — 060: ground truth Dewi Kili Suci (MASK-019), nilai nastiti, nyagah katyun, tumemen ing sedya dalam lakon Adege Kadiri. Foto asli katalog dan sheet konsep terdaftar; host Ibu saat 060 masih rekomendasi; penetapan kreator 061 kemudian mengunci MASK-019. Baca `docs/060_TMU_MASK019_DewiKiliSuciGroundTruth_27122026_1352.md`.
+
+## 061 — Canon lock Ibu Arga
+CHAR-007 = MASK-019 Dewi Kili Suci, keputusan kreator 27 Desember 2026. Wajah dewasa normal utuh, bukan topeng fisik. Sumber keputusan: `serials/KLONO/characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md`. Tidak mengunci nama pribadi/masa lalu/rapalan/kemampuan baru.

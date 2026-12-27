@@ -113,7 +113,12 @@
         {
           "label": "Dewi Kili Suci #019: ground truth dan konsep",
           "path": "docs/060_TMU_MASK019_DewiKiliSuciGroundTruth_27122026_1352.md",
-          "status": "riset; rekomendasi host Ibu, belum ditetapkan"
+          "status": "riset; host Ibu dikunci melalui 061"
+        },
+        {
+          "label": "061 Canon lock Ibu Arga",
+          "path": "serials/KLONO/characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md",
+          "status": "ketetapan kreator"
         }
       ],
       "episodes": [

@@ -563,7 +563,9 @@
     "transition_from": null,
     "pdf_page": 3,
     "source_table_page": 53,
-    "fictional_host_ids": []
+    "fictional_host_ids": [
+      "CHAR-007"
+    ]
   },
   {
     "id": "MASK-020",

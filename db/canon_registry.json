@@ -1,5 +1,5 @@
 {
-  "version": "1.1-creator-system-update",
+  "version": "1.2-creator-ibu-mask019",
   "source_precedence": [
     "references/katalog76karaktertopengmalangan.pdf",
     "docs/002_TMU_ALL_SourceAudit_26122026.md",
@@ -63,8 +63,8 @@
     },
     {
       "id": "CAN-009",
-      "rule": "CHAR-007 arketipe Dewi; nomor spesifik TBD; MASK-019 rekomendasi bukan canon.",
-      "source": "docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md"
+      "rule": "CHAR-007 Ibu Arga adalah host fiksi MASK-019 Dewi Kili Suci, dikunci kreator. Wajah dewasa normal utuh.",
+      "source": "serials/KLONO/characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md"
     },
     {
       "id": "CAN-010",
@@ -82,7 +82,7 @@
     "Hakikat/asal-usul System; relasi dengan Sang Penilai",
     "Mekanisme penilaian rapalan dan teks rapalan aktual",
     "Mekanisme/timing transisi topeng ke wajah utuh dan pengecualian",
-    "Nomor template spesifik Ibu Arga"
+    "Nama personal, sejarah remaja, rapalan aktual Ibu Arga"
   ],
   "serial_ids": [
     "RUPA",
@@ -92,7 +92,8 @@
     "PER"
   ],
   "fictional_creator_updates": [
-    "docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md"
+    "docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md",
+    "serials/KLONO/characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md"
   ],
   "system_epithets": {
     "aliases": [

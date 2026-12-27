@@ -63,3 +63,6 @@ Template dan data budaya bersumber dari file pengguna; © masing-masing pemegang
 - [Registry visual](db/character_visual_revisions.json) · [Canon registry](db/canon_registry.json).
 
 - [060 — Dewi Kili Suci #019: ground truth sejarah, lakon, dan visual](docs/060_TMU_MASK019_DewiKiliSuciGroundTruth_27122026_1352.md) · [data ground truth](db/dewi_kili_suci_ground_truth.json).
+
+## 061 — Canon lock Ibu Arga
+CHAR-007 = MASK-019 Dewi Kili Suci, keputusan kreator 27 Desember 2026. Wajah dewasa normal utuh, bukan topeng fisik. Sumber keputusan: `serials/KLONO/characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md`. Tidak mengunci nama pribadi/masa lalu/rapalan/kemampuan baru.

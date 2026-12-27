@@ -8,7 +8,7 @@ Referensi karakter lama lengkap di archive/rupa-tanpa-nama-topeng-malang-repo/00
 | CHAR-004 Jaya Sentika | #029 | 16 | Bomber merah hitam, kaus kuning, mask berhidung bapangan; tenor Arekan |
 | CHAR-005 Panji Senior | #003 | 40 | Beskap hijau tua, mask putih-zamrud; bariton hangat |
 | CHAR-006 Nara (adik Arga) | belum ditentukan; parsial | 17 | Usia 13 saat pilot, rambut pendek, sweter biru kusam, tas kain; suara remaja ringan |
-| CHAR-007 Ibu Arga | Dewi; nomor TBD (#019 rekomendasi) | 45 | Kerudung krem, baju cokelat, gestur tenang; suara matang |
+| CHAR-007 Ibu Arga | #019 Dewi Kili Suci (061) | 45 | Kerudung krem, baju cokelat, gestur tenang; suara matang |
 | CHAR-008 Mentor Klono | #027 | 45 | Mantel hitam marun, motif sumping garuda, mask crimson matang; bariton berat; nama belum dikunci |
 | CHAR-009 Sekutu Arga | #032 | 20 | Jaket abu, mask kedelen, kumis bundelan; bass lembut |
 | CHAR-010 Bayang | #022/#033 | 17 | mantel dusty pink, tanduk hanya saat peralihan |
