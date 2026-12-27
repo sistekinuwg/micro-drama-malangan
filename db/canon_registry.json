@@ -1,5 +1,5 @@
 {
-  "version": "1.1-creator-system-update",
+  "version": "1.4-creator-adult-mask-sanction",
   "source_precedence": [
     "references/katalog76karaktertopengmalangan.pdf",
     "docs/002_TMU_ALL_SourceAudit_26122026.md",
@@ -63,13 +63,23 @@
     },
     {
       "id": "CAN-009",
-      "rule": "CHAR-007 arketipe Dewi; nomor spesifik TBD; MASK-019 rekomendasi bukan canon.",
-      "source": "docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md"
+      "rule": "CHAR-007 Ibu Arga adalah host fiksi MASK-019 Dewi Kili Suci, dikunci kreator. Wajah dewasa normal utuh.",
+      "source": "serials/KLONO/characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md"
     },
     {
       "id": "CAN-010",
       "rule": "Di dalam universe, para pemuka dan ahli juga menyebut System sebagai “Sing Kuwoso” atau “Maha Kuasa”. Sebutan ini adalah istilah in-world yang ditetapkan kreator; bukan konfirmasi identitas, hakikat, asal-usul System, atau klaim teologis tentang dunia nyata.",
       "source": "docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md"
+    },
+    {
+      "id": "CAN-011",
+      "rule": "Orang dewasa bertemplate wajib mengenakan topeng identitas pada acara tertentu/momen penting yang ditetapkan kreator, saat mengembara/bepergian lama, perjalanan >8 jam, atau masuk daerah baru/kota lain/wilayah lain (pemicu OR). Keseharian biasa wajah utuh; tepat 8 jam saja tidak memenuhi ambang. Jangan mengarang sanksi, detail wilayah/acara, durasi atau mekanisme pemakaian. Binding remaja dan P3 tetap terpisah.",
+      "source": "docs/062_TMU_ALL_AturanPemakaianTopengDewasa_27122026_1416.md"
+    },
+    {
+      "id": "CAN-012",
+      "rule": "Sanksi paling ringan atas pelanggaran kewajiban topeng dewasa: tanda khusus menyerupai tato pada wajah, berciri motif khas template topeng masing-masing; semakin banyak pelanggaran, semakin penuh tanda wajah. Jumlah/tahap, lokasi/warna, permanensi, penghapusan, mekanisme pendeteksian, sanksi lebih berat dan pengecualian belum ditetapkan. Tidak otomatis menjadi ukuran moral atau berlaku pada remaja binding.",
+      "source": "docs/063_TMU_ALL_SanksiTandaWajah_27122026_1424.md"
     }
   ],
   "open_questions": [
@@ -82,7 +92,9 @@
     "Hakikat/asal-usul System; relasi dengan Sang Penilai",
     "Mekanisme penilaian rapalan dan teks rapalan aktual",
     "Mekanisme/timing transisi topeng ke wajah utuh dan pengecualian",
-    "Nomor template spesifik Ibu Arga"
+    "Nama personal, sejarah remaja, rapalan aktual Ibu Arga",
+    "Daftar acara penting yang mewajibkan topeng dewasa, definisi batas wilayah, perhitungan durasi, waktu pemasangan/pelepasan dan pengecualian",
+    "Tanda wajah: deteksi, waktu muncul, pola/warna/luas, tahap, permanensi/penghapusan, sanksi lebih berat"
   ],
   "serial_ids": [
     "RUPA",
@@ -92,7 +104,10 @@
     "PER"
   ],
   "fictional_creator_updates": [
-    "docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md"
+    "docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md",
+    "serials/KLONO/characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md",
+    "docs/062_TMU_ALL_AturanPemakaianTopengDewasa_27122026_1416.md",
+    "docs/063_TMU_ALL_SanksiTandaWajah_27122026_1424.md"
   ],
   "system_epithets": {
     "aliases": [

@@ -8,7 +8,7 @@ Referensi karakter lama lengkap di archive/rupa-tanpa-nama-topeng-malang-repo/00
 | CHAR-004 Jaya Sentika | #029 | 16 | Bomber merah hitam, kaus kuning, mask berhidung bapangan; tenor Arekan |
 | CHAR-005 Panji Senior | #003 | 40 | Beskap hijau tua, mask putih-zamrud; bariton hangat |
 | CHAR-006 Nara (adik Arga) | belum ditentukan; parsial | 17 | Usia 13 saat pilot, rambut pendek, sweter biru kusam, tas kain; suara remaja ringan |
-| CHAR-007 Ibu Arga | Dewi; nomor TBD (#019 rekomendasi) | 45 | Kerudung krem, baju cokelat, gestur tenang; suara matang |
+| CHAR-007 Ibu Arga | #019 Dewi Kili Suci (061) | 45 | Kerudung krem, baju cokelat, gestur tenang; suara matang |
 | CHAR-008 Mentor Klono | #027 | 45 | Mantel hitam marun, motif sumping garuda, mask crimson matang; bariton berat; nama belum dikunci |
 | CHAR-009 Sekutu Arga | #032 | 20 | Jaket abu, mask kedelen, kumis bundelan; bass lembut |
 | CHAR-010 Bayang | #022/#033 | 17 | mantel dusty pink, tanduk hanya saat peralihan |
@@ -23,3 +23,9 @@ Cinematic storybook anime: garis tinta halus, low shadow, lembut, latar lukis Ma
 
 ## Visual lock 058–059
 System menentukan hasil akhir usaha dan rapalan pengharapan; manusia bukan pencipta dirinya sendiri. Wajah utuh dewasa hasil perkembangan yang ditetapkan System, bukan hadiah topeng semata. Anak/remaja pre-mask mata dan mulut stickman; karakter dewasa normal fitur wajah utuh yang dipengaruhi template. Arah kreator 058 mengungguli versi lama yang konflik. Jangan mengarang mekanisme, rapalan, atau keputusan System. Lihat [059](../serials/KLONO/characters/059_KLONO_ALL_CharacterSheetRevisi_27122026_1337.md). Jangan overwrite original; fase dewasa normal dan mode topeng/armor berbeda, mekanisme transisi TBD.
+
+## Aturan topeng dewasa (062)
+Orang dewasa bertemplate wajib mengenakan topeng identitas pada acara tertentu/momen penting yang ditetapkan kreator, saat mengembara/bepergian lama, perjalanan >8 jam, atau masuk daerah baru/kota lain/wilayah lain (pemicu OR). Keseharian biasa wajah utuh; tepat 8 jam saja tidak memenuhi ambang. Jangan mengarang sanksi, detail wilayah/acara, durasi atau mekanisme pemakaian. Binding remaja dan P3 tetap terpisah. Baca `docs/062_TMU_ALL_AturanPemakaianTopengDewasa_27122026_1416.md`.
+
+## Sanksi tanda wajah (063)
+Sanksi paling ringan atas pelanggaran kewajiban topeng dewasa: tanda khusus menyerupai tato pada wajah, berciri motif khas template topeng masing-masing; semakin banyak pelanggaran, semakin penuh tanda wajah. Jumlah/tahap, lokasi/warna, permanensi, penghapusan, mekanisme pendeteksian, sanksi lebih berat dan pengecualian belum ditetapkan. Tidak otomatis menjadi ukuran moral atau berlaku pada remaja binding. Baca `docs/063_TMU_ALL_SanksiTandaWajah_27122026_1424.md`.

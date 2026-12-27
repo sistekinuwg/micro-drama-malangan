@@ -1,8 +1,7 @@
 {
   "mask_id": "MASK-019",
   "source": "docs/060_TMU_MASK019_DewiKiliSuciGroundTruth_27122026_1352.md",
-  "host_candidate": "CHAR-007",
-  "host_assignment": "recommended_not_approved",
+  "host_assignment": "creator_approved",
   "catalogue_pdf_page": 3,
   "source_table_page": 53,
   "cultural_trait_lenses": [
@@ -21,7 +20,9 @@
       "path": "serials/KLONO/characters/MASK-019_DewiKiliSuci/MASK-019_DewiKiliSuci_ConceptSheet_v01.png",
       "sha256": "8f72b2384944e76ba4e41e3edff0b259419720c062bf15d4204f8113d563dd5a",
       "bytes": 2471054,
-      "status": "fictional concept v01; not confirmed host"
+      "status": "fictional manifestation concept v01; not a literal confirmed costume/scene"
     }
-  ]
+  ],
+  "host_id": "CHAR-007",
+  "assignment_source": "serials/KLONO/characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md"
 }

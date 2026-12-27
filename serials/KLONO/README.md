@@ -27,4 +27,4 @@
 - [058 — Filosofi System dan wajah](../../docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md)
 - [059 — Arga, Nara, Ibu](characters/059_KLONO_ALL_CharacterSheetRevisi_27122026_1337.md)
 
-- [060 — Dewi Kili Suci #019 (riset dan konsep)](../../docs/060_TMU_MASK019_DewiKiliSuciGroundTruth_27122026_1352.md) — rekomendasi, bukan host terkunci.
+- [060 — Dewi Kili Suci #019 (riset dan konsep)](../../docs/060_TMU_MASK019_DewiKiliSuciGroundTruth_27122026_1352.md) — kajian budaya, host ditetapkan pada [061](characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md).

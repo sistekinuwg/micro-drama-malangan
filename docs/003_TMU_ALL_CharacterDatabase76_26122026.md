@@ -80,3 +80,6 @@ JSON dan CSV berada di ../db/. Ciri fisik berasal dari tabel, bukan rekonstruksi
 | MASK-074 | Rohmuko | Buto | Mata: Dondongan; Hidung: Pangotan; Alis: Kuwel; Mulut: Singo Barong Mangap; Kumis: Nunggeng | Pemberani, tegas, jahat | 9 / 64 |
 | MASK-075 | Pinggir Muko | Buto | Mata: Dondongan; Hidung: Pangotan; Alis: Kuwel; Mulut: Singo Barong Mangap; Kumis: Nunggeng | Pemberani, tegas, jahat | 9 / 64 |
 | MASK-076 | Hermuko | Buto | Mata: Dondongan; Hidung: Pangotan; Alis: Kuwel; Mulut: Singo Barong Mangap; Kumis: Nunggeng | Pemberani, tegas, jahat | 10 / 64 |
+
+## 061 — Canon lock Ibu Arga
+CHAR-007 = MASK-019 Dewi Kili Suci, keputusan kreator 27 Desember 2026. Wajah dewasa normal utuh, bukan topeng fisik. Sumber keputusan: `serials/KLONO/characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md`. Tidak mengunci nama pribadi/masa lalu/rapalan/kemampuan baru.

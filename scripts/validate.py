@@ -24,3 +24,6 @@ validate_visual_revisions()
 
 from validate_dewi_ground_truth import validate as validate_dewi_ground_truth
 validate_dewi_ground_truth()
+
+from validate_adult_mask_usage import validate as validate_adult_mask_usage
+validate_adult_mask_usage()

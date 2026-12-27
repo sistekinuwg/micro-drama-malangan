@@ -1,5 +1,5 @@
 # 060 — Dewi Kili Suci: ground truth topeng, sejarah, lakon, dan lensa karakter
-**Tanggal:** 27 Desember 2026 WIB | **Status:** riset dan referensi produksi; rekomendasi untuk Ibu Arga (CHAR-007), belum merupakan penetapan host MASK-019. Aturan kreator 058 tetap berlaku. Pisahkan fakta katalog, prasasti, tradisi, analisis psikologis, dan fiksi.
+**Tanggal:** 27 Desember 2026 WIB | **Status:** riset dan referensi produksi; awalnya rekomendasi untuk Ibu Arga (CHAR-007); host MASK-019 kini resmi dikunci melalui [061](../serials/KLONO/characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md). Aturan kreator 058 tetap berlaku. Pisahkan fakta katalog, prasasti, tradisi, analisis psikologis, dan fiksi.
 
 ## 1. Katalog Malangan (sumber primer proyek)
 | Atribut | Isi katalog |
@@ -40,13 +40,13 @@ Lakon adalah ekspresi budaya, bukan pembuktian sejarah literal atau bukti bahwa 
 | Ketekunan spiritual | Kesungguhan usaha dan perenungan; tidak memberi kuasa memaksa hasil |
 Tidak menyamakan wajah/keindahan dengan moral; tidak mendiagnosis tokoh sejarah.
 
-## 5. Adaptasi semesta (rekomendasi, belum canon host)
-Ibu CHAR-007 telah dikunci sebagai arketipe Dewi oleh kreator (CAN-009), tetapi nomor spesifik belum dikunci. MASK-019 cocok karena anggun, menolong, pemberi nasihat, dan nilai kehati-hatian/pengendalian ambisi dari lakon. Fase dewasa normal: penuh fitur manusia, bukan mask fisik permanen; ketetapan System atas usaha dan rapalan pengharapan (Sing Kuwoso/Maha Kuasa) mengikuti 058. Tidak mengimpor literal riwayat pertapa, status tidak menikah, silsilah kerajaan, atau membuktikan teologi System.
+## 5. Adaptasi semesta (rekomendasi awal; host dikunci pada 061)
+Ibu CHAR-007 telah dikunci sebagai arketipe Dewi oleh kreator (CAN-009), nomor spesifik kemudian dikunci melalui 061. MASK-019 cocok karena anggun, menolong, pemberi nasihat, dan nilai kehati-hatian/pengendalian ambisi dari lakon. Fase dewasa normal: penuh fitur manusia, bukan mask fisik permanen; ketetapan System atas usaha dan rapalan pengharapan (Sing Kuwoso/Maha Kuasa) mengikuti 058. Tidak mengimpor literal riwayat pertapa, status tidak menikah, silsilah kerajaan, atau membuktikan teologi System.
 Arga MASK-027: pemberani, teguh pendirian, sombong; Ibu berpotensi menjadi penyeimbang melalui kebijaksanaan tanpa menghapus keberanian Arga. Usaha dan harapan bukan jaminan hasil. Jangan memberi Ibu pengetahuan pasti tentang maksud System, asal-usulnya, atau teks rapalan pasti tanpa persetujuan penulis. Jangan mengubah ending V05 EP01 (pingsan) atau EP02 (usaha pelepasan belum berhasil).
 Contoh usulan dialog untuk episode mendatang (bukan screenplay/VO resmi): Arga mempertanyakan makna usaha bila hasil ditentukan; Ibu menyampaikan bahwa berusaha tetap bagian perjalanan manusia dan hasilnya bukan ketetapan manusia. Jangan menyisipkan ke EP01.
 
 ## 6. Konsep visual
-[Character concept MASK-019 v01](../serials/KLONO/characters/MASK-019_DewiKiliSuci/MASK-019_DewiKiliSuci_ConceptSheet_v01.png) merupakan ilustrasi generatif dari foto katalog, dengan referensi gaya sheet Klono. Busana krem/batik/ornamen kain merupakan rancangan fiksi, bukan rekonstruksi busana tradisional terverifikasi. Mask dan ornamen terstilisasikan; foto katalog tetap otoritatif untuk anatomi, bukan hasil generasi. Sheet manifestasi topeng terpisah dari Ibu yang berwajah utuh. Tidak mengunci host.
+[Character concept MASK-019 v01](../serials/KLONO/characters/MASK-019_DewiKiliSuci/MASK-019_DewiKiliSuci_ConceptSheet_v01.png) merupakan ilustrasi generatif dari foto katalog, dengan referensi gaya sheet Klono. Busana krem/batik/ornamen kain merupakan rancangan fiksi, bukan rekonstruksi busana tradisional terverifikasi. Mask dan ornamen terstilisasikan; foto katalog tetap otoritatif untuk anatomi, bukan hasil generasi. Sheet manifestasi topeng terpisah dari Ibu yang berwajah utuh. Konsep bukan penetapan kostum atau adegan flashback; host dikunci pada 061.
 
 ## 7. Referensi eksternal (diakses 27 Desember 2026)
 - S1: Robson, Stuart (2008). *Arjunawiwāha: The Marriage of Arjuna of Mpu Kaṇwa*. KITLV Press, Historical background. [PDF](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/65/82/2019666582/2019666582.pdf). Menjelaskan debat identitas Sanggramawijaya, dengan rujukan Jordaan 2006.
