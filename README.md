@@ -40,3 +40,7 @@ Template dan data budaya bersumber dari file pengguna; © masing-masing pemegang
 - Adapter dan uji offline tersedia; API live belum diuji. Rencana 13 slot, 4 eligible dan 9 held dari blok Sound sebelumnya. Tidak ada audio Gemini baru. Master assembly memerlukan review dan menolak audio yang melampaui slot.
 
 - [044 — Gemini live checkpoint](production/KLONO_EP01/revision_27122026/044_KLONO_EP01_GeminiLiveCheckpoint_27122026.md): model metadata HTTP 200; first eligible generation HTTP 403, zero Gemini audio, batch stopped without retry; no billing setup.
+
+### Produksi extended Arga · Director Lock V02 (27 Desember 2026)
+- [Jalur produksi extended](production/KLONO_EP01/revision_27122026/extended/) · [048 checkpoint](production/KLONO_EP01/revision_27122026/extended/048_KLONO_EP01_ExtendedCheckpoint_27122026_0738.md). MP3 pengguna 08:36.049 asli, berbeda dari master parsial 120 detik; 144 slot, 72 panel, 83 render group.
+- [047 Director Lock](production/KLONO_EP01/revision_27122026/extended/047_KLONO_EP01_DirectorLock_Videography_27122026.md) · [PDF visual](production/KLONO_EP01/revision_27122026/extended/KLONO_EP01_DirectorLock_VisualStoryboard_v02.pdf) · [Current manifest](production/KLONO_EP01/revision_27122026/extended/KLONO_EP01_DirectorLock_ShotManifest_v02.json). 8 remap panel; timing 046 tetap. Cue ujaran belum ASR/dengar terverifikasi, cameo/canon perlu review, keyframe HD/klip belum dirender. Baseline 120 detik tetap historis dan tidak diubah.

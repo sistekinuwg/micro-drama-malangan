@@ -1,0 +1,34 @@
+{
+  "status": "PASS structural checks; visual match reviewed; VO timecode/canon final pending",
+  "shots": 144,
+  "panels": 72,
+  "render_groups": 83,
+  "continuation_markers": 61,
+  "remapped_slots": [
+    "SYNC-025",
+    "SYNC-029",
+    "SYNC-039",
+    "SYNC-047",
+    "SYNC-048",
+    "SYNC-057",
+    "SYNC-069",
+    "SYNC-070"
+  ],
+  "timeline_unchanged": true,
+  "audio_sha256": "3d9b40cf2d52e2502f61d88dd353c80def1c1efb4851cad0dec1b7342088ed70",
+  "first_ring_panel": "D12 at SYNC-070 (estimated cue)",
+  "first_mask_panel": "F06 at SYNC-111 (estimated cue)",
+  "source_matrices_hashes": {
+    "KLONO_EP01_EXT_Matrix_C_025-036.png": "5981dc5379fc62edb0e5cd60c39d7d061286ddb519ed9f5d172be6e18022391f",
+    "KLONO_EP01_EXT_Matrix_E_049-060.png": "314ac7b580a1ca0e8ac803deb0291833132862ec726786976490ace6bbd4c546",
+    "KLONO_EP01_EXT_Matrix_D_037-048.png": "cb1e017ef7cd2ecef5493422ed832690779d6b01e48b5328533c2ad9a5f1ee04",
+    "KLONO_EP01_EXT_Matrix_A_001-012.png": "cf98da9f9235131f1e3f054f9e7d17187fe04285f62f4bd916d721a51874b85f",
+    "KLONO_EP01_EXT_Matrix_F_061-072.png": "8cef583d46e8d72dcee3ee6b3f60c21b1b05b315a7a4ae848bf934851ed2982d",
+    "KLONO_EP01_EXT_Matrix_B_013-024.png": "67aeaa162abbcf34c8d0300bfc77be910c53c0c568fbcc9b0b0b2e8b39213811"
+  },
+  "pending": [
+    "Listen to exact audio and verify semantic cut points",
+    "Resolve family cameo in crowd/subjective staging before final approved keyframes",
+    "Generate and inspect HD keyframes and I2V clips; not generated in this revision"
+  ]
+}

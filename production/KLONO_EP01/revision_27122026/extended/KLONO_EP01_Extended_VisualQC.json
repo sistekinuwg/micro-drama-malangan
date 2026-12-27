@@ -1,0 +1,75 @@
+{
+  "total_matrices": 6,
+  "total_panels": 72,
+  "audio_status": "not_rendered",
+  "timing": "target 288s; not measured",
+  "notes": [
+    "All images inspected: 3 columns x 4 rows.",
+    "Matrix D: Ibu and Nara appear in some background crowd panels; this is an unapproved visual variation, not canon. Review before final frames.",
+    "Matrix F: Arga appears masked first at panel 6 (EXT-066).",
+    "PNG contact sheets are not 4K and not individual production frames.",
+    "Original character assets are untouched."
+  ],
+  "matrices": [
+    {
+      "file": "KLONO_EP01_EXT_Matrix_A_001-012.png",
+      "matrix": "A",
+      "planned_panels": 12,
+      "visually_counted_panels": 12,
+      "width": 1448,
+      "height": 1086,
+      "sha256": "cf98da9f9235131f1e3f054f9e7d17187fe04285f62f4bd916d721a51874b85f",
+      "status": "concept_storyboard_review_required"
+    },
+    {
+      "file": "KLONO_EP01_EXT_Matrix_B_013-024.png",
+      "matrix": "B",
+      "planned_panels": 12,
+      "visually_counted_panels": 12,
+      "width": 1448,
+      "height": 1086,
+      "sha256": "67aeaa162abbcf34c8d0300bfc77be910c53c0c568fbcc9b0b0b2e8b39213811",
+      "status": "concept_storyboard_review_required"
+    },
+    {
+      "file": "KLONO_EP01_EXT_Matrix_C_025-036.png",
+      "matrix": "C",
+      "planned_panels": 12,
+      "visually_counted_panels": 12,
+      "width": 1448,
+      "height": 1086,
+      "sha256": "5981dc5379fc62edb0e5cd60c39d7d061286ddb519ed9f5d172be6e18022391f",
+      "status": "concept_storyboard_review_required"
+    },
+    {
+      "file": "KLONO_EP01_EXT_Matrix_D_037-048.png",
+      "matrix": "D",
+      "planned_panels": 12,
+      "visually_counted_panels": 12,
+      "width": 1448,
+      "height": 1086,
+      "sha256": "cb1e017ef7cd2ecef5493422ed832690779d6b01e48b5328533c2ad9a5f1ee04",
+      "status": "concept_storyboard_review_required"
+    },
+    {
+      "file": "KLONO_EP01_EXT_Matrix_E_049-060.png",
+      "matrix": "E",
+      "planned_panels": 12,
+      "visually_counted_panels": 12,
+      "width": 1448,
+      "height": 1086,
+      "sha256": "314ac7b580a1ca0e8ac803deb0291833132862ec726786976490ace6bbd4c546",
+      "status": "concept_storyboard_review_required"
+    },
+    {
+      "file": "KLONO_EP01_EXT_Matrix_F_061-072.png",
+      "matrix": "F",
+      "planned_panels": 12,
+      "visually_counted_panels": 12,
+      "width": 1448,
+      "height": 1086,
+      "sha256": "8cef583d46e8d72dcee3ee6b3f60c21b1b05b315a7a4ae848bf934851ed2982d",
+      "status": "concept_storyboard_review_required"
+    }
+  ]
+}
