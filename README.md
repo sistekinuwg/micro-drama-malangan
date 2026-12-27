@@ -61,3 +61,5 @@ Template dan data budaya bersumber dari file pengguna; © masing-masing pemegang
 - [058 — System, usaha, rapalan pengharapan, filosofi wajah](docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md)
 - [059 — Character sheets Arga, Nara, Ibu](serials/KLONO/characters/059_KLONO_ALL_CharacterSheetRevisi_27122026_1337.md)
 - [Registry visual](db/character_visual_revisions.json) · [Canon registry](db/canon_registry.json).
+
+- [060 — Dewi Kili Suci #019: ground truth sejarah, lakon, dan visual](docs/060_TMU_MASK019_DewiKiliSuciGroundTruth_27122026_1352.md) · [data ground truth](db/dewi_kili_suci_ground_truth.json).

@@ -15,3 +15,6 @@ Baca `serials/README.md` dan `db/story_directory.json` sebelum memilih episode. 
 System menentukan hasil akhir usaha dan rapalan pengharapan; manusia bukan pencipta dirinya sendiri. Wajah utuh dewasa hasil perkembangan yang ditetapkan System, bukan hadiah topeng semata. Anak/remaja pre-mask mata dan mulut stickman; karakter dewasa normal fitur wajah utuh yang dipengaruhi template. Arah kreator 058 mengungguli versi lama yang konflik. Jangan mengarang mekanisme, rapalan, atau keputusan System. Baca `docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md` serta `serials/KLONO/characters/059_KLONO_ALL_CharacterSheetRevisi_27122026_1337.md` sebelum menulis/menghasilkan aset; pertahankan state, timeline, katalog, dan aset historis.
 
 Di dalam universe, para pemuka dan ahli juga menyebut System sebagai “Sing Kuwoso” atau “Maha Kuasa”. Sebutan ini adalah istilah in-world yang ditetapkan kreator; bukan konfirmasi identitas, hakikat, asal-usul System, atau klaim teologis tentang dunia nyata.
+
+## MASK-019 research routing
+Gunakan `docs/060_TMU_MASK019_DewiKiliSuciGroundTruth_27122026_1352.md` dan `db/dewi_kili_suci_ground_truth.json`; validasi fakta sejarah vs tradisi, desain konseptual vs foto sumber, jangan menetapkan host tanpa kreator.
