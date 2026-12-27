@@ -1,0 +1,185 @@
+{
+  "version": "V03 supplemental proposal",
+  "base_commit": "5cd1c5f32109c82d1bc783293e6d1373796f63ad",
+  "base_manifest": "production/KLONO_EP01/revision_27122026/extended/KLONO_EP01_DirectorLock_ShotManifest_v02.json",
+  "base_manifest_sha256": "645db644c38c022e67a9e1091cf2fdd1fe787aa84f5d107dfc8f11ceaa4b98fc",
+  "base_shot_count": 144,
+  "master_duration_seconds": 516.04898,
+  "status": "concept matrices and timing-verified patch; not render-ready",
+  "assets": [
+    {
+      "filename": "KLONO_EP01_Insert_G_DualElement_Onset.png",
+      "sha256": "d200f5066524379234ecba9e2032547b0374ea4aa971ec4436495ad6faac3496",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "filename": "KLONO_EP01_Insert_H_Wormhole_MaskFormation.png",
+      "sha256": "c224a1d517c7b5a3c02a37863aa0b2e51b4226adad265a79f5a8204b11492882",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  ],
+  "canon_constraint": "P1 dual-color onset; P2 one rigid mask at Batch closure. Wormhole is visual metaphor only, not traversal or a power.",
+  "production_gate": [
+    "Verify VO cue from original audio",
+    "Lock mask to original CHAR-003 and existing F06",
+    "Rebalance blue-gold in H",
+    "Generate 16:9 individual HD keyframes; no stretching",
+    "Recalculate affected V02 render groups"
+  ],
+  "shot_replacements": [
+    {
+      "shot_id": "SYNC-070",
+      "start_seconds": 246.08,
+      "end_seconds": 249.16,
+      "duration_seconds": 3.08,
+      "start_tc": "00:04:06.080",
+      "end_tc": "00:04:09.160",
+      "frame_in_25fps": 6152,
+      "frame_out_exclusive_25fps": 6229,
+      "reference_cue": "Lalu sesuatu terjadi. Dua warna muncul.",
+      "cue_estimate": "sesuatu",
+      "old_panel_id": "D12",
+      "matrix_asset": "KLONO_EP01_Insert_G_DualElement_Onset.png",
+      "keyframes": [
+        "G01",
+        "G02"
+      ],
+      "action": "Locked low-angle MCU; spontaneous air ripple, two brushstroke sparks",
+      "audio_edit": "Preserve original master unchanged",
+      "review_gate": "Verify actual VO cue; approval and HD individual keyframes pending"
+    },
+    {
+      "shot_id": "SYNC-071",
+      "start_seconds": 249.16,
+      "end_seconds": 252.22,
+      "duration_seconds": 3.06,
+      "start_tc": "00:04:09.160",
+      "end_tc": "00:04:12.220",
+      "frame_in_25fps": 6229,
+      "frame_out_exclusive_25fps": 6306,
+      "reference_cue": "Lalu sesuatu terjadi. Dua warna muncul.",
+      "cue_estimate": "terjadi. Dua warna",
+      "old_panel_id": "E01",
+      "matrix_asset": "KLONO_EP01_Insert_G_DualElement_Onset.png",
+      "keyframes": [
+        "G02",
+        "G03"
+      ],
+      "action": "Locked MCU; two independent hollow rings expand; blue-gold left, maroon right",
+      "audio_edit": "Preserve original master unchanged",
+      "review_gate": "Verify actual VO cue; approval and HD individual keyframes pending"
+    },
+    {
+      "shot_id": "SYNC-072",
+      "start_seconds": 252.22,
+      "end_seconds": 255.9,
+      "duration_seconds": 3.68,
+      "start_tc": "00:04:12.220",
+      "end_tc": "00:04:15.900",
+      "frame_in_25fps": 6306,
+      "frame_out_exclusive_25fps": 6398,
+      "reference_cue": "Aku terdiam. Dua warna? Kenapa dua warna?",
+      "cue_estimate": "muncul. Aku terdiam. Dua warna? Kenapa dua",
+      "old_panel_id": "E02",
+      "matrix_asset": "KLONO_EP01_Insert_G_DualElement_Onset.png",
+      "keyframes": [
+        "G03",
+        "G04"
+      ],
+      "action": "Locked MCU; rings stabilize, fragment remains in hand",
+      "audio_edit": "Preserve original master unchanged",
+      "review_gate": "Verify actual VO cue; approval and HD individual keyframes pending"
+    },
+    {
+      "shot_id": "SYNC-109",
+      "start_seconds": 386.26,
+      "end_seconds": 390.18,
+      "duration_seconds": 3.92,
+      "start_tc": "00:06:26.260",
+      "end_tc": "00:06:30.180",
+      "frame_in_25fps": 9656,
+      "frame_out_exclusive_25fps": 9754,
+      "reference_cue": "Bagaimana jika sesuatu yang selama ini kuanggap sebagai kekuatanku... Justru merupakan kelemahanku? Kemudian sebuah nama terdengar.",
+      "cue_estimate": "jika sesuatu yang selama ini kuanggap sebagai kekuatanku...",
+      "old_panel_id": "F05",
+      "matrix_asset": "KLONO_EP01_Insert_H_Wormhole_MaskFormation.png",
+      "keyframes": [
+        "H01",
+        "H02"
+      ],
+      "action": "Locked low-angle medium-wide; two rings converge into one oval deep vortex",
+      "audio_edit": "Preserve original master unchanged",
+      "review_gate": "Verify actual VO cue; approval and HD individual keyframes pending"
+    },
+    {
+      "shot_id": "SYNC-110",
+      "start_seconds": 390.18,
+      "end_seconds": 394.18,
+      "duration_seconds": 4.0,
+      "start_tc": "00:06:30.180",
+      "end_tc": "00:06:34.180",
+      "frame_in_25fps": 9754,
+      "frame_out_exclusive_25fps": 9854,
+      "reference_cue": "Bagaimana jika sesuatu yang selama ini kuanggap sebagai kekuatanku... Justru merupakan kelemahanku? Kemudian sebuah nama terdengar.",
+      "cue_estimate": "Justru merupakan kelemahanku? Kemudian sebuah nama terdengar. Klono",
+      "old_panel_id": "F05",
+      "matrix_asset": "KLONO_EP01_Insert_H_Wormhole_MaskFormation.png",
+      "keyframes": [
+        "H02",
+        "H03"
+      ],
+      "action": "Locked; incomplete mask silhouette forms inside dark aperture",
+      "audio_edit": "Preserve original master unchanged",
+      "review_gate": "Verify actual VO cue; approval and HD individual keyframes pending"
+    },
+    {
+      "shot_id": "SYNC-111",
+      "start_seconds": 394.18,
+      "end_seconds": 398.18,
+      "duration_seconds": 4.0,
+      "start_tc": "00:06:34.180",
+      "end_tc": "00:06:38.180",
+      "frame_in_25fps": 9854,
+      "frame_out_exclusive_25fps": 9954,
+      "reference_cue": "Klono. Nama itu kini melekat pada diriku.",
+      "cue_estimate": "Sewandono. Klono. Nama itu kini melekat pada",
+      "old_panel_id": "F06",
+      "matrix_asset": "KLONO_EP01_Insert_H_Wormhole_MaskFormation.png",
+      "keyframes": [
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "action": "After verified full name cue, one rigid red carved mask extrudes face-first, then floats toward Arga with visible air gap",
+      "audio_edit": "Preserve original master unchanged",
+      "review_gate": "Verify actual VO cue; approval and HD individual keyframes pending"
+    },
+    {
+      "shot_id": "SYNC-112",
+      "start_seconds": 398.18,
+      "end_seconds": 402.12,
+      "duration_seconds": 3.94,
+      "start_tc": "00:06:38.180",
+      "end_tc": "00:06:42.120",
+      "frame_in_25fps": 9954,
+      "frame_out_exclusive_25fps": 10053,
+      "reference_cue": "Aku tidak langsung memahami maknanya. Aku hanya merasakan sesuatu yang sulit kujelaskan. Seolah-olah aku sedang berhadapan dengan bagian dari diriku sendiri yang selama ini tidak ingin kulihat.",
+      "cue_estimate": "diriku. Aku tidak langsung memahami maknanya. Aku hanya",
+      "old_panel_id": "F08",
+      "matrix_asset": "KLONO_EP01_Insert_H_Wormhole_MaskFormation.png",
+      "keyframes": [
+        "H05",
+        "H06"
+      ],
+      "action": "Locked; rigid mask seats onto blank face, portal dissolves into residual arcs",
+      "audio_edit": "Preserve original master unchanged",
+      "review_gate": "Verify actual VO cue; approval and HD individual keyframes pending"
+    }
+  ]
+}

@@ -12,3 +12,6 @@ Gunakan 00x_JUDUL_EPxx_NamaFile_DDMMYYYY_HM.md untuk proses baru (dokumen baseli
 
 ## KLONO EP01 extended (jalur alternatif)
 Baca `production/KLONO_EP01/revision_27122026/extended/README.md` dan 048 checkpoint. Gunakan Director Lock V02 JSON sebagai arahan panel-to-shot; jangan mengganti baseline 120 detik atau canon. 144 shot marker, 83 render group, 61 continuation; pertahankan panel/axis/prop/mask, lanjutkan last-frame, tanpa reset pose atau lip-sync wajah polos, silent I2V. MP3 pengguna asli satu track. Cue semantik estimasi; gate validasi dengar/ASR, cameo/canon, keyframe HD, dan QC video sebelum publish. Jalankan validator extended. Jangan commit MP4/API key atau ZIP besar.
+
+## KLONO EP01–EP02 · rejection arc V05
+Baca `production/KLONO_EP01/revision_27122026/extended/rejection_arc/README.md` dan 054 terlebih dahulu untuk arah cerita terbaru. EP01 berhenti saat Arga pingsan; EP02 mengikuti usaha pelepasan hari H dan H+1 hingga mentor dan ahli gagal. Jangan lanjutkan mentor/acceptance di EP01, jangan overwrite V02 atau MP3 asli. V05 adalah rancangan 18 shot/63 s, belum sinkron VO. Jangan anggap topeng permanen, identitas tawa, nama ahli atau pengrajin sebagai canon global. Tunda Warisan Merah tanpa renumber otomatis. Jalankan validator rejection arc dan extended sebelum PR; jangan commit ZIP besar, MP4, atau API key.

@@ -7,3 +7,8 @@
 - [Master audio MP3](audio/arga_klono_vo_sfx_full.mp3), user-provided, unchanged 08:36.049; 144 edit intervals, 72 used panels, 83 render groups.
 - [72-panel director spec](panel_director.tsv) · [Validator](validate_extended.py).
 This is an alternate extended production lane; baseline pilot 120s and canon screenplay remain untouched. Use V02 for visual directions, not as verified ASR. No final keyframes/video, no API credentials, no new Gemini/Sound audio. Check source rights before further publication.
+
+## Latest creator-directed narrative revision · V05
+- [Rejection arc V03–V05](rejection_arc/README.md) · [054 checkpoint](rejection_arc/054_KLONO_EP01_EP02_RejectionArcCheckpoint_27122026_1148.md).
+- V05 replaces the proposed climax: partial crown glimpse → Arga escapes → forced binding → repeated rejection and collapse. EP01 stops at collapse; EP02 follows the attempts until the following day's mentor and expert visits, both unable to remove the mask.
+- V02 remains the last audio-driven reference; V05 is an editorial 18-shot / 63-second plan, NOT aligned or render-ready. Preserve source audio and all previous versions. Old EP02 Warisan Merah deferred, not automatically renumbered.
