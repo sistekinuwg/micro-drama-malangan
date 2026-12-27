@@ -1,0 +1,48 @@
+{
+  "source": "docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md",
+  "sheet_index": "serials/KLONO/characters/059_KLONO_ALL_CharacterSheetRevisi_27122026_1337.md",
+  "assets": [
+    {
+      "path": "serials/KLONO/characters/CHAR-003_Arga/Arga_PreMask_Expressions_2x5_v01.png",
+      "sha256": "2cb2022f86a09f10b72ce471a055aa526e6bdfebb464a8854788749dbd7ec4ce",
+      "bytes": 2038818,
+      "character_id": "CHAR-003",
+      "status": "revisi visual v01; historical storyboard belum direvisi"
+    },
+    {
+      "path": "serials/KLONO/characters/CHAR-003_Arga/Arga_PreMask_ModelSheet_v01.png",
+      "sha256": "5bcb4b8ea34436d12e68b29ce654b451a2fbd8a63a9b175ea53dcdaec8a60e88",
+      "bytes": 2078962,
+      "character_id": "CHAR-003",
+      "status": "revisi visual v01; historical storyboard belum direvisi"
+    },
+    {
+      "path": "serials/KLONO/characters/CHAR-006_Nara/Nara_PreMask_Expressions_2x5_v01.png",
+      "sha256": "e0f95dc9c48568c53dc46f8de6a822cbe364729818aa9ca3ac3fac9401fe7f40",
+      "bytes": 2198798,
+      "character_id": "CHAR-006",
+      "status": "revisi visual v01; historical storyboard belum direvisi"
+    },
+    {
+      "path": "serials/KLONO/characters/CHAR-006_Nara/Nara_PreMask_ModelSheet_v01.png",
+      "sha256": "d92334e311408009ece3126cd9c08e4a5b178d689e85981dd6fd63483dfc97e5",
+      "bytes": 2149843,
+      "character_id": "CHAR-006",
+      "status": "revisi visual v01; historical storyboard belum direvisi"
+    },
+    {
+      "path": "serials/KLONO/characters/CHAR-007_Ibu/Ibu_Adult_Dewi_Expressions_2x5_v01.png",
+      "sha256": "dce659f23e13f15b4c6ff628c1dc6009033437d3cae1911d1b3bd9e049081264",
+      "bytes": 2151053,
+      "character_id": "CHAR-007",
+      "status": "revisi visual v01; historical storyboard belum direvisi"
+    },
+    {
+      "path": "serials/KLONO/characters/CHAR-007_Ibu/Ibu_Adult_Dewi_ModelSheet_v01.png",
+      "sha256": "65c760d00c006426af65613c3435a51ac9c61ba7ec51de7172f8ff05fa67bd7f",
+      "bytes": 2185356,
+      "character_id": "CHAR-007",
+      "status": "revisi visual v01; historical storyboard belum direvisi"
+    }
+  ]
+}

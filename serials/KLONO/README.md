@@ -22,3 +22,7 @@
 | [KLONO-EP08](episodes/EP08/README.md) | Retakan Pertama | baseline screenplay/dialog tersedia |
 | [KLONO-EP09](episodes/EP09/README.md) | Jangan Tunduk | baseline screenplay/dialog tersedia |
 | [KLONO-EP10](episodes/EP10/README.md) | Anak Bernama Raka | baseline screenplay/dialog tersedia |
+
+## Character visual lock terbaru
+- [058 — Filosofi System dan wajah](../../docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md)
+- [059 — Arga, Nara, Ibu](characters/059_KLONO_ALL_CharacterSheetRevisi_27122026_1337.md)

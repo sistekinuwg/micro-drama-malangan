@@ -10,3 +10,8 @@ Untuk monolog Arga 08:36.049 buka `production/KLONO_EP01/revision_27122026/exten
 
 ## Story routing
 Baca `serials/README.md` dan `db/story_directory.json` sebelum memilih episode. Gunakan folder episode untuk output baru, ikuti tautan indeks untuk baseline, perbarui registry/status dan jalankan `python scripts/validate_story_directory.py`.
+
+## Canon System dan filosofi wajah (058)
+System menentukan hasil akhir usaha dan rapalan pengharapan; manusia bukan pencipta dirinya sendiri. Wajah utuh dewasa hasil perkembangan yang ditetapkan System, bukan hadiah topeng semata. Anak/remaja pre-mask mata dan mulut stickman; karakter dewasa normal fitur wajah utuh yang dipengaruhi template. Arah kreator 058 mengungguli versi lama yang konflik. Jangan mengarang mekanisme, rapalan, atau keputusan System. Baca `docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md` serta `serials/KLONO/characters/059_KLONO_ALL_CharacterSheetRevisi_27122026_1337.md` sebelum menulis/menghasilkan aset; pertahankan state, timeline, katalog, dan aset historis.
+
+Di dalam universe, para pemuka dan ahli juga menyebut System sebagai “Sing Kuwoso” atau “Maha Kuasa”. Sebutan ini adalah istilah in-world yang ditetapkan kreator; bukan konfirmasi identitas, hakikat, asal-usul System, atau klaim teologis tentang dunia nyata.
