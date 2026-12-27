@@ -49,3 +49,9 @@ Template dan data budaya bersumber dari file pengguna; © masing-masing pemegang
 - [Portal, transformasi paksa, penolakan dan cliffhanger](production/KLONO_EP01/revision_27122026/extended/rejection_arc/) — dokumen 049–054, 9 PNG asli generasi, patch V03/V04/V05; 18 shot / 63 s usulan klimaks.
 - [EP01: penutup Arga pingsan](production/KLONO_EP01/revision_27122026/extended/rejection_arc/051_KLONO_EP01_Cliffhanger_Rejection_V05_27122026.md) · [EP02: Topeng yang Tak Bisa Dilepas](production/KLONO_EP01/revision_27122026/extended/rejection_arc/052_KLONO_EP02_TopengYangTakBisaDilepas_27122026.md) · [draft Gemini TTS](production/KLONO_EP01/revision_27122026/extended/rejection_arc/053_KLONO_EP01_EP02_GeminiTTS_ClosingDraft_27122026.md).
 - Arah cerita terbaru; V02 dan MP3 asli tetap referensi audio historis. Timing V05 belum sinkron, belum ada audio/SFX baru; HD keyframes, QC dan keputusan penomoran episode menunggu review. Baseline canon dan sumber asli tidak ditimpa.
+
+### Ground truth budaya Klono · 27 Desember 2026
+- [055 — Klono cultural ground truth](docs/055_TMU_KLONO_CulturalGroundTruth_27122026.md) · [JSON](db/klono_cultural_ground_truth.json). Katalog Malangan adalah sumber utama; Reog, Cirebon, Yogyakarta dan Surakarta pembanding. Antagonis adalah peran lakon, bukan nasib moral Arga. V05 tetap berlaku.
+
+### Psychological Character Bible · KLONO
+- [056 — Psychological Character Bible Arga](docs/056_KLONO_CHAR003_PsychologicalCharacterBible_27122026.md) · [JSON](db/klono_psychological_character_bible.json). Interpretasi naratif, bukan diagnosis atau perubahan canon. V05, 055, aset, dan VO tetap.

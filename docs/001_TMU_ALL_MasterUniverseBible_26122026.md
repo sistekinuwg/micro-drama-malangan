@@ -23,3 +23,6 @@ Episode pilot RUPA tetap 60 detik, 6×10 detik. KLONO pilot 120 detik, episode l
  
 ## Sumber budaya vs fiksi
 Katalog PDF mengikat nomor, anatomi, golongan, makna warna, dan tiga relasi peralihan. Hologram, sistem evaluasi, penempaan, warisan supernatural, rute perjalanan, dialog dan alur adalah fiksi. Warna merah adalah pemberani, hitam/biru bijaksana, putih/emas suci, kuning ceria, hijau damai/subur, merah muda berani/setia. Tidak mengasosiasikan bentuk wajah, dialek, golongan atau warna dengan moral mutlak. Review praktisi budaya sebelum publikasi.
+
+## Ground truth budaya Klono (055)
+Rujuk [055 — Cultural ground truth](055_TMU_KLONO_CulturalGroundTruth_27122026.md). MASK-027 tetap pemberani, teguh pendirian, sombong; kategori antagonis adalah fungsi lakon, bukan vonis moral host. Arga menolak karena takut dan prasangka terhadap dirinya; adaptasi membedakan kekuatan, tekad, karisma dan ambisi dari pilihan moral. Tradisi Reog/Cirebon/Yogyakarta/Surakarta pembanding, bukan pengganti Malangan atau canon mekanisme penempaan.

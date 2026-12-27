@@ -23,3 +23,9 @@ Arga 16 pada EP1, 20 pada EP10. Jangan sebut identitas mentor sampai disetujui; 
 
 ## Arah pengembangan extended terbaru (27 Desember 2026 · V05)
 Kreator mengarahkan EP01 berakhir pada Arga pingsan setelah penolakan dan penyatuan paksa; EP02 **Topeng yang Tak Bisa Dilepas** mengikuti usaha pelepasan pada hari H dan H+1, mentor lalu ahli tanpa solusi. Lihat [Rejection Arc V05](../../production/KLONO_EP01/revision_27122026/extended/rejection_arc/README.md). Tabel episode baseline di atas tetap arsip rencana awal. Warisan Merah ditunda, belum diberi nomor pengganti; tidak mengubah EVT atau episode lain sampai review timeline. Jangan menganggap semua topeng permanen atau Klono = jahat.
+
+## Cultural ground truth Klono (055)
+Lihat [055](../../docs/055_TMU_KLONO_CulturalGroundTruth_27122026.md). Arga bukan ditakdirkan jahat karena #027. Konflik ialah keberanian dan keteguhan pendirian versus kesombongan dan dominasi; penolakan V05 adalah persepsi Arga. Arah arc jangka panjang (usulan): belajar memahami nilai budaya dan mengelola kekuatan sebagai tanggung jawab; bukan penerimaan pada EP01/02, bukan pemberian pusaka Reog otomatis.
+
+## Psychological character bible (056)
+[Lihat 056](../../docs/056_KLONO_CHAR003_PsychologicalCharacterBible_27122026.md). Arga menolak topeng karena konflik citra diri, rasa malu dan kehilangan kebebasan. Arc usulan: denial, resistance, exploration, accountability, integration, self-mastery; nonlinear dan bukan diagnosis. EP01/02 tetap pada V05; tidak ada penerimaan dini atau solusi pelepasan.

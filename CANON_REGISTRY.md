@@ -22,3 +22,6 @@ Version 1.0 draft — baseline produksi, perubahan substantif perlu persetujuan 
 - Konfirmasi character sheets baru
 
 Lihat db/canon_registry.json untuk ingest agent. Jangan memperlakukan proposal sebagai bukti budaya.
+
+## Ground truth budaya Klono (055)
+- MASK-027 tetap identitas katalog Malangan; antagonis adalah fungsi lakon, bukan moral absolut. Arga/mentor adalah host fiksi; Reog dan tradisi lain merupakan konteks pembanding, tidak mengubah katalog, numbering, timeline, fase atau rute. Lihat [055](docs/055_TMU_KLONO_CulturalGroundTruth_27122026.md). Pusaka Pecut Samandiman dan kisah Bantarangin bukan canon Arga tanpa keputusan kreator.

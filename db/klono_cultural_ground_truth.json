@@ -1,0 +1,63 @@
+{
+  "id": "GT-KLO",
+  "version": "1.0",
+  "date": "2026-12-27",
+  "primary_template": "MASK-027",
+  "hosts": [
+    "CHAR-003",
+    "CHAR-008"
+  ],
+  "source_traits": [
+    "Pemberani",
+    "teguh pendirian",
+    "sombong"
+  ],
+  "source_category": "Antagonis",
+  "primary_source": "katalog 76 Topeng Malangan, pdf page 4 / tabel 55",
+  "interpretation": "Antagonist is a narrative role, not moral destiny. Arga rejects the identity because of his own fear and prejudice, not because Klono is evil.",
+  "comparative_traditions": [
+    {
+      "name": "Wayang Topeng Malang",
+      "source": "https://doi.org/10.24821/joged.v3i2.335",
+      "scope": "central Panji character; primary cultural context"
+    },
+    {
+      "name": "Reog Ponorogo",
+      "source": "https://ponorogo.go.id/reog1/",
+      "scope": "Bantarangin legend version, not universal historical claim"
+    },
+    {
+      "name": "Reog performers",
+      "source": "https://ponorogo.go.id/pemain-reog/",
+      "scope": "crown, mask and Pecut Samandiman in Reog only"
+    },
+    {
+      "name": "Cirebon/Gegesik",
+      "source": "https://repositori.kemendikdasmen.go.id/29892/1/TOPENG%20GEGESIK.pdf",
+      "scope": "gagah kasar, anger and greed in local performance"
+    },
+    {
+      "name": "Yogyakarta",
+      "source": "https://budaya.jogjaprov.go.id/artikel/detail/282-klana-topeng--klana-gunungsari",
+      "scope": "royal dignity and desire"
+    },
+    {
+      "name": "Surakarta",
+      "source": "https://repository.isi-ska.ac.id/id/eprint/114/1/Danar%20Hendratmoko.pdf.pdf",
+      "scope": "gagah, gandrungan and Panji"
+    }
+  ],
+  "fictional_only": [
+    "Arga",
+    "P1/P2",
+    "dimensional portal",
+    "forced binding",
+    "voice from portal"
+  ],
+  "pending": [
+    "Pecut Samandiman as fictional artifact",
+    "portal origin",
+    "long-term arc and carryover episode numbering"
+  ],
+  "ground_truth_document": "docs/055_TMU_KLONO_CulturalGroundTruth_27122026.md"
+}
