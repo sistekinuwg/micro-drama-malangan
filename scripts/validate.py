@@ -21,3 +21,6 @@ validate_story_directory()
 
 from validate_visual_revisions import validate as validate_visual_revisions
 validate_visual_revisions()
+
+from validate_dewi_ground_truth import validate as validate_dewi_ground_truth
+validate_dewi_ground_truth()

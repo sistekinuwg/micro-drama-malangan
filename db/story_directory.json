@@ -109,6 +109,11 @@
           "label": "Character sheet revisi Arga, Nara, Ibu",
           "path": "serials/KLONO/characters/059_KLONO_ALL_CharacterSheetRevisi_27122026_1337.md",
           "status": "referensi visual revisi"
+        },
+        {
+          "label": "Dewi Kili Suci #019: ground truth dan konsep",
+          "path": "docs/060_TMU_MASK019_DewiKiliSuciGroundTruth_27122026_1352.md",
+          "status": "riset; rekomendasi host Ibu, belum ditetapkan"
         }
       ],
       "episodes": [
