@@ -1,0 +1,283 @@
+{
+  "version": "V04 supplemental proposal — forced manifestation and rejection",
+  "base_commit": "5cd1c5f32109c82d1bc783293e6d1373796f63ad",
+  "base_manifest": "production/KLONO_EP01/revision_27122026/extended/KLONO_EP01_DirectorLock_ShotManifest_v02.json",
+  "base_manifest_sha256": "645db644c38c022e67a9e1091cf2fdd1fe787aa84f5d107dfc8f11ceaa4b98fc",
+  "base_shot_count": 144,
+  "master_duration_seconds": 516.04898,
+  "status": "concept key poses; timing boundaries checked, actual VO cues and render groups pending",
+  "supersedes": "V03 H proposal and affected V02 slots 108–115; G onset remains",
+  "assets": [
+    {
+      "filename": "KLONO_EP01_Insert_I_ElementDissolution.png",
+      "sha256": "c4e81b6b68e25927c82439e5b243f0b2e644462732d5240ca49f609d4b092179"
+    },
+    {
+      "filename": "KLONO_EP01_Insert_J_ForcedMaskBinding.png",
+      "sha256": "68f6bac365ec0059a381fb883e21a5b959a9167515138e1089296c21d0f72da0"
+    },
+    {
+      "filename": "KLONO_EP01_Insert_K01_FaceOff_Closeup.png",
+      "sha256": "57e7f3ba5b4fd5b28e40e83bd32c21bbfbd62db66428e124b3dd4a4b51e55fa3"
+    },
+    {
+      "filename": "KLONO_EP01_Insert_K02_PreContactAlignment.png",
+      "sha256": "61518a1cc1c312ef5d6c74454206f13b7ac7a5a167b5fe873d33c9be8aec831a"
+    },
+    {
+      "filename": "KLONO_EP01_Insert_L_RejectionAfterBinding.png",
+      "sha256": "d904a11569c52ff1784e143b1bfdeead41bae4f477fd213689bfee2061fed88a"
+    }
+  ],
+  "continuity_notes": [
+    "Abstract P1 condensate held by Arga is not Nara’s returned fragment.",
+    "Portal from other dimension as staged; source of laugh unknown; no traversal, possession, or permanent inability to remove mask asserted.",
+    "Arga refuses the identity and attempts removal; carved mask stays unchanged."
+  ],
+  "shot_replacements": [
+    {
+      "shot_id": "SYNC-108",
+      "start_seconds": 382.8,
+      "end_seconds": 386.26,
+      "duration_seconds": 3.46,
+      "start_tc": "00:06:22.800",
+      "end_tc": "00:06:26.260",
+      "frame_in_25fps": 9570,
+      "frame_out_exclusive_25fps": 9656,
+      "reference_cue": "Bagaimana jika niat baik tidak selalu menghasilkan tindakan yang baik?",
+      "cue_estimate": "menghasilkan tindakan yang baik? Bagaimana",
+      "replaces_panel": "F04",
+      "keyframes": [
+        {
+          "id": "I01",
+          "asset": "KLONO_EP01_Insert_I_ElementDissolution.png"
+        },
+        {
+          "id": "I02",
+          "asset": "KLONO_EP01_Insert_I_ElementDissolution.png"
+        }
+      ],
+      "action": "Locked medium close-up; energy condensate glow, aperture starts",
+      "sfx_proposal": "Soft shimmer",
+      "audio_edit": "Preserve original continuous MP3; separate SFX stem only if approved and cue verified",
+      "camera": "Existing axis; medium/MCU and explicit close-up insert; no orbit",
+      "status": "concept only; HD individual keyframes and verified speech alignment pending"
+    },
+    {
+      "shot_id": "SYNC-109",
+      "start_seconds": 386.26,
+      "end_seconds": 390.18,
+      "duration_seconds": 3.92,
+      "start_tc": "00:06:26.260",
+      "end_tc": "00:06:30.180",
+      "frame_in_25fps": 9656,
+      "frame_out_exclusive_25fps": 9754,
+      "reference_cue": "Bagaimana jika sesuatu yang selama ini kuanggap sebagai kekuatanku... Justru merupakan kelemahanku? Kemudian sebuah nama terdengar.",
+      "cue_estimate": "jika sesuatu yang selama ini kuanggap sebagai kekuatanku...",
+      "replaces_panel": "F05",
+      "keyframes": [
+        {
+          "id": "I02",
+          "asset": "KLONO_EP01_Insert_I_ElementDissolution.png"
+        },
+        {
+          "id": "I03",
+          "asset": "KLONO_EP01_Insert_I_ElementDissolution.png"
+        }
+      ],
+      "action": "Slow dissolution, particles and filaments drawn into aperture; Arga tries to retain them",
+      "sfx_proposal": "Subtle suction and crackle",
+      "audio_edit": "Preserve original continuous MP3; separate SFX stem only if approved and cue verified",
+      "camera": "Existing axis; medium/MCU and explicit close-up insert; no orbit",
+      "status": "concept only; HD individual keyframes and verified speech alignment pending"
+    },
+    {
+      "shot_id": "SYNC-110",
+      "start_seconds": 390.18,
+      "end_seconds": 394.18,
+      "duration_seconds": 4.0,
+      "start_tc": "00:06:30.180",
+      "end_tc": "00:06:34.180",
+      "frame_in_25fps": 9754,
+      "frame_out_exclusive_25fps": 9854,
+      "reference_cue": "Bagaimana jika sesuatu yang selama ini kuanggap sebagai kekuatanku... Justru merupakan kelemahanku? Kemudian sebuah nama terdengar.",
+      "cue_estimate": "Justru merupakan kelemahanku? Kemudian sebuah nama terdengar. Klono",
+      "replaces_panel": "F05",
+      "keyframes": [
+        {
+          "id": "I03",
+          "asset": "KLONO_EP01_Insert_I_ElementDissolution.png"
+        },
+        {
+          "id": "I04",
+          "asset": "KLONO_EP01_Insert_I_ElementDissolution.png"
+        }
+      ],
+      "action": "Last particles absorbed, dark portal and distant incomplete silhouette",
+      "sfx_proposal": "Isolated deep giant laugh, 1–2s; verify actual gap before name",
+      "audio_edit": "Preserve original continuous MP3; separate SFX stem only if approved and cue verified",
+      "camera": "Existing axis; medium/MCU and explicit close-up insert; no orbit",
+      "status": "concept only; HD individual keyframes and verified speech alignment pending"
+    },
+    {
+      "shot_id": "SYNC-111",
+      "start_seconds": 394.18,
+      "end_seconds": 398.18,
+      "duration_seconds": 4.0,
+      "start_tc": "00:06:34.180",
+      "end_tc": "00:06:38.180",
+      "frame_in_25fps": 9854,
+      "frame_out_exclusive_25fps": 9954,
+      "reference_cue": "Klono. Nama itu kini melekat pada diriku.",
+      "cue_estimate": "Sewandono. Klono. Nama itu kini melekat pada",
+      "replaces_panel": "F06",
+      "keyframes": [
+        {
+          "id": "I04",
+          "asset": "KLONO_EP01_Insert_I_ElementDissolution.png"
+        },
+        {
+          "id": "J01",
+          "asset": "KLONO_EP01_Insert_J_ForcedMaskBinding.png"
+        },
+        {
+          "id": "J02",
+          "asset": "KLONO_EP01_Insert_J_ForcedMaskBinding.png"
+        }
+      ],
+      "action": "After verified full name cue, single mask emerges then draws Arga forward; he recoils",
+      "sfx_proposal": "Low whoosh beneath narration",
+      "audio_edit": "Preserve original continuous MP3; separate SFX stem only if approved and cue verified",
+      "camera": "Existing axis; medium/MCU and explicit close-up insert; no orbit",
+      "status": "concept only; HD individual keyframes and verified speech alignment pending"
+    },
+    {
+      "shot_id": "SYNC-112",
+      "start_seconds": 398.18,
+      "end_seconds": 402.12,
+      "duration_seconds": 3.94,
+      "start_tc": "00:06:38.180",
+      "end_tc": "00:06:42.120",
+      "frame_in_25fps": 9954,
+      "frame_out_exclusive_25fps": 10053,
+      "reference_cue": "Aku tidak langsung memahami maknanya. Aku hanya merasakan sesuatu yang sulit kujelaskan. Seolah-olah aku sedang berhadapan dengan bagian dari diriku sendiri yang selama ini tidak ingin kulihat.",
+      "cue_estimate": "diriku. Aku tidak langsung memahami maknanya. Aku hanya",
+      "replaces_panel": "F08",
+      "keyframes": [
+        {
+          "id": "J02",
+          "asset": "KLONO_EP01_Insert_J_ForcedMaskBinding.png"
+        },
+        {
+          "id": "J03",
+          "asset": "KLONO_EP01_Insert_J_ForcedMaskBinding.png"
+        },
+        {
+          "id": "K01",
+          "asset": "KLONO_EP01_Insert_K01_FaceOff_Closeup.png"
+        },
+        {
+          "id": "K02",
+          "asset": "KLONO_EP01_Insert_K02_PreContactAlignment.png"
+        },
+        {
+          "id": "J04",
+          "asset": "KLONO_EP01_Insert_J_ForcedMaskBinding.png"
+        }
+      ],
+      "action": "Arga pulls body and face backward; mask rotates from face-off to wearable alignment then seats",
+      "sfx_proposal": "Cloth tension, one soft wooden contact",
+      "audio_edit": "Preserve original continuous MP3; separate SFX stem only if approved and cue verified",
+      "camera": "Existing axis; medium/MCU and explicit close-up insert; no orbit",
+      "status": "concept only; HD individual keyframes and verified speech alignment pending"
+    },
+    {
+      "shot_id": "SYNC-113",
+      "start_seconds": 402.12,
+      "end_seconds": 406.06,
+      "duration_seconds": 3.94,
+      "start_tc": "00:06:42.120",
+      "end_tc": "00:06:46.060",
+      "frame_in_25fps": 10053,
+      "frame_out_exclusive_25fps": 10152,
+      "reference_cue": "Aku tidak langsung memahami maknanya. Aku hanya merasakan sesuatu yang sulit kujelaskan. Seolah-olah aku sedang berhadapan dengan bagian dari diriku sendiri yang selama ini tidak ingin kulihat.",
+      "cue_estimate": "merasakan sesuatu yang sulit kujelaskan. Seolah-olah aku sedang",
+      "replaces_panel": "F08",
+      "keyframes": [
+        {
+          "id": "J04",
+          "asset": "KLONO_EP01_Insert_J_ForcedMaskBinding.png"
+        },
+        {
+          "id": "L01",
+          "asset": "KLONO_EP01_Insert_L_RejectionAfterBinding.png"
+        },
+        {
+          "id": "L02",
+          "asset": "KLONO_EP01_Insert_L_RejectionAfterBinding.png"
+        }
+      ],
+      "action": "Shocked, Arga reaches for mask edges and attempts removal, no displacement",
+      "sfx_proposal": "Breath catches, portal tail fades, grip wood",
+      "audio_edit": "Preserve original continuous MP3; separate SFX stem only if approved and cue verified",
+      "camera": "Existing axis; medium/MCU and explicit close-up insert; no orbit",
+      "status": "concept only; HD individual keyframes and verified speech alignment pending"
+    },
+    {
+      "shot_id": "SYNC-114",
+      "start_seconds": 406.06,
+      "end_seconds": 409.76,
+      "duration_seconds": 3.7,
+      "start_tc": "00:06:46.060",
+      "end_tc": "00:06:49.760",
+      "frame_in_25fps": 10152,
+      "frame_out_exclusive_25fps": 10244,
+      "reference_cue": "Aku tidak langsung memahami maknanya. Aku hanya merasakan sesuatu yang sulit kujelaskan. Seolah-olah aku sedang berhadapan dengan bagian dari diriku sendiri yang selama ini tidak ingin kulihat.",
+      "cue_estimate": "berhadapan dengan bagian dari diriku",
+      "replaces_panel": "F08",
+      "keyframes": [
+        {
+          "id": "L02",
+          "asset": "KLONO_EP01_Insert_L_RejectionAfterBinding.png"
+        },
+        {
+          "id": "L03",
+          "asset": "KLONO_EP01_Insert_L_RejectionAfterBinding.png"
+        }
+      ],
+      "action": "He pulls harder against mask, remains intact and fixed; no injury",
+      "sfx_proposal": "Controlled strain and fabric movement",
+      "audio_edit": "Preserve original continuous MP3; separate SFX stem only if approved and cue verified",
+      "camera": "Existing axis; medium/MCU and explicit close-up insert; no orbit",
+      "status": "concept only; HD individual keyframes and verified speech alignment pending"
+    },
+    {
+      "shot_id": "SYNC-115",
+      "start_seconds": 409.76,
+      "end_seconds": 413.42,
+      "duration_seconds": 3.66,
+      "start_tc": "00:06:49.760",
+      "end_tc": "00:06:53.420",
+      "frame_in_25fps": 10244,
+      "frame_out_exclusive_25fps": 10336,
+      "reference_cue": "Aku tidak langsung memahami maknanya. Aku hanya merasakan sesuatu yang sulit kujelaskan. Seolah-olah aku sedang berhadapan dengan bagian dari diriku sendiri yang selama ini tidak ingin kulihat.",
+      "cue_estimate": "sendiri yang selama ini tidak",
+      "replaces_panel": "F08",
+      "keyframes": [
+        {
+          "id": "L03",
+          "asset": "KLONO_EP01_Insert_L_RejectionAfterBinding.png"
+        },
+        {
+          "id": "L04",
+          "asset": "KLONO_EP01_Insert_L_RejectionAfterBinding.png"
+        }
+      ],
+      "action": "Fails to remove mask, withdraws effort in shock, remains emotionally rejecting identity",
+      "sfx_proposal": "Subdued breath, no triumphant cue",
+      "audio_edit": "Preserve original continuous MP3; separate SFX stem only if approved and cue verified",
+      "camera": "Existing axis; medium/MCU and explicit close-up insert; no orbit",
+      "status": "concept only; HD individual keyframes and verified speech alignment pending"
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "version": "V05",
+  "creative_direction": "EP01 ends at unconscious collapse; EP02 begins same day and H+1 mentor then expert, no removal",
+  "base_commit": "5cd1c5f32109c82d1bc783293e6d1373796f63ad",
+  "base_master_duration_seconds": 516.04898,
+  "anchor_proposal_seconds": 382.8,
+  "proposed_climax_duration_seconds": 63,
+  "estimated_new_ep01_end_if_anchor_unchanged_seconds": 445.8,
+  "audio_status": "old MP3 untouched; replace end narration and re-align before render",
+  "assets": [
+    {
+      "filename": "KLONO_EP01_Insert_I_ElementDissolution.png",
+      "sha256": "c4e81b6b68e25927c82439e5b243f0b2e644462732d5240ca49f609d4b092179"
+    },
+    {
+      "filename": "KLONO_EP01_Insert_J_ForcedMaskBinding.png",
+      "sha256": "68f6bac365ec0059a381fb883e21a5b959a9167515138e1089296c21d0f72da0"
+    },
+    {
+      "filename": "KLONO_EP01_Insert_K01_FaceOff_Closeup.png",
+      "sha256": "57e7f3ba5b4fd5b28e40e83bd32c21bbfbd62db66428e124b3dd4a4b51e55fa3"
+    },
+    {
+      "filename": "KLONO_EP01_Insert_K02_PreContactAlignment.png",
+      "sha256": "61518a1cc1c312ef5d6c74454206f13b7ac7a5a167b5fe873d33c9be8aec831a"
+    },
+    {
+      "filename": "KLONO_EP01_Insert_L_RejectionAfterBinding.png",
+      "sha256": "d904a11569c52ff1784e143b1bfdeead41bae4f477fd213689bfee2061fed88a"
+    },
+    {
+      "filename": "KLONO_EP01_Insert_M_FirstRejection_Escape.png",
+      "sha256": "cc3eb50eff034515642e4c4d4d8d485a89fd7b790d05e6923f8cc73260fa445f"
+    },
+    {
+      "filename": "KLONO_EP01_Insert_N_Exhaustion_Collapse.png",
+      "sha256": "6a66a8fa7c338db7bbf86eeaafbfd3926d0cb3075d790cbfd9918e412b5a8feb"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "V05-01",
+      "relative_start_seconds": 0.0,
+      "relative_end_seconds": 3.5,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 382.8,
+      "estimated_absolute_end_seconds": 386.3,
+      "key_poses": [
+        {
+          "key_pose": "I01",
+          "asset": "KLONO_EP01_Insert_I_ElementDissolution.png"
+        },
+        {
+          "key_pose": "I02",
+          "asset": "KLONO_EP01_Insert_I_ElementDissolution.png"
+        }
+      ],
+      "visual": "MCU tangan dan wajah polos, rekahan kondensat menyala",
+      "audio_cue": "shimmer",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-02",
+      "relative_start_seconds": 3.5,
+      "relative_end_seconds": 7.0,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 386.3,
+      "estimated_absolute_end_seconds": 389.8,
+      "key_poses": [
+        {
+          "key_pose": "I02",
+          "asset": "KLONO_EP01_Insert_I_ElementDissolution.png"
+        },
+        {
+          "key_pose": "I03",
+          "asset": "KLONO_EP01_Insert_I_ElementDissolution.png"
+        }
+      ],
+      "visual": "over shoulder/medium; aperture membuka dan kondensat terurai",
+      "audio_cue": "suction",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-03",
+      "relative_start_seconds": 7.0,
+      "relative_end_seconds": 10.5,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 389.8,
+      "estimated_absolute_end_seconds": 393.3,
+      "key_poses": [
+        {
+          "key_pose": "I03",
+          "asset": "KLONO_EP01_Insert_I_ElementDissolution.png"
+        },
+        {
+          "key_pose": "I04",
+          "asset": "KLONO_EP01_Insert_I_ElementDissolution.png"
+        }
+      ],
+      "visual": "hold; partikel tersedot, tangan kosong",
+      "audio_cue": "suction tapers",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-04",
+      "relative_start_seconds": 10.5,
+      "relative_end_seconds": 14.0,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 393.3,
+      "estimated_absolute_end_seconds": 396.8,
+      "key_poses": [
+        {
+          "key_pose": "M01",
+          "asset": "KLONO_EP01_Insert_M_FirstRejection_Escape.png"
+        }
+      ],
+      "visual": "low-angle CU portal; hanya sedikit ujung mahkota; Arga tersentak lalu mundur",
+      "audio_cue": "tawa raksasa jauh 1–2s",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-05",
+      "relative_start_seconds": 14.0,
+      "relative_end_seconds": 17.5,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 396.8,
+      "estimated_absolute_end_seconds": 400.3,
+      "key_poses": [
+        {
+          "key_pose": "M01",
+          "asset": "KLONO_EP01_Insert_M_FirstRejection_Escape.png"
+        },
+        {
+          "key_pose": "M02",
+          "asset": "KLONO_EP01_Insert_M_FirstRejection_Escape.png"
+        }
+      ],
+      "visual": "MC; bahu kaku, geleng kali pertama, melihat jalan keluar",
+      "audio_cue": "\"Enggak... bukan itu!\"",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-06",
+      "relative_start_seconds": 17.5,
+      "relative_end_seconds": 21.0,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 400.3,
+      "estimated_absolute_end_seconds": 403.8,
+      "key_poses": [
+        {
+          "key_pose": "M02",
+          "asset": "KLONO_EP01_Insert_M_FirstRejection_Escape.png"
+        }
+      ],
+      "visual": "pivot-and-run screen-left; wide tracking stabil",
+      "audio_cue": "\"Jangan yang itu!\"",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-07",
+      "relative_start_seconds": 21.0,
+      "relative_end_seconds": 24.5,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 403.8,
+      "estimated_absolute_end_seconds": 407.3,
+      "key_poses": [
+        {
+          "key_pose": "M02",
+          "asset": "KLONO_EP01_Insert_M_FirstRejection_Escape.png"
+        },
+        {
+          "key_pose": "M03",
+          "asset": "KLONO_EP01_Insert_M_FirstRejection_Escape.png"
+        }
+      ],
+      "visual": "wide side-tracking; full body Arga berlari, lihat ke belakang",
+      "audio_cue": "footsteps, breath",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-08",
+      "relative_start_seconds": 24.5,
+      "relative_end_seconds": 28.0,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 407.3,
+      "estimated_absolute_end_seconds": 410.8,
+      "key_poses": [
+        {
+          "key_pose": "M03",
+          "asset": "KLONO_EP01_Insert_M_FirstRejection_Escape.png"
+        }
+      ],
+      "visual": "mask keluar utuh; mengikuti dari belakang; jaga screen direction",
+      "audio_cue": "low whoosh",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-09",
+      "relative_start_seconds": 28.0,
+      "relative_end_seconds": 31.5,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 410.8,
+      "estimated_absolute_end_seconds": 414.3,
+      "key_poses": [
+        {
+          "key_pose": "M03",
+          "asset": "KLONO_EP01_Insert_M_FirstRejection_Escape.png"
+        },
+        {
+          "key_pose": "M04",
+          "asset": "KLONO_EP01_Insert_M_FirstRejection_Escape.png"
+        }
+      ],
+      "visual": "langkah tersendat; Arga terhuyung, berbalik menghadap topeng",
+      "audio_cue": "\"Aku enggak mau!\"",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-10",
+      "relative_start_seconds": 31.5,
+      "relative_end_seconds": 35.0,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 414.3,
+      "estimated_absolute_end_seconds": 417.8,
+      "key_poses": [
+        {
+          "key_pose": "M04",
+          "asset": "KLONO_EP01_Insert_M_FirstRejection_Escape.png"
+        },
+        {
+          "key_pose": "J03",
+          "asset": "KLONO_EP01_Insert_J_ForcedMaskBinding.png"
+        }
+      ],
+      "visual": "wide/medium; kaki menapak, badan dan kepala tarik menjauh",
+      "audio_cue": "strain",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-11",
+      "relative_start_seconds": 35.0,
+      "relative_end_seconds": 38.5,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 417.8,
+      "estimated_absolute_end_seconds": 421.3,
+      "key_poses": [
+        {
+          "key_pose": "K01",
+          "asset": "KLONO_EP01_Insert_K01_FaceOff_Closeup.png"
+        },
+        {
+          "key_pose": "K02",
+          "asset": "KLONO_EP01_Insert_K02_PreContactAlignment.png"
+        }
+      ],
+      "visual": "close-up face-off, topeng berputar hingga rongga menghadap Arga",
+      "audio_cue": "\"Jangan...!\"",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-12",
+      "relative_start_seconds": 38.5,
+      "relative_end_seconds": 42.0,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 421.3,
+      "estimated_absolute_end_seconds": 424.8,
+      "key_poses": [
+        {
+          "key_pose": "K02",
+          "asset": "KLONO_EP01_Insert_K02_PreContactAlignment.png"
+        },
+        {
+          "key_pose": "J04",
+          "asset": "KLONO_EP01_Insert_J_ForcedMaskBinding.png"
+        }
+      ],
+      "visual": "controlled seating, topeng kaku menempel sempurna, portal tutup",
+      "audio_cue": "one wood contact; sudden hush",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-13",
+      "relative_start_seconds": 42.0,
+      "relative_end_seconds": 45.5,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 424.8,
+      "estimated_absolute_end_seconds": 428.3,
+      "key_poses": [
+        {
+          "key_pose": "L01",
+          "asset": "KLONO_EP01_Insert_L_RejectionAfterBinding.png"
+        },
+        {
+          "key_pose": "L02",
+          "asset": "KLONO_EP01_Insert_L_RejectionAfterBinding.png"
+        }
+      ],
+      "visual": "MCU, recoil, kedua tangan refleks mencengkeram",
+      "audio_cue": "breath catches",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-14",
+      "relative_start_seconds": 45.5,
+      "relative_end_seconds": 49.0,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 428.3,
+      "estimated_absolute_end_seconds": 431.8,
+      "key_poses": [
+        {
+          "key_pose": "L02",
+          "asset": "KLONO_EP01_Insert_L_RejectionAfterBinding.png"
+        },
+        {
+          "key_pose": "L03",
+          "asset": "KLONO_EP01_Insert_L_RejectionAfterBinding.png"
+        }
+      ],
+      "visual": "medium, penolakan fisik, beberapa usaha tarik tidak berhasil",
+      "audio_cue": "\"Lepas! Ayo... lepas!\"",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-15",
+      "relative_start_seconds": 49.0,
+      "relative_end_seconds": 52.5,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 431.8,
+      "estimated_absolute_end_seconds": 435.3,
+      "key_poses": [
+        {
+          "key_pose": "N01",
+          "asset": "KLONO_EP01_Insert_N_Exhaustion_Collapse.png"
+        },
+        {
+          "key_pose": "N02",
+          "asset": "KLONO_EP01_Insert_N_Exhaustion_Collapse.png"
+        }
+      ],
+      "visual": "montage upaya merusak abstrak; hasil tetap utuh, tidak ada prosedur berbahaya; sweat hairline/neck",
+      "audio_cue": "frantic, \"Aku bukan Klono!\"",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-16",
+      "relative_start_seconds": 52.5,
+      "relative_end_seconds": 56.0,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 435.3,
+      "estimated_absolute_end_seconds": 438.8,
+      "key_poses": [
+        {
+          "key_pose": "N02",
+          "asset": "KLONO_EP01_Insert_N_Exhaustion_Collapse.png"
+        },
+        {
+          "key_pose": "N03",
+          "asset": "KLONO_EP01_Insert_N_Exhaustion_Collapse.png"
+        }
+      ],
+      "visual": "low medium: berlutut, baju lembap, usaha melemah, tangan gemetar",
+      "audio_cue": "heavy breath",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-17",
+      "relative_start_seconds": 56.0,
+      "relative_end_seconds": 59.5,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 438.8,
+      "estimated_absolute_end_seconds": 442.3,
+      "key_poses": [
+        {
+          "key_pose": "N03",
+          "asset": "KLONO_EP01_Insert_N_Exhaustion_Collapse.png"
+        }
+      ],
+      "visual": "wide low angle; kepala turun, tangan tak bertenaga, jatuh perlahan",
+      "audio_cue": "\"Aku... bukan... dia.\"",
+      "status": "editorial plan, not timed to recorded speech"
+    },
+    {
+      "shot_id": "V05-18",
+      "relative_start_seconds": 59.5,
+      "relative_end_seconds": 63.0,
+      "duration_seconds": 3.5,
+      "estimated_absolute_start_seconds": 442.3,
+      "estimated_absolute_end_seconds": 445.8,
+      "key_poses": [
+        {
+          "key_pose": "N04",
+          "asset": "KLONO_EP01_Insert_N_Exhaustion_Collapse.png"
+        }
+      ],
+      "visual": "wide locked: Arga unconscious, topeng masih tepat di wajah; cut black; stop story",
+      "audio_cue": "ambient wind then silence",
+      "status": "editorial plan, not timed to recorded speech"
+    }
+  ],
+  "episode_02_status": "proposed reordering; old Warisan Merah deferred; no global timeline renumbering",
+  "render_gate": [
+    "approve shot timing",
+    "verify VO alignment",
+    "lock mask asset and correct floating hair/scale",
+    "generate HD individual keyframes",
+    "generate isolated SFX and regenerate climax VO"
+  ]
+}

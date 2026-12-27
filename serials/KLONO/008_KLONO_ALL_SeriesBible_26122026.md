@@ -20,3 +20,6 @@ Format 16:9; episode 60 detik kecuali KLONO EP1 120 detik. Setiap episode dimula
 
 ## Batas informasi dan crossover
 Arga 16 pada EP1, 20 pada EP10. Jangan sebut identitas mentor sampai disetujui; tindakan berbahaya pada T0 bukan pembenaran.
+
+## Arah pengembangan extended terbaru (27 Desember 2026 · V05)
+Kreator mengarahkan EP01 berakhir pada Arga pingsan setelah penolakan dan penyatuan paksa; EP02 **Topeng yang Tak Bisa Dilepas** mengikuti usaha pelepasan pada hari H dan H+1, mentor lalu ahli tanpa solusi. Lihat [Rejection Arc V05](../../production/KLONO_EP01/revision_27122026/extended/rejection_arc/README.md). Tabel episode baseline di atas tetap arsip rencana awal. Warisan Merah ditunda, belum diberi nomor pengganti; tidak mengubah EVT atau episode lain sampai review timeline. Jangan menganggap semua topeng permanen atau Klono = jahat.
