@@ -18,3 +18,6 @@ Baca `production/KLONO_EP01/revision_27122026/extended/rejection_arc/README.md` 
 
 ## Cultural ground truth · Klono
 Wajib baca `docs/055_TMU_KLONO_CulturalGroundTruth_27122026.md` sebelum menulis atau mengubah Klono. Kategori Antagonis #027 = fungsi lakon, bukan kejahatan otomatis; sifat literal katalog tetap pemberani, teguh pendirian, sombong. Pisahkan sumber Malangan dari varian Reog/Cirebon/Yogyakarta/Surakarta dan mekanisme fiksi. Jangan mengimpor Pecut Samandiman, Bantarangin, atau Singo Barong sebagai canon Arga tanpa keputusan kreator.
+
+## Psychological character bible · Klono
+Baca `docs/056_KLONO_CHAR003_PsychologicalCharacterBible_27122026.md` dengan 055 sebagai guardrail adaptasi. Pertahankan autonomy, rasa malu vs rasa bersalah, reaktansi dan self-discrepancy sebagai lensa penulisan, bukan diagnosis. EP01 berhenti pingsan; EP02 gagal melepas. Jangan memperlakukan proses psikologi sebagai tahap pasti atau binding sebagai hukuman yang layak.

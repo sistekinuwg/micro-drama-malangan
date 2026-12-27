@@ -1,0 +1,87 @@
+{
+  "id": "PSY-KLO-CHAR003",
+  "version": "1.0",
+  "date": "2026-12-27",
+  "status": "creative psychological character bible; not clinical diagnosis or new canon",
+  "character": "CHAR-003",
+  "mask": "MASK-027",
+  "age_ep01": 16,
+  "source_traits": [
+    "Pemberani",
+    "teguh pendirian",
+    "sombong"
+  ],
+  "cultural_ground_truth": "db/klono_cultural_ground_truth.json",
+  "document": "docs/056_KLONO_CHAR003_PsychologicalCharacterBible_27122026.md",
+  "motivations": [
+    "protect family",
+    "be reliable"
+  ],
+  "fears": [
+    "helplessness",
+    "loss of agency",
+    "unwanted identity"
+  ],
+  "self_discrepancy": {
+    "ideal": "kind just heroic protector",
+    "actual": "brave and caring but sometimes dominant, proud, impulsive",
+    "ought": "must protect Nara and Ibu; must never appear weak"
+  },
+  "frameworks": [
+    {
+      "id": "SELF-DISCREPANCY",
+      "source": "https://doi.org/10.1037/0033-295X.94.3.319",
+      "application": "identity conflict"
+    },
+    {
+      "id": "COGNITIVE-DISSONANCE",
+      "application": "conflict between moral self-image and conduct"
+    },
+    {
+      "id": "REACTANCE",
+      "source": "https://doi.org/10.1027/2151-2604/a000222",
+      "application": "resisting loss of agency"
+    },
+    {
+      "id": "GUILT-SHAME",
+      "source": "https://doi.org/10.1146/annurev.psych.56.091103.070145",
+      "application": "action accountability vs global shame"
+    },
+    {
+      "id": "ADOLESCENT-IDENTITY",
+      "source": "https://doi.org/10.1111/jora.12678",
+      "application": "identity exploration in relationships"
+    }
+  ],
+  "episode_locks": {
+    "EP01": "crown glimpse, flee, forced binding, removal/destruction attempts, sweat, fictional collapse; CUT BLACK",
+    "EP02": "day H and H+1 attempts, mentor then expert; no solution or acceptance"
+  },
+  "long_arc_proposal": [
+    "denial",
+    "resistance",
+    "possible social withdrawal",
+    "identity exploration",
+    "self awareness",
+    "temptation",
+    "accountability",
+    "integration",
+    "self mastery"
+  ],
+  "guardrails": [
+    "No diagnosis or fixed clinical stages",
+    "Antagonist is role not moral destiny",
+    "Forced binding is not deserved punishment",
+    "No unsafe procedural depiction or injury",
+    "Mask expression rigid; acting through posture and breath",
+    "No new powers, global phase rules, guaranteed removal, or acceptance in EP01/02",
+    "Preserve V05, original audio/assets, timeline, catalogue traits and IDs"
+  ],
+  "relationship_roles": {
+    "Nara": "autonomy and kindness",
+    "Ibu": "emotional safety and accountability",
+    "CHAR-008": "mentor without coercion",
+    "expert": "fictional noninvasive inquiry, no solution",
+    "community": "varied social perceptions"
+  }
+}

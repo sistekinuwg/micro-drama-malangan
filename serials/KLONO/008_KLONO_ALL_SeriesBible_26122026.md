@@ -26,3 +26,6 @@ Kreator mengarahkan EP01 berakhir pada Arga pingsan setelah penolakan dan penyat
 
 ## Cultural ground truth Klono (055)
 Lihat [055](../../docs/055_TMU_KLONO_CulturalGroundTruth_27122026.md). Arga bukan ditakdirkan jahat karena #027. Konflik ialah keberanian dan keteguhan pendirian versus kesombongan dan dominasi; penolakan V05 adalah persepsi Arga. Arah arc jangka panjang (usulan): belajar memahami nilai budaya dan mengelola kekuatan sebagai tanggung jawab; bukan penerimaan pada EP01/02, bukan pemberian pusaka Reog otomatis.
+
+## Psychological character bible (056)
+[Lihat 056](../../docs/056_KLONO_CHAR003_PsychologicalCharacterBible_27122026.md). Arga menolak topeng karena konflik citra diri, rasa malu dan kehilangan kebebasan. Arc usulan: denial, resistance, exploration, accountability, integration, self-mastery; nonlinear dan bukan diagnosis. EP01/02 tetap pada V05; tidak ada penerimaan dini atau solusi pelepasan.

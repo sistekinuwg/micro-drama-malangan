@@ -52,3 +52,6 @@ Template dan data budaya bersumber dari file pengguna; © masing-masing pemegang
 
 ### Ground truth budaya Klono · 27 Desember 2026
 - [055 — Klono cultural ground truth](docs/055_TMU_KLONO_CulturalGroundTruth_27122026.md) · [JSON](db/klono_cultural_ground_truth.json). Katalog Malangan adalah sumber utama; Reog, Cirebon, Yogyakarta dan Surakarta pembanding. Antagonis adalah peran lakon, bukan nasib moral Arga. V05 tetap berlaku.
+
+### Psychological Character Bible · KLONO
+- [056 — Psychological Character Bible Arga](docs/056_KLONO_CHAR003_PsychologicalCharacterBible_27122026.md) · [JSON](db/klono_psychological_character_bible.json). Interpretasi naratif, bukan diagnosis atau perubahan canon. V05, 055, aset, dan VO tetap.

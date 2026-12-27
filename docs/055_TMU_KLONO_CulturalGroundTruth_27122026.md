@@ -31,3 +31,6 @@ Rujukan kreator: Wikipedia Klono Sewandono, unggahan Instagram/Facebook, Kompas 
 
 ## 4. Status
 Ground truth budaya diperbarui berdasarkan input kreator dan sumber di atas. Tidak mengubah nomor katalog, route evolusi, timeline global, ID tokoh, video/audio, naskah V05 atau urutan episode. Perubahan plot, pusaka, crossover, asal-usul portal baru memerlukan keputusan kreator. Lihat [V05](../production/KLONO_EP01/revision_27122026/extended/rejection_arc/README.md).
+
+## Companion psychological interpretation
+[Lihat 056 — Psychological Character Bible](056_KLONO_CHAR003_PsychologicalCharacterBible_27122026.md). Bukan ground truth budaya tambahan, diagnosis, atau perubahan data katalog; pisahkan tiga lapisan: sumber budaya, mekanisme fiksi, interpretasi psikologi naratif.
