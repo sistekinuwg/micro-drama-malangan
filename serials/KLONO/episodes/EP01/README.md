@@ -1,5 +1,5 @@
 # KLONO-EP01 — Aku Bukan Orang Jahat
-**Status:** revisi V05; audio/HD lock belum selesai.
+**Status:** revisi V05; VO aktual dikonfirmasi kreator, sinkronisasi/HD lock belum selesai.
 
 Kembali: [Daftar episode](../../README.md) · [Series bible](../../008_KLONO_ALL_SeriesBible_26122026.md).
 
@@ -16,8 +16,10 @@ Kembali: [Daftar episode](../../README.md) · [Series bible](../../008_KLONO_ALL
 ## Audio
 - [Audio draft pilot Sound](../../../../production/KLONO_EP01/revision_27122026/voiceover) — 4/13; historis.
 - [Gemini API](../../../../production/KLONO_EP01/revision_27122026/gemini_api) — integrasi; belum menghasilkan audio.
-- [MP3 pengguna asli](../../../../production/KLONO_EP01/revision_27122026/extended/audio/arga_klono_vo_sfx_full.mp3) — asli V02; belum direvisi V05.
+- [MP3 pengguna asli](../../../../production/KLONO_EP01/revision_27122026/extended/audio/arga_klono_vo_sfx_full.mp3) — VO aktual EP01 dikonfirmasi kreator; asli V02; belum sinkron V05.
 - [Timeline audio pilot](../../../../production/KLONO_EP01/revision_27122026/voiceover/KLONO_EP01_TIMELINE_120s.json) — baseline.
+
+- [064 — Konfirmasi sumber VO aktual](audio/064_KLONO_EP01_VOActualConfirmation_27122026_1718.md) — integritas byte terverifikasi; QA ujaran belum selesai.
 
 ## Storyboard
 - [Storyboard pilot](../../../../production/KLONO_EP01/revision_27122026/036_KLONO_EP01_StoryboardCinematic_27122026.md) — baseline.
