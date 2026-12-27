@@ -18,3 +18,6 @@ print('PASS: 76 masks, 6 categories, 3 routes, 10 Klono scripts, all source hash
 
 from validate_story_directory import validate as validate_story_directory
 validate_story_directory()
+
+from validate_visual_revisions import validate as validate_visual_revisions
+validate_visual_revisions()

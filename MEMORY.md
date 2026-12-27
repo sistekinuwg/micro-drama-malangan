@@ -24,3 +24,8 @@
 - 27 Desember 2026 — 056 psychological bible CHAR-003: self-discrepancy, disonansi moral, reaktansi kehilangan kebebasan, shame/guilt dan perkembangan identitas remaja. Long-term arc usulan, tidak mengubah V05/055 atau canon. JSON `db/klono_psychological_character_bible.json`.
 
 - 27 Desember 2026 — layout 057: 5 serial / 34 folder episode, indeks dan registry rute. Output baru berdasarkan cerita/episode; baseline dan aset asli tetap di path historis. EP01/EP02 Klono ikuti arah V05, bukan status dashboard baseline.
+
+## Canon System dan filosofi wajah (058)
+System menentukan hasil akhir usaha dan rapalan pengharapan; manusia bukan pencipta dirinya sendiri. Wajah utuh dewasa hasil perkembangan yang ditetapkan System, bukan hadiah topeng semata. Anak/remaja pre-mask mata dan mulut stickman; karakter dewasa normal fitur wajah utuh yang dipengaruhi template. Arah kreator 058 mengungguli versi lama yang konflik. Jangan mengarang mekanisme, rapalan, atau keputusan System. Baca `docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md` serta `serials/KLONO/characters/059_KLONO_ALL_CharacterSheetRevisi_27122026_1337.md` sebelum menulis/menghasilkan aset; pertahankan state, timeline, katalog, dan aset historis.
+
+Di dalam universe, para pemuka dan ahli juga menyebut System sebagai “Sing Kuwoso” atau “Maha Kuasa”. Sebutan ini adalah istilah in-world yang ditetapkan kreator; bukan konfirmasi identitas, hakikat, asal-usul System, atau klaim teologis tentang dunia nyata.

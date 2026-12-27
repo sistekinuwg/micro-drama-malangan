@@ -4,7 +4,7 @@ Version 1.0 draft — baseline produksi, perubahan substantif perlu persetujuan 
 - **CAN-001** — Raka tetap MASK-003; alarm TR-01 bukan transformasi.
 - **CAN-002** — Arga adalah CHAR-003.
 - **CAN-003** — Satu timeline, T0 Batch Raka.
-- **CAN-004** — Wajah polos tanpa fitur; gaya storybook anime.
+- **CAN-004** — Revisi 058: pre-mask wajah minimal stickman; dewasa normal wajah utuh dipengaruhi template dan proses perbaikan diri; gaya storybook anime. Blank face lama historis.
 - **CAN-005** — Golongan/warna budaya bukan ukuran moral.
 - **CAN-006** — Arsip dan aset asli immutable.
 
@@ -25,3 +25,11 @@ Lihat db/canon_registry.json untuk ingest agent. Jangan memperlakukan proposal s
 
 ## Ground truth budaya Klono (055)
 - MASK-027 tetap identitas katalog Malangan; antagonis adalah fungsi lakon, bukan moral absolut. Arga/mentor adalah host fiksi; Reog dan tradisi lain merupakan konteks pembanding, tidak mengubah katalog, numbering, timeline, fase atau rute. Lihat [055](docs/055_TMU_KLONO_CulturalGroundTruth_27122026.md). Pusaka Pecut Samandiman dan kisah Bantarangin bukan canon Arga tanpa keputusan kreator.
+
+## Ketetapan kreator 058
+- **CAN-007** — System otoritas penentu hasil akhir usaha dan rapalan pengharapan. Manusia bukan pencipta dirinya sendiri.
+- **CAN-008** — Wajah dewasa hasil pembentukan karakter topeng dan perjuangan memahami/memperbaiki diri, dengan hasil akhir ditentukan System.
+- **CAN-009** — Ibu Arga CHAR-007 adalah arketipe Dewi; nomor spesifik belum dikunci. MASK-019 rekomendasi saja.
+Lihat [058](docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md) dan [059](serials/KLONO/characters/059_KLONO_ALL_CharacterSheetRevisi_27122026_1337.md). Identitas System, mekanisme rapalan, transisi wajah, dan teks rapalan aktual tidak dikunci.
+
+- **CAN-010** — Di dalam universe, para pemuka dan ahli juga menyebut System sebagai “Sing Kuwoso” atau “Maha Kuasa”. Sebutan ini adalah istilah in-world yang ditetapkan kreator; bukan konfirmasi identitas, hakikat, asal-usul System, atau klaim teologis tentang dunia nyata.

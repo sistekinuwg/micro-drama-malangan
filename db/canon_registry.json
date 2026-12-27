@@ -1,5 +1,5 @@
 {
-  "version": "1.0-draft",
+  "version": "1.1-creator-system-update",
   "source_precedence": [
     "references/katalog76karaktertopengmalangan.pdf",
     "docs/002_TMU_ALL_SourceAudit_26122026.md",
@@ -41,7 +41,7 @@
     },
     {
       "id": "CAN-004",
-      "rule": "Wajah polos tanpa fitur; gaya storybook anime."
+      "rule": "Pre-mask mata dan mulut minimal stickman; dewasa normal wajah utuh dipengaruhi template dan perjuangan; style storybook anime (058)."
     },
     {
       "id": "CAN-005",
@@ -50,6 +50,26 @@
     {
       "id": "CAN-006",
       "rule": "Arsip dan aset asli immutable."
+    },
+    {
+      "id": "CAN-007",
+      "rule": "System menentukan hasil akhir atas usaha dan rapalan pengharapan; manusia bukan pencipta dirinya sendiri.",
+      "source": "docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md"
+    },
+    {
+      "id": "CAN-008",
+      "rule": "Wajah dewasa dibentuk karakter topeng serta proses memahami, mengendalikan, dan memperbaiki diri; hasil ditetapkan System.",
+      "source": "docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md"
+    },
+    {
+      "id": "CAN-009",
+      "rule": "CHAR-007 arketipe Dewi; nomor spesifik TBD; MASK-019 rekomendasi bukan canon.",
+      "source": "docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md"
+    },
+    {
+      "id": "CAN-010",
+      "rule": "Di dalam universe, para pemuka dan ahli juga menyebut System sebagai “Sing Kuwoso” atau “Maha Kuasa”. Sebutan ini adalah istilah in-world yang ditetapkan kreator; bukan konfirmasi identitas, hakikat, asal-usul System, atau klaim teologis tentang dunia nyata.",
+      "source": "docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md"
     }
   ],
   "open_questions": [
@@ -58,7 +78,11 @@
     "Identitas sekunder Raka",
     "Tanggal kalender dunia",
     "Perizinan distribusi referensi dan aset",
-    "Konfirmasi character sheets baru"
+    "Konfirmasi character sheets baru",
+    "Hakikat/asal-usul System; relasi dengan Sang Penilai",
+    "Mekanisme penilaian rapalan dan teks rapalan aktual",
+    "Mekanisme/timing transisi topeng ke wajah utuh dan pengecualian",
+    "Nomor template spesifik Ibu Arga"
   ],
   "serial_ids": [
     "RUPA",
@@ -66,5 +90,19 @@
     "SEK",
     "BAP",
     "PER"
-  ]
+  ],
+  "fictional_creator_updates": [
+    "docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md"
+  ],
+  "system_epithets": {
+    "aliases": [
+      "Sing Kuwoso",
+      "Maha Kuasa"
+    ],
+    "used_by": [
+      "pemuka",
+      "ahli"
+    ],
+    "identity": "unconfirmed"
+  }
 }

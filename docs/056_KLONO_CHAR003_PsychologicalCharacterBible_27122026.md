@@ -76,3 +76,6 @@ A mask represents potential character tendencies in TMU fiction, not a diagnosis
 - Cultural basis: [055](055_TMU_KLONO_CulturalGroundTruth_27122026.md), catalogue #027 and V05 [rejection arc](../production/KLONO_EP01/revision_27122026/extended/rejection_arc/README.md). No reproduction of original study text.
 
 **Core dramatic question:** Arga initially wants to remove the mask; over time he may learn that character and moral choice are not fixed by a mask. This is a potential arc, not an already completed ending.
+
+## Guardrail 058
+Autonomy/reactance adalah pengalaman psikologis Arga, bukan klaim bahwa manusia dapat menentukan outcome sendiri. System menentukan hasil akhir usaha dan rapalan pengharapan. EP01/02 tetap V05. [058](058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md).

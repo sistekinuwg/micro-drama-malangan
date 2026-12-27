@@ -56,3 +56,8 @@ Template dan data budaya bersumber dari file pengguna; © masing-masing pemegang
 
 ### Psychological Character Bible · KLONO
 - [056 — Psychological Character Bible Arga](docs/056_KLONO_CHAR003_PsychologicalCharacterBible_27122026.md) · [JSON](db/klono_psychological_character_bible.json). Interpretasi naratif, bukan diagnosis atau perubahan canon. V05, 055, aset, dan VO tetap.
+
+## Ketetapan kreator terbaru (27 Desember 2026)
+- [058 — System, usaha, rapalan pengharapan, filosofi wajah](docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md)
+- [059 — Character sheets Arga, Nara, Ibu](serials/KLONO/characters/059_KLONO_ALL_CharacterSheetRevisi_27122026_1337.md)
+- [Registry visual](db/character_visual_revisions.json) · [Canon registry](db/canon_registry.json).

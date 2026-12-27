@@ -3,7 +3,7 @@
 **Status:** sumber lama terkunci di archive; ekspansi ini baseline usulan produksi, tidak mengklaim persetujuan final atas tambahan lore.
 
 ## Premis dan tema
-Setiap anak lahir berwajah sosial putih polos tanpa fitur. Menjelang remaja, institusi Balai Penempaan merekam tindakan dan latihan melalui Sang Penilai. Akhir Batch mempertemukan jejak tindakan dengan 76 template topeng. Orang dewasa bertemplate sama dapat mewariskan ilmu atau artefak. Raka yang dianggap gagal tiba-tiba menjadi Panji #03 setelah menyelamatkan anak; anomali jalur #22/#33 mengungkap keterbatasan sistem, bukan perubahan langsung dari #03 ke #33. Arga, pemilik Klono #27, pernah menolong keluarga tetapi membiarkan amarahnya mengendalikan keputusan.
+Setiap anak sebelum pembentukan wajah tampil dengan fitur minimal stickman (mata titik dan mulut garis/kurva); desain blank historis dipertahankan sebagai arsip. System menentukan hasil akhir usaha dan rapalan pengharapan; manusia bukan pencipta dirinya sendiri. Wajah utuh dewasa merepresentasikan proses Penempaan, karakter topeng, dan perjuangan perbaikan diri yang hasil akhirnya ditetapkan System. Menjelang remaja, institusi Balai Penempaan merekam tindakan dan latihan melalui Sang Penilai. Akhir Batch mempertemukan jejak tindakan dengan 76 template topeng. Orang dewasa bertemplate sama dapat mewariskan ilmu atau artefak. Raka yang dianggap gagal tiba-tiba menjadi Panji #03 setelah menyelamatkan anak; anomali jalur #22/#33 mengungkap keterbatasan sistem, bukan perubahan langsung dari #03 ke #33. Arga, pemilik Klono #27, pernah menolong keluarga tetapi membiarkan amarahnya mengendalikan keputusan.
 **Pertanyaan dramatis:** Apakah tindakan yang dapat diukur selalu menandakan kualitas moral? Tidak. Status sosial bukan nilai manusia.
 
 ## Dunia dan institusi fiksi
@@ -26,3 +26,8 @@ Katalog PDF mengikat nomor, anatomi, golongan, makna warna, dan tiga relasi pera
 
 ## Ground truth budaya Klono (055)
 Rujuk [055 — Cultural ground truth](055_TMU_KLONO_CulturalGroundTruth_27122026.md). MASK-027 tetap pemberani, teguh pendirian, sombong; kategori antagonis adalah fungsi lakon, bukan vonis moral host. Arga menolak karena takut dan prasangka terhadap dirinya; adaptasi membedakan kekuatan, tekad, karisma dan ambisi dari pilihan moral. Tradisi Reog/Cirebon/Yogyakarta/Surakarta pembanding, bukan pengganti Malangan atau canon mekanisme penempaan.
+
+## Ketetapan kreator — 058
+System menentukan hasil akhir usaha dan rapalan pengharapan; manusia bukan pencipta dirinya sendiri. Wajah utuh dewasa hasil perkembangan yang ditetapkan System, bukan hadiah topeng semata. Anak/remaja pre-mask mata dan mulut stickman; karakter dewasa normal fitur wajah utuh yang dipengaruhi template. Arah kreator 058 mengungguli versi lama yang konflik. Jangan mengarang mekanisme, rapalan, atau keputusan System. Lihat [058](058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md). Sang Penilai adalah mekanisme pencatatan bukti baseline, bukan otomatis identitas System.
+
+Di dalam universe, para pemuka dan ahli juga menyebut System sebagai “Sing Kuwoso” atau “Maha Kuasa”. Sebutan ini adalah istilah in-world yang ditetapkan kreator; bukan konfirmasi identitas, hakikat, asal-usul System, atau klaim teologis tentang dunia nyata.

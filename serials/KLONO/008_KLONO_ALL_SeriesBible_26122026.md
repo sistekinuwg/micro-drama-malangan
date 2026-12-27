@@ -29,3 +29,6 @@ Lihat [055](../../docs/055_TMU_KLONO_CulturalGroundTruth_27122026.md). Arga buka
 
 ## Psychological character bible (056)
 [Lihat 056](../../docs/056_KLONO_CHAR003_PsychologicalCharacterBible_27122026.md). Arga menolak topeng karena konflik citra diri, rasa malu dan kehilangan kebebasan. Arc usulan: denial, resistance, exploration, accountability, integration, self-mastery; nonlinear dan bukan diagnosis. EP01/02 tetap pada V05; tidak ada penerimaan dini atau solusi pelepasan.
+
+## Ketetapan kreator 058–059
+System menentukan hasil akhir usaha dan rapalan pengharapan; manusia bukan pencipta dirinya sendiri. Wajah utuh dewasa hasil perkembangan yang ditetapkan System, bukan hadiah topeng semata. Anak/remaja pre-mask mata dan mulut stickman; karakter dewasa normal fitur wajah utuh yang dipengaruhi template. Arah kreator 058 mengungguli versi lama yang konflik. Jangan mengarang mekanisme, rapalan, atau keputusan System. [058](../../docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md) · [059](characters/059_KLONO_ALL_CharacterSheetRevisi_27122026_1337.md).

@@ -99,6 +99,16 @@
           "label": "Data psikologi",
           "path": "db/klono_psychological_character_bible.json",
           "status": "guardrail"
+        },
+        {
+          "label": "Canon System dan filosofi wajah",
+          "path": "docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md",
+          "status": "ketetapan kreator"
+        },
+        {
+          "label": "Character sheet revisi Arga, Nara, Ibu",
+          "path": "serials/KLONO/characters/059_KLONO_ALL_CharacterSheetRevisi_27122026_1337.md",
+          "status": "referensi visual revisi"
         }
       ],
       "episodes": [
