@@ -15,3 +15,6 @@ Baca `production/KLONO_EP01/revision_27122026/extended/README.md` dan 048 checkp
 
 ## KLONO EP01–EP02 · rejection arc V05
 Baca `production/KLONO_EP01/revision_27122026/extended/rejection_arc/README.md` dan 054 terlebih dahulu untuk arah cerita terbaru. EP01 berhenti saat Arga pingsan; EP02 mengikuti usaha pelepasan hari H dan H+1 hingga mentor dan ahli gagal. Jangan lanjutkan mentor/acceptance di EP01, jangan overwrite V02 atau MP3 asli. V05 adalah rancangan 18 shot/63 s, belum sinkron VO. Jangan anggap topeng permanen, identitas tawa, nama ahli atau pengrajin sebagai canon global. Tunda Warisan Merah tanpa renumber otomatis. Jalankan validator rejection arc dan extended sebelum PR; jangan commit ZIP besar, MP4, atau API key.
+
+## Cultural ground truth · Klono
+Wajib baca `docs/055_TMU_KLONO_CulturalGroundTruth_27122026.md` sebelum menulis atau mengubah Klono. Kategori Antagonis #027 = fungsi lakon, bukan kejahatan otomatis; sifat literal katalog tetap pemberani, teguh pendirian, sombong. Pisahkan sumber Malangan dari varian Reog/Cirebon/Yogyakarta/Surakarta dan mekanisme fiksi. Jangan mengimpor Pecut Samandiman, Bantarangin, atau Singo Barong sebagai canon Arga tanpa keputusan kreator.
