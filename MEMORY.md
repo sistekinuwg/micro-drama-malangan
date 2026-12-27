@@ -40,3 +40,6 @@ Orang dewasa bertemplate wajib mengenakan topeng identitas pada acara tertentu/m
 
 ## Sanksi tanda wajah (063)
 Sanksi paling ringan atas pelanggaran kewajiban topeng dewasa: tanda khusus menyerupai tato pada wajah, berciri motif khas template topeng masing-masing; semakin banyak pelanggaran, semakin penuh tanda wajah. Jumlah/tahap, lokasi/warna, permanensi, penghapusan, mekanisme pendeteksian, sanksi lebih berat dan pengecualian belum ditetapkan. Tidak otomatis menjadi ukuran moral atau berlaku pada remaja binding. Baca `docs/063_TMU_ALL_SanksiTandaWajah_27122026_1424.md`.
+
+
+- 27 Desember 2026 — 064: kreator mengonfirmasi `arga_klono_vo_sfx_full.mp3` sebagai VO aktual EP01. Git blob dan SHA-256 identik dengan arsip extended 048; 516.049 s. Tidak ada audio baru/duplikat. V05 belum sinkron, QA ujaran dan publikasi belum disetujui. [Catatan](serials/KLONO/episodes/EP01/audio/064_KLONO_EP01_VOActualConfirmation_27122026_1718.md)
