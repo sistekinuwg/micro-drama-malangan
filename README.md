@@ -66,3 +66,5 @@ Template dan data budaya bersumber dari file pengguna; © masing-masing pemegang
 
 ## 061 — Canon lock Ibu Arga
 CHAR-007 = MASK-019 Dewi Kili Suci, keputusan kreator 27 Desember 2026. Wajah dewasa normal utuh, bukan topeng fisik. Sumber keputusan: `serials/KLONO/characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md`. Tidak mengunci nama pribadi/masa lalu/rapalan/kemampuan baru.
+
+- [062 — Aturan pakaian topeng dewasa](docs/062_TMU_ALL_AturanPemakaianTopengDewasa_27122026_1416.md) · [registry machine-readable](db/adult_mask_usage.json).

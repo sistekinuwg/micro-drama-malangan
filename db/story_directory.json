@@ -621,5 +621,12 @@
         }
       ]
     }
+  ],
+  "shared_rules": [
+    {
+      "label": "Aturan topeng dewasa",
+      "path": "docs/062_TMU_ALL_AturanPemakaianTopengDewasa_27122026_1416.md",
+      "status": "canon kreator"
+    }
   ]
 }

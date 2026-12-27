@@ -35,3 +35,5 @@ Lihat [058](docs/058_TMU_ALL_SystemPengharapanFilosofiWajah_27122026_1337.md) da
 - **CAN-010** — Di dalam universe, para pemuka dan ahli juga menyebut System sebagai “Sing Kuwoso” atau “Maha Kuasa”. Sebutan ini adalah istilah in-world yang ditetapkan kreator; bukan konfirmasi identitas, hakikat, asal-usul System, atau klaim teologis tentang dunia nyata.
 
 Keputusan host 061: [CHAR-007 / MASK-019](serials/KLONO/characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md). Nama personal, sejarah remaja, dan rapalan aktual tetap TBD.
+
+- **CAN-011** — Orang dewasa bertemplate wajib mengenakan topeng identitas pada acara tertentu/momen penting yang ditetapkan kreator, saat mengembara/bepergian lama, perjalanan >8 jam, atau masuk daerah baru/kota lain/wilayah lain (pemicu OR). Keseharian biasa wajah utuh; tepat 8 jam saja tidak memenuhi ambang. Jangan mengarang sanksi, detail wilayah/acara, durasi atau mekanisme pemakaian. Binding remaja dan P3 tetap terpisah. [062](docs/062_TMU_ALL_AturanPemakaianTopengDewasa_27122026_1416.md).

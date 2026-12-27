@@ -35,3 +35,6 @@ System menentukan hasil akhir usaha dan rapalan pengharapan; manusia bukan penci
 
 ## Dewi Kili Suci (060; riset)
 [Ground truth, lakon dan konsep visual](../../docs/060_TMU_MASK019_DewiKiliSuciGroundTruth_27122026_1352.md). Ibu CHAR-007 arketipe Dewi; MASK-019 resmi dikunci melalui [061](characters/061_KLONO_CHAR007_DewiKiliSuciCanonLock_27122026_1406.md).
+
+## Aturan topeng dewasa (062)
+Orang dewasa bertemplate wajib mengenakan topeng identitas pada acara tertentu/momen penting yang ditetapkan kreator, saat mengembara/bepergian lama, perjalanan >8 jam, atau masuk daerah baru/kota lain/wilayah lain (pemicu OR). Keseharian biasa wajah utuh; tepat 8 jam saja tidak memenuhi ambang. Jangan mengarang sanksi, detail wilayah/acara, durasi atau mekanisme pemakaian. Binding remaja dan P3 tetap terpisah. Baca `docs/062_TMU_ALL_AturanPemakaianTopengDewasa_27122026_1416.md`.

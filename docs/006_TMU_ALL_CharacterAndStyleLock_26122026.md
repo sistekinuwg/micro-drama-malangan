@@ -23,3 +23,6 @@ Cinematic storybook anime: garis tinta halus, low shadow, lembut, latar lukis Ma
 
 ## Visual lock 058–059
 System menentukan hasil akhir usaha dan rapalan pengharapan; manusia bukan pencipta dirinya sendiri. Wajah utuh dewasa hasil perkembangan yang ditetapkan System, bukan hadiah topeng semata. Anak/remaja pre-mask mata dan mulut stickman; karakter dewasa normal fitur wajah utuh yang dipengaruhi template. Arah kreator 058 mengungguli versi lama yang konflik. Jangan mengarang mekanisme, rapalan, atau keputusan System. Lihat [059](../serials/KLONO/characters/059_KLONO_ALL_CharacterSheetRevisi_27122026_1337.md). Jangan overwrite original; fase dewasa normal dan mode topeng/armor berbeda, mekanisme transisi TBD.
+
+## Aturan topeng dewasa (062)
+Orang dewasa bertemplate wajib mengenakan topeng identitas pada acara tertentu/momen penting yang ditetapkan kreator, saat mengembara/bepergian lama, perjalanan >8 jam, atau masuk daerah baru/kota lain/wilayah lain (pemicu OR). Keseharian biasa wajah utuh; tepat 8 jam saja tidak memenuhi ambang. Jangan mengarang sanksi, detail wilayah/acara, durasi atau mekanisme pemakaian. Binding remaja dan P3 tetap terpisah. Baca `docs/062_TMU_ALL_AturanPemakaianTopengDewasa_27122026_1416.md`.

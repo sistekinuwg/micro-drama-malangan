@@ -1,0 +1,32 @@
+{
+  "canon_id": "CAN-011",
+  "source": "docs/062_TMU_ALL_AturanPemakaianTopengDewasa_27122026_1416.md",
+  "scope": "adult_host_with_template",
+  "normal_mode": "human_face",
+  "required_mode": "mask",
+  "trigger_logic": "OR",
+  "triggers": {
+    "wandering_or_long_journey": true,
+    "travel_duration_hours": {
+      "operator": ">",
+      "threshold": 8
+    },
+    "enter_new_area_or_other_city_or_territory": true,
+    "creator_defined_occasion_or_important_moment": true
+  },
+  "unknown_mode": "hold",
+  "open_details": [
+    "event list",
+    "territory boundaries",
+    "duration measurement",
+    "donning and removal",
+    "exceptions and enforcement"
+  ],
+  "does_not_modify": [
+    "pre-mask stickman",
+    "forced adolescent binding",
+    "P3 armor",
+    "source catalogue",
+    "V05 storyline"
+  ]
+}
