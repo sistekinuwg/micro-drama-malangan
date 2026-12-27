@@ -1,0 +1,145 @@
+{
+  "version": "048",
+  "date": "2026-12-27",
+  "status": "director_lock_v02_review_pending",
+  "base_commit": "4c0dd5e56cec5c623ec8de118113d921cd66b2c4",
+  "source": "user-provided MP3 and generated storyboard refs; no new audio generated",
+  "baseline_preserved": true,
+  "audio_master": "audio/arga_klono_vo_sfx_full.mp3",
+  "audio_seconds": 516.04898,
+  "audio_sha256": "3d9b40cf2d52e2502f61d88dd353c80def1c1efb4851cad0dec1b7342088ed70",
+  "current_shot_manifest": "KLONO_EP01_DirectorLock_ShotManifest_v02.json",
+  "shots": 144,
+  "panels": 72,
+  "render_groups": 83,
+  "continuation_markers": 61,
+  "timing_unchanged": true,
+  "review_gates": [
+    "Verify actual spoken cue times via listening or timestamped ASR; waveform estimates are not verified transcript",
+    "D crowd cameo and family staging canon review",
+    "Approve 16:9 keyframes and render silent I2V clips; none produced yet",
+    "Review rights for publication"
+  ],
+  "files": [
+    {
+      "path": "045_KLONO_EP01_ExtendedStoryboard_TTS_27122026.md",
+      "sha256": "77621a7bf7441f56f60e6ed6522806fa5d8f27be248ef89f648a63e3e2491327",
+      "size_bytes": 16558
+    },
+    {
+      "path": "046_KLONO_EP01_AudioSync_Storyboard_27122026.md",
+      "sha256": "d5d4be7e5dec15c34dda66a0f7eeb8a9880213de59b8ad0bf4c718173ad60f8d",
+      "size_bytes": 83659
+    },
+    {
+      "path": "047_KLONO_EP01_DirectorLock_Videography_27122026.md",
+      "sha256": "c44cf36caca5ef590ac9dacd112db9caa1069d1cb1c54011be204718dbe91fc6",
+      "size_bytes": 300354
+    },
+    {
+      "path": "KLONO_EP01_AudioActivity.png",
+      "sha256": "a7df5d83d3714c5f685991f094dd89a26b5d79d9d3f12d8a624dedb2bf077e38",
+      "size_bytes": 774495
+    },
+    {
+      "path": "KLONO_EP01_AudioSync_ShotManifest.json",
+      "sha256": "62ae8f014ceb1d6bcd06fd67078e1646758a734eeaeafffb02564f4ec371b856",
+      "size_bytes": 169570
+    },
+    {
+      "path": "KLONO_EP01_AudioSync_Shotlist.csv",
+      "sha256": "40ea1e83866831cf25e8621ba34a4b3ad42dbab88f3692778267e5435571acb4",
+      "size_bytes": 91498
+    },
+    {
+      "path": "KLONO_EP01_AudioSync_VisualStoryboard.pdf",
+      "sha256": "3aa118ad47dd19d3df2bae397273a04313ece1353c6547fde71b85d2c95d4b81",
+      "size_bytes": 3817221
+    },
+    {
+      "path": "KLONO_EP01_DirectorLock_QC_v02.json",
+      "sha256": "e705fd320bfbef615faa2c71dff010c7ddaf0a1ec8eea15498347b7eaf1f4207",
+      "size_bytes": 1519
+    },
+    {
+      "path": "KLONO_EP01_DirectorLock_ShotManifest_v02.json",
+      "sha256": "645db644c38c022e67a9e1091cf2fdd1fe787aa84f5d107dfc8f11ceaa4b98fc",
+      "size_bytes": 646445
+    },
+    {
+      "path": "KLONO_EP01_DirectorLock_Shotlist_v02.csv",
+      "sha256": "31a10f37b6d1a2beabb39249ee96cfaed6263b76a6e313fdbc85cb8b0dd6a832",
+      "size_bytes": 412364
+    },
+    {
+      "path": "KLONO_EP01_DirectorLock_VisualStoryboard_v02.pdf",
+      "sha256": "66811e1a0a8db5e33451383ba5ebdb2f54d2aac73cf20c70251fcf3d2aae7ee8",
+      "size_bytes": 3413494
+    },
+    {
+      "path": "KLONO_EP01_Extended_ShotManifest.json",
+      "sha256": "f088257c54b956cf45104d6d621323d74b41ec991bb0761cfc5d58c10590ba10",
+      "size_bytes": 28380
+    },
+    {
+      "path": "KLONO_EP01_Extended_VO_Transcript.txt",
+      "sha256": "c85f409db49f7660700a378d5a8bd27f0332fee91cab08cce53d4f6429ba1708",
+      "size_bytes": 4149
+    },
+    {
+      "path": "KLONO_EP01_Extended_VisualQC.json",
+      "sha256": "2552444bce62b3e41ab7850d882408877db5f78a2c22ff42f1e2a209732d6048",
+      "size_bytes": 2538
+    },
+    {
+      "path": "audio/arga_klono_vo_sfx_full.mp3",
+      "sha256": "3d9b40cf2d52e2502f61d88dd353c80def1c1efb4851cad0dec1b7342088ed70",
+      "size_bytes": 12385846
+    },
+    {
+      "path": "cues_reference.tsv",
+      "sha256": "6ef331b69da03bce18116ce0543fbce24cdcb275cafddd2cc3a82ac19e451910",
+      "size_bytes": 5691
+    },
+    {
+      "path": "matrices/KLONO_EP01_EXT_Matrix_A_001-012.png",
+      "sha256": "cf98da9f9235131f1e3f054f9e7d17187fe04285f62f4bd916d721a51874b85f",
+      "size_bytes": 2675484
+    },
+    {
+      "path": "matrices/KLONO_EP01_EXT_Matrix_B_013-024.png",
+      "sha256": "67aeaa162abbcf34c8d0300bfc77be910c53c0c568fbcc9b0b0b2e8b39213811",
+      "size_bytes": 2967864
+    },
+    {
+      "path": "matrices/KLONO_EP01_EXT_Matrix_C_025-036.png",
+      "sha256": "5981dc5379fc62edb0e5cd60c39d7d061286ddb519ed9f5d172be6e18022391f",
+      "size_bytes": 3054702
+    },
+    {
+      "path": "matrices/KLONO_EP01_EXT_Matrix_D_037-048.png",
+      "sha256": "cb1e017ef7cd2ecef5493422ed832690779d6b01e48b5328533c2ad9a5f1ee04",
+      "size_bytes": 2690800
+    },
+    {
+      "path": "matrices/KLONO_EP01_EXT_Matrix_E_049-060.png",
+      "sha256": "314ac7b580a1ca0e8ac803deb0291833132862ec726786976490ace6bbd4c546",
+      "size_bytes": 2746917
+    },
+    {
+      "path": "matrices/KLONO_EP01_EXT_Matrix_F_061-072.png",
+      "sha256": "8cef583d46e8d72dcee3ee6b3f60c21b1b05b315a7a4ae848bf934851ed2982d",
+      "size_bytes": 3036016
+    },
+    {
+      "path": "panel_director.tsv",
+      "sha256": "06fde921de7c126136cb3b1fa424ca799f3b08a4fc02687ee76fbd1c290297e3",
+      "size_bytes": 16291
+    },
+    {
+      "path": "shots.tsv",
+      "sha256": "3b0444e299e0777fc527f1e7b93581ac9adced08187b902524e1e1a02a6eb8eb",
+      "size_bytes": 10608
+    }
+  ]
+}

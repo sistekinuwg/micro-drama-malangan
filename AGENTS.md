@@ -9,3 +9,6 @@ Baca README, CANON_REGISTRY, docs/001–006, database masks, global timeline, la
 6. QC review continuity, kecocokan katalog, hak aset, durasi, transisi, lisensi musik/SFX; blok publikasi jika salah.
 ## Eksekusi dan penamaan
 Gunakan 00x_JUDUL_EPxx_NamaFile_DDMMYYYY_HM.md untuk proses baru (dokumen baseline lama tanggal saja). Pertahankan nomor yang sudah dipakai, arsipkan versi sebelum revisi. Buka production/KLONO_EP01/manifest.json dan pilih status ready saja. Jalankan scripts/seri.py next DIR dan done DIR ID FILE. Jangan tandai aset/rekaman/video selesai jika hanya prompt. Parallelizable: episode berbeda setelah canon lock; satu writer per file. Buat branch/PR untuk perubahan, validasi python scripts/validate.py; jangan force push.
+
+## KLONO EP01 extended (jalur alternatif)
+Baca `production/KLONO_EP01/revision_27122026/extended/README.md` dan 048 checkpoint. Gunakan Director Lock V02 JSON sebagai arahan panel-to-shot; jangan mengganti baseline 120 detik atau canon. 144 shot marker, 83 render group, 61 continuation; pertahankan panel/axis/prop/mask, lanjutkan last-frame, tanpa reset pose atau lip-sync wajah polos, silent I2V. MP3 pengguna asli satu track. Cue semantik estimasi; gate validasi dengar/ASR, cameo/canon, keyframe HD, dan QC video sebelum publish. Jalankan validator extended. Jangan commit MP4/API key atau ZIP besar.
