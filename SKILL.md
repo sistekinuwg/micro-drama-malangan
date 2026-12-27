@@ -7,3 +7,6 @@ Baca AGENTS.md, SOUL.md, MEMORY.md, CANON_REGISTRY.md; cari mask ID di db/masks.
 
 ## Extended production lane
 Untuk monolog Arga 08:36.049 buka `production/KLONO_EP01/revision_27122026/extended/README.md`, 048 checkpoint, dan Director Lock V02 manifest; jalankan validator extended. Gunakan panel asli sebagai composition lock, 83 render group dengan continuation last-frame. Verifikasi cue VO aktual/canon sebelum generate keyframe dan render silent I2V. Baseline 120 detik tidak diganti; MP3 pengguna dipertahankan.
+
+## Story routing
+Baca `serials/README.md` dan `db/story_directory.json` sebelum memilih episode. Gunakan folder episode untuk output baru, ikuti tautan indeks untuk baseline, perbarui registry/status dan jalankan `python scripts/validate_story_directory.py`.

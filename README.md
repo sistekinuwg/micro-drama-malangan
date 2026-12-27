@@ -2,6 +2,7 @@
 **WEALTH SPRING AI** | draft canon v1.0 | 26 Desember 2026
 Universe fantasi urban berbasis katalog 76 topeng Malangan. Lima perspektif, satu timeline, 34 episode direncanakan. 10 screenplay Klono tersedia; EP1 adalah pilot 120 detik. Bukan dokumentasi ritual nyata.
 ## Start here
+- **[Direktori cerita & episode](serials/README.md)** — mulai dari 5 serial / 34 episode; [story registry](db/story_directory.json), [aturan organisasi](docs/057_TMU_ALL_StoryDirectoryAudit_27122026.md).
 - [AGENTS.md](AGENTS.md), [SOUL.md](SOUL.md), [MEMORY.md](MEMORY.md), [SKILL.md](SKILL.md)
 - [Canon registry](CANON_REGISTRY.md)
 - [Master universe bible](docs/001_TMU_ALL_MasterUniverseBible_26122026.md)

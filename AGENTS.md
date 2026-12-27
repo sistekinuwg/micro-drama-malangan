@@ -21,3 +21,6 @@ Wajib baca `docs/055_TMU_KLONO_CulturalGroundTruth_27122026.md` sebelum menulis 
 
 ## Psychological character bible · Klono
 Baca `docs/056_KLONO_CHAR003_PsychologicalCharacterBible_27122026.md` dengan 055 sebagai guardrail adaptasi. Pertahankan autonomy, rasa malu vs rasa bersalah, reaktansi dan self-discrepancy sebagai lensa penulisan, bukan diagnosis. EP01 berhenti pingsan; EP02 gagal melepas. Jangan memperlakukan proses psikologi sebagai tahap pasti atau binding sebagai hukuman yang layak.
+
+## Story-first directory (057)
+Mulai dari `serials/README.md`, pilih serial/episode di `db/story_directory.json`, lalu baca indeks episode. Output baru masuk ke `serials/<ID>/episodes/EPxx/<kategori>/` (screenplay, dialog, audio, storyboard, production, qc, characters, research); gunakan kategori relevan dan nomor dokumen sesuai aturan. Aset satu cerita lintas episode masuk ke `serials/<ID>/<kategori>/`. Referensi baseline tetap pada path lama, tanpa duplikasi; materi bersama tetap terpusat. Registrasikan setiap output baru dan statusnya. Jalankan validator story directory.
