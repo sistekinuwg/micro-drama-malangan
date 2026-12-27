@@ -22,3 +22,5 @@
 - 27 Desember 2026 — Kreator memperbarui ground truth Klono dari tradisi Jawa. Dokumen 055 dan `db/klono_cultural_ground_truth.json` mencatat audit; #027 tetap Antagonis, pemberani, teguh pendirian, sombong. Klono bukan identitas jahat otomatis; penolakan Arga adalah perspektif tokoh. Reog/daerah lain pembanding, pusaka belum canon. V05 tidak diubah.
 
 - 27 Desember 2026 — 056 psychological bible CHAR-003: self-discrepancy, disonansi moral, reaktansi kehilangan kebebasan, shame/guilt dan perkembangan identitas remaja. Long-term arc usulan, tidak mengubah V05/055 atau canon. JSON `db/klono_psychological_character_bible.json`.
+
+- 27 Desember 2026 — layout 057: 5 serial / 34 folder episode, indeks dan registry rute. Output baru berdasarkan cerita/episode; baseline dan aset asli tetap di path historis. EP01/EP02 Klono ikuti arah V05, bukan status dashboard baseline.

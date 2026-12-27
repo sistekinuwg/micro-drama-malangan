@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "updated": "2026-12-27",
+  "policy": "story-first; legacy path retained; new work under episode directory; status is not a canon change",
+  "serials": [
+    {
+      "id": "RUPA",
+      "title": "Rupa Tanpa Nama",
+      "index": "serials/RUPA/README.md",
+      "bible": "serials/RUPA/007_RUPA_ALL_SeriesBible_26122026.md",
+      "story_resources": [],
+      "episodes": [
+        {
+          "id": "RUPA-EP01",
+          "title": "Batch yang Terlambat",
+          "index": "serials/RUPA/episodes/EP01/README.md",
+          "status": "baseline screenplay/dialog tersedia",
+          "resources": {
+            "screenplay": [
+              {
+                "label": "Screenplay baseline",
+                "path": "archive/rupa-tanpa-nama-topeng-malang-repo/006_RUPA_TANPA_NAMA_EP01_Screenplay_26122026.md",
+                "status": "baseline"
+              },
+              {
+                "label": "Koreksi kontinuitas",
+                "path": "serials/RUPA/022_RUPA_EP01_ScreenplayContinuity_26122026.md",
+                "status": "guardrail"
+              }
+            ],
+            "dialog": [
+              {
+                "label": "Dialog VO baseline",
+                "path": "dialogs/024_RUPA_EP01_DialogVO_26122026_2334.md",
+                "status": "baseline"
+              }
+            ]
+          }
+        },
+        {
+          "id": "RUPA-EP02",
+          "title": "Hadiah dari Pemilik yang Sama",
+          "index": "serials/RUPA/episodes/EP02/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "RUPA-EP03",
+          "title": "Elemen Gelap dan Pasar Kepingan",
+          "index": "serials/RUPA/episodes/EP03/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "RUPA-EP04",
+          "title": "Siapa yang Menilai",
+          "index": "serials/RUPA/episodes/EP04/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "RUPA-EP05",
+          "title": "Wajah yang Tidak Diakui",
+          "index": "serials/RUPA/episodes/EP05/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "RUPA-EP06",
+          "title": "Bukan Topengku yang Memilih",
+          "index": "serials/RUPA/episodes/EP06/README.md",
+          "status": "rencana",
+          "resources": {}
+        }
+      ]
+    },
+    {
+      "id": "KLONO",
+      "title": "Klono — Harga Sebuah Keberanian",
+      "index": "serials/KLONO/README.md",
+      "bible": "serials/KLONO/008_KLONO_ALL_SeriesBible_26122026.md",
+      "story_resources": [
+        {
+          "label": "Ground truth budaya",
+          "path": "docs/055_TMU_KLONO_CulturalGroundTruth_27122026.md",
+          "status": "guardrail"
+        },
+        {
+          "label": "Psikologi Arga",
+          "path": "docs/056_KLONO_CHAR003_PsychologicalCharacterBible_27122026.md",
+          "status": "guardrail"
+        },
+        {
+          "label": "Data budaya",
+          "path": "db/klono_cultural_ground_truth.json",
+          "status": "guardrail"
+        },
+        {
+          "label": "Data psikologi",
+          "path": "db/klono_psychological_character_bible.json",
+          "status": "guardrail"
+        }
+      ],
+      "episodes": [
+        {
+          "id": "KLONO-EP01",
+          "title": "Aku Bukan Orang Jahat",
+          "index": "serials/KLONO/episodes/EP01/README.md",
+          "status": "revisi V05; audio/HD lock belum selesai",
+          "resources": {
+            "screenplay": [
+              {
+                "label": "Screenplay baseline",
+                "path": "serials/KLONO/012_KLONO_EP01_Screenplay_26122026.md",
+                "status": "baseline"
+              },
+              {
+                "label": "Akhir episode V05 — Arga pingsan",
+                "path": "production/KLONO_EP01/revision_27122026/extended/rejection_arc/051_KLONO_EP01_Cliffhanger_Rejection_V05_27122026.md",
+                "status": "arah kreator terbaru"
+              }
+            ],
+            "dialog": [
+              {
+                "label": "Dialog VO baseline",
+                "path": "dialogs/025_KLONO_EP01_DialogVO_26122026_2334.md",
+                "status": "baseline"
+              },
+              {
+                "label": "Gemini TTS expressive (pilot)",
+                "path": "production/KLONO_EP01/revision_27122026/035_KLONO_EP01_GeminiTTS_Expressive_27122026.md",
+                "status": "baseline"
+              },
+              {
+                "label": "Monolog Arga",
+                "path": "production/KLONO_EP01/revision_27122026/040_KLONO_EP01_ArgaMonologue_27122026_0606.md",
+                "status": "draft"
+              },
+              {
+                "label": "Gemini TTS penutup V05 (EP01/02)",
+                "path": "production/KLONO_EP01/revision_27122026/extended/rejection_arc/053_KLONO_EP01_EP02_GeminiTTS_ClosingDraft_27122026.md",
+                "status": "draft belum direkam"
+              }
+            ],
+            "audio": [
+              {
+                "label": "Audio draft pilot Sound",
+                "path": "production/KLONO_EP01/revision_27122026/voiceover",
+                "status": "4/13; historis"
+              },
+              {
+                "label": "Gemini API",
+                "path": "production/KLONO_EP01/revision_27122026/gemini_api",
+                "status": "integrasi; belum menghasilkan audio"
+              },
+              {
+                "label": "MP3 pengguna asli",
+                "path": "production/KLONO_EP01/revision_27122026/extended/audio/arga_klono_vo_sfx_full.mp3",
+                "status": "asli V02; belum direvisi V05"
+              },
+              {
+                "label": "Timeline audio pilot",
+                "path": "production/KLONO_EP01/revision_27122026/voiceover/KLONO_EP01_TIMELINE_120s.json",
+                "status": "baseline"
+              }
+            ],
+            "storyboard": [
+              {
+                "label": "Storyboard pilot",
+                "path": "production/KLONO_EP01/revision_27122026/036_KLONO_EP01_StoryboardCinematic_27122026.md",
+                "status": "baseline"
+              },
+              {
+                "label": "Contact sheet pilot",
+                "path": "production/KLONO_EP01/revision_27122026/037_KLONO_EP01_StoryboardContactSheet_27122026.png",
+                "status": "baseline"
+              },
+              {
+                "label": "Extended storyboard & panel",
+                "path": "production/KLONO_EP01/revision_27122026/extended/045_KLONO_EP01_ExtendedStoryboard_TTS_27122026.md",
+                "status": "V01"
+              },
+              {
+                "label": "Sync audio",
+                "path": "production/KLONO_EP01/revision_27122026/extended/046_KLONO_EP01_AudioSync_Storyboard_27122026.md",
+                "status": "V02"
+              },
+              {
+                "label": "Director Lock videografi",
+                "path": "production/KLONO_EP01/revision_27122026/extended/047_KLONO_EP01_DirectorLock_Videography_27122026.md",
+                "status": "V02; ending diperbarui V05"
+              },
+              {
+                "label": "Storyboard PDF",
+                "path": "production/KLONO_EP01/revision_27122026/extended/KLONO_EP01_DirectorLock_VisualStoryboard_v02.pdf",
+                "status": "V02"
+              },
+              {
+                "label": "Portal hingga penolakan; 9 matriks asli",
+                "path": "production/KLONO_EP01/revision_27122026/extended/rejection_arc/README.md",
+                "status": "V03/V04/V05; baca urutan versi"
+              },
+              {
+                "label": "Shot plan climax",
+                "path": "production/KLONO_EP01/revision_27122026/extended/rejection_arc/KLONO_EP01_Cliffhanger_ShotPlan_v05.json",
+                "status": "V05; durasi usulan"
+              }
+            ],
+            "production": [
+              {
+                "label": "Manifest pilot 120 detik",
+                "path": "production/KLONO_EP01/manifest.json",
+                "status": "baseline"
+              },
+              {
+                "label": "Checkpoint extended",
+                "path": "production/KLONO_EP01/revision_27122026/extended/048_KLONO_EP01_ExtendedCheckpoint_27122026_0738.md",
+                "status": "V02"
+              },
+              {
+                "label": "Checkpoint rejection arc",
+                "path": "production/KLONO_EP01/revision_27122026/extended/rejection_arc/054_KLONO_EP01_EP02_RejectionArcCheckpoint_27122026_1148.md",
+                "status": "V05; belum sync audio/HD"
+              },
+              {
+                "label": "Director Lock shot manifest",
+                "path": "production/KLONO_EP01/revision_27122026/extended/KLONO_EP01_DirectorLock_ShotManifest_v02.json",
+                "status": "V02"
+              }
+            ]
+          }
+        },
+        {
+          "id": "KLONO-EP02",
+          "title": "Topeng yang Tak Bisa Dilepas",
+          "index": "serials/KLONO/episodes/EP02/README.md",
+          "status": "pengembangan V05; screenplay baseline ditunda",
+          "resources": {
+            "screenplay": [
+              {
+                "label": "Screenplay baseline",
+                "path": "serials/KLONO/013_KLONO_EP02_Screenplay_26122026.md",
+                "status": "historis; Warisan Merah ditunda, tanpa renumber"
+              },
+              {
+                "label": "Kelanjutan hari H/H+1; mentor dan ahli gagal",
+                "path": "production/KLONO_EP01/revision_27122026/extended/rejection_arc/052_KLONO_EP02_TopengYangTakBisaDilepas_27122026.md",
+                "status": "arah kreator terbaru; draft"
+              }
+            ],
+            "dialog": [
+              {
+                "label": "Dialog VO baseline",
+                "path": "dialogs/026_KLONO_EP02_DialogVO_26122026_2334.md",
+                "status": "historis; Warisan Merah ditunda"
+              },
+              {
+                "label": "Gemini TTS draft EP01/02",
+                "path": "production/KLONO_EP01/revision_27122026/extended/rejection_arc/053_KLONO_EP01_EP02_GeminiTTS_ClosingDraft_27122026.md",
+                "status": "draft"
+              }
+            ],
+            "production": [
+              {
+                "label": "Checkpoint rejection arc EP01/02",
+                "path": "production/KLONO_EP01/revision_27122026/extended/rejection_arc/054_KLONO_EP01_EP02_RejectionArcCheckpoint_27122026_1148.md",
+                "status": "V05"
+              }
+            ]
+          },
+          "baseline_title": "Warisan Merah"
+        },
+        {
+          "id": "KLONO-EP03",
+          "title": "Harga Sebuah Nama",
+          "index": "serials/KLONO/episodes/EP03/README.md",
+          "status": "baseline screenplay/dialog tersedia",
+          "resources": {
+            "screenplay": [
+              {
+                "label": "Screenplay baseline",
+                "path": "serials/KLONO/014_KLONO_EP03_Screenplay_26122026.md",
+                "status": "baseline"
+              }
+            ],
+            "dialog": [
+              {
+                "label": "Dialog VO baseline",
+                "path": "dialogs/027_KLONO_EP03_DialogVO_26122026_2334.md",
+                "status": "baseline"
+              }
+            ]
+          }
+        },
+        {
+          "id": "KLONO-EP04",
+          "title": "Kepingan Milik Adikku",
+          "index": "serials/KLONO/episodes/EP04/README.md",
+          "status": "baseline screenplay/dialog tersedia",
+          "resources": {
+            "screenplay": [
+              {
+                "label": "Screenplay baseline",
+                "path": "serials/KLONO/015_KLONO_EP04_Screenplay_26122026.md",
+                "status": "baseline"
+              }
+            ],
+            "dialog": [
+              {
+                "label": "Dialog VO baseline",
+                "path": "dialogs/028_KLONO_EP04_DialogVO_26122026_2334.md",
+                "status": "baseline"
+              }
+            ]
+          }
+        },
+        {
+          "id": "KLONO-EP05",
+          "title": "Kesetiaan Seorang Patih",
+          "index": "serials/KLONO/episodes/EP05/README.md",
+          "status": "baseline screenplay/dialog tersedia",
+          "resources": {
+            "screenplay": [
+              {
+                "label": "Screenplay baseline",
+                "path": "serials/KLONO/016_KLONO_EP05_Screenplay_26122026.md",
+                "status": "baseline"
+              }
+            ],
+            "dialog": [
+              {
+                "label": "Dialog VO baseline",
+                "path": "dialogs/029_KLONO_EP05_DialogVO_26122026_2334.md",
+                "status": "baseline"
+              }
+            ]
+          }
+        },
+        {
+          "id": "KLONO-EP06",
+          "title": "Pahlawan yang Dibenci",
+          "index": "serials/KLONO/episodes/EP06/README.md",
+          "status": "baseline screenplay/dialog tersedia",
+          "resources": {
+            "screenplay": [
+              {
+                "label": "Screenplay baseline",
+                "path": "serials/KLONO/017_KLONO_EP06_Screenplay_26122026.md",
+                "status": "baseline"
+              }
+            ],
+            "dialog": [
+              {
+                "label": "Dialog VO baseline",
+                "path": "dialogs/030_KLONO_EP06_DialogVO_26122026_2334.md",
+                "status": "baseline"
+              }
+            ]
+          }
+        },
+        {
+          "id": "KLONO-EP07",
+          "title": "Pasar Tanpa Wajah",
+          "index": "serials/KLONO/episodes/EP07/README.md",
+          "status": "baseline screenplay/dialog tersedia",
+          "resources": {
+            "screenplay": [
+              {
+                "label": "Screenplay baseline",
+                "path": "serials/KLONO/018_KLONO_EP07_Screenplay_26122026.md",
+                "status": "baseline"
+              }
+            ],
+            "dialog": [
+              {
+                "label": "Dialog VO baseline",
+                "path": "dialogs/031_KLONO_EP07_DialogVO_26122026_2334.md",
+                "status": "baseline"
+              }
+            ]
+          }
+        },
+        {
+          "id": "KLONO-EP08",
+          "title": "Retakan Pertama",
+          "index": "serials/KLONO/episodes/EP08/README.md",
+          "status": "baseline screenplay/dialog tersedia",
+          "resources": {
+            "screenplay": [
+              {
+                "label": "Screenplay baseline",
+                "path": "serials/KLONO/019_KLONO_EP08_Screenplay_26122026.md",
+                "status": "baseline"
+              }
+            ],
+            "dialog": [
+              {
+                "label": "Dialog VO baseline",
+                "path": "dialogs/032_KLONO_EP08_DialogVO_26122026_2334.md",
+                "status": "baseline"
+              }
+            ]
+          }
+        },
+        {
+          "id": "KLONO-EP09",
+          "title": "Jangan Tunduk",
+          "index": "serials/KLONO/episodes/EP09/README.md",
+          "status": "baseline screenplay/dialog tersedia",
+          "resources": {
+            "screenplay": [
+              {
+                "label": "Screenplay baseline",
+                "path": "serials/KLONO/020_KLONO_EP09_Screenplay_26122026.md",
+                "status": "baseline"
+              }
+            ],
+            "dialog": [
+              {
+                "label": "Dialog VO baseline",
+                "path": "dialogs/033_KLONO_EP09_DialogVO_26122026_2334.md",
+                "status": "baseline"
+              }
+            ]
+          }
+        },
+        {
+          "id": "KLONO-EP10",
+          "title": "Anak Bernama Raka",
+          "index": "serials/KLONO/episodes/EP10/README.md",
+          "status": "baseline screenplay/dialog tersedia",
+          "resources": {
+            "screenplay": [
+              {
+                "label": "Screenplay baseline",
+                "path": "serials/KLONO/021_KLONO_EP10_Screenplay_26122026.md",
+                "status": "baseline"
+              }
+            ],
+            "dialog": [
+              {
+                "label": "Dialog VO baseline",
+                "path": "dialogs/034_KLONO_EP10_DialogVO_26122026_2334.md",
+                "status": "baseline"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEK",
+      "title": "Sekartaji — Ingatan di Balik Topeng",
+      "index": "serials/SEK/README.md",
+      "bible": "serials/SEK/009_SEK_ALL_SeriesBible_26122026.md",
+      "story_resources": [],
+      "episodes": [
+        {
+          "id": "SEK-EP01",
+          "title": "Gema yang Tidak Utuh",
+          "index": "serials/SEK/episodes/EP01/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "SEK-EP02",
+          "title": "Ingatan Bukan Bukti",
+          "index": "serials/SEK/episodes/EP02/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "SEK-EP03",
+          "title": "Arsip Sebelum Batch",
+          "index": "serials/SEK/episodes/EP03/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "SEK-EP04",
+          "title": "Ikrar dan Rahasia",
+          "index": "serials/SEK/episodes/EP04/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "SEK-EP05",
+          "title": "Saksi yang Tak Bernama",
+          "index": "serials/SEK/episodes/EP05/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "SEK-EP06",
+          "title": "Setia pada Kebenaran",
+          "index": "serials/SEK/episodes/EP06/README.md",
+          "status": "rencana",
+          "resources": {}
+        }
+      ]
+    },
+    {
+      "id": "BAP",
+      "title": "Bapang — Ojo Percoyo Karo Rupaku",
+      "index": "serials/BAP/README.md",
+      "bible": "serials/BAP/010_BAP_ALL_SeriesBible_26122026.md",
+      "story_resources": [],
+      "episodes": [
+        {
+          "id": "BAP-EP01",
+          "title": "Kepingan Kok Diskon",
+          "index": "serials/BAP/episodes/EP01/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "BAP-EP02",
+          "title": "Sam, Iki Ora Mbois",
+          "index": "serials/BAP/episodes/EP02/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "BAP-EP03",
+          "title": "Bakso dan Bukti",
+          "index": "serials/BAP/episodes/EP03/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "BAP-EP04",
+          "title": "Kanca Ora Didol",
+          "index": "serials/BAP/episodes/EP04/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "BAP-EP05",
+          "title": "Guyon Terakhir",
+          "index": "serials/BAP/episodes/EP05/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "BAP-EP06",
+          "title": "Ojo Percoyo Karo Rupaku",
+          "index": "serials/BAP/episodes/EP06/README.md",
+          "status": "rencana",
+          "resources": {}
+        }
+      ]
+    },
+    {
+      "id": "PER",
+      "title": "Peralihan — Tiga Wajah Terlarang",
+      "index": "serials/PER/README.md",
+      "bible": "serials/PER/011_PER_ALL_SeriesBible_26122026.md",
+      "story_resources": [],
+      "episodes": [
+        {
+          "id": "PER-EP01",
+          "title": "Tanduk di Lorong",
+          "index": "serials/PER/episodes/EP01/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "PER-EP02",
+          "title": "Jejak Hijau",
+          "index": "serials/PER/episodes/EP02/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "PER-EP03",
+          "title": "Sisik yang Menahan",
+          "index": "serials/PER/episodes/EP03/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "PER-EP04",
+          "title": "Tiga Bukan Musuh",
+          "index": "serials/PER/episodes/EP04/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "PER-EP05",
+          "title": "Pintu Tanpa Template",
+          "index": "serials/PER/episodes/EP05/README.md",
+          "status": "rencana",
+          "resources": {}
+        },
+        {
+          "id": "PER-EP06",
+          "title": "Nama Kami Tetap",
+          "index": "serials/PER/episodes/EP06/README.md",
+          "status": "rencana",
+          "resources": {}
+        }
+      ]
+    }
+  ]
+}

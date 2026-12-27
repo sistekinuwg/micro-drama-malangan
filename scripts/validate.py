@@ -15,3 +15,6 @@ assert all(not v['name'].endswith('_klip') or v['status']!='done' for v in m['no
 assert len(list((p/'serials/KLONO').glob('*Screenplay*')))==10
 assert not list(p.rglob('*.mp4'))
 print('PASS: 76 masks, 6 categories, 3 routes, 10 Klono scripts, all source hashes, production manifest and no MP4.')
+
+from validate_story_directory import validate as validate_story_directory
+validate_story_directory()
